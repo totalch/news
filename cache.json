@@ -6,52 +6,102 @@
       "siteUrl": "https://www.bbc.com/zhongwen/trad",
       "articles": [
         {
+          "id": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad#3",
+          "author": null,
+          "description": "中美俄領導人的歷史性峰會究竟只是一次象徵性的合照機會，還是三人正計劃重新塑造當今的世界秩序？BBC俄羅斯編輯史蒂夫·羅森伯格跟隨普京來到深圳，向他提出這個問題，並記錄下這段旅程。",
+          "link": "https://www.bbc.com/zhongwen/articles/c8n50l3p9nq1o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T14:12:03.000Z",
+          "wordCount": 1105,
+          "title": "BBC記者如何跟隨普京報導中美俄峰會",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/1755/live/4b0ce680-ee5a-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad#0",
+          "author": null,
+          "description": "面對黨內逼退聲浪，國民黨主席鄭麗文首度為地方選舉失利致歉，但未提辭職。",
+          "link": "https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T09:47:00.000Z",
+          "wordCount": 4175,
+          "title": "台灣九合一選舉：國民黨丟六縣市，鄭麗文鞠躬道歉但未提辭職",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/9cea/live/59513c20-ee26-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad#2",
+          "author": null,
+          "description": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
+          "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T07:11:23.000Z",
+          "wordCount": 2301,
+          "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad#0",
+          "author": null,
+          "description": "Nvidia黃仁勳在國會山莊接受委員質詢。他不認為自己向黃樂提供過敏感資訊，並承認在個人生活方面犯下的錯誤。特朗普（川普）稱其聲明誠實。",
+          "link": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T04:50:00.000Z",
+          "wordCount": 2620,
+          "title": "輝達黃仁勳美國國會作證：不認為曾向黃樂洩漏感資訊",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad#0",
+          "author": null,
+          "description": "這位被譽為「奧馬哈聖賢」的美國慈善家敦促其他億萬富翁捐出他們的大部分財富。",
+          "link": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T03:34:06.000Z",
+          "wordCount": 2614,
+          "title": "股神巴菲特逝世：「世界上最偉大的投資者」承諾捐出自己的財富",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg"
+        },
+        {
           "id": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad#0",
           "author": null,
           "description": "據中國央視報道，朝鮮（北韓）領導人金正恩與中國國家主席習近平在北京舉行的雙邊會談已經結束。對於這次訪華，目前我們都知道什麼？",
           "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-01T11:51:23.000Z",
-          "wordCount": 2193,
+          "publishedOn": "2026-12-02T01:55:12.000Z",
+          "wordCount": 2250,
           "title": "金正恩國事訪問中國並與習近平會談 目前我們都知道什麼",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c404/live/3290e400-ed7c-11f1-99a1-253766e7ad8b.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad#0",
           "author": null,
-          "description": "黃仁勳將面對民主、共和兩黨議員的嚴厲質詢。這場風波也使美國總統特朗普面臨政治上的棘手局面。他此前曾親自介入，推動黃仁勳重返輝達領導層。",
-          "link": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-01T09:41:38.000Z",
-          "wordCount": 2696,
-          "title": "黃仁勳涉「中國間諜」爭議，赴國會接受質詢",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+          "description": "那些能夠達到這種高度專注狀態的人，往往會擁有更強的幸福感，憂鬱程度也會降低。但要達到這種難以捉摸的心境，其實並不神祕。",
+          "link": "https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-02T01:21:19.000Z",
+          "wordCount": 2167,
+          "title": "「心流」為何是幸福的關鍵？要如何進入狀態？",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/8906/live/0a7133e0-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad#2",
           "author": null,
           "description": "短短幾年內，Nvidia這家晶片製造商已發展成為全球最重要的科技公司之一。 BBC 對其驚人的崛起歷程進行了深入剖析。",
           "link": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T07:11:26.000Z",
-          "wordCount": 2466,
+          "wordCount": 2503,
           "title": "Nvidia：揭秘這家遊戲晶片製造商如何成為市值數兆美元的AI巨頭",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad#2",
           "author": null,
           "description": "印尼松巴島上的許多居民由於古老的信仰體係而遭受可怕的虐待，這種信仰體系意味著有些人被當作富人的財產。",
           "link": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T06:55:12.000Z",
-          "wordCount": 2140,
+          "wordCount": 2177,
           "title": "「我還是個孩子，他們強迫我和男人睡覺」：印尼島女孩被迫生育並淪為「奴隸」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/5e10/live/d12b7410-c854-11f1-8965-5da449ed1a42.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad#2",
           "author": null,
           "description": "西班牙的選舉是一系列可能重塑歐洲大陸的選舉之一，如果其他地方的選民效法西班牙的做法，支持右翼政黨，那麼這些選舉將產生深遠的影響。",
           "link": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T03:36:16.000Z",
-          "wordCount": 2025,
+          "wordCount": 2063,
           "title": "西班牙右翼上台對歐洲意味著什麼？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
         },
@@ -61,7 +111,7 @@
           "description": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
           "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T00:07:55.000Z",
-          "wordCount": 2196,
+          "wordCount": 2234,
           "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
         },
@@ -71,7 +121,7 @@
           "description": "過去十年間，服用避孕藥的英國年輕女性比例有所下降。但專家表示，原因很複雜。",
           "link": "https://www.bbc.com/zhongwen/articles/cjkgk463wyw0o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T00:07:48.000Z",
-          "wordCount": 2119,
+          "wordCount": 2157,
           "title": "避孕藥為何不再是女性的首選",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ca2e/live/d1477ea0-ec92-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -81,7 +131,7 @@
           "description": "儘管中方及香港官員強調，即將通過的銀色通緝令能有效針對網絡詐騙等跨國犯罪，但該機制仍引來被濫用的風險和擔憂。",
           "link": "https://www.bbc.com/zhongwen/articles/c6074md4x093o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-30T14:55:33.000Z",
-          "wordCount": 1956,
+          "wordCount": 1994,
           "title": "國際刑警組織「銀色通緝令」：新機制會否被中國、俄羅斯濫用？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e9a0/live/81466c20-ec9e-11f1-b49d-d3d9eece4b14.jpg"
         },
@@ -91,19 +141,9 @@
           "description": "有學者向BBC中文表示，這次在地方選舉很少討論核電議題下，公投同意票仍創下歷次「核電公投」新高，反映民眾對重啟核能有高度共識，當中包括部分民進黨支持者。",
           "link": "https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-30T09:48:00.000Z",
-          "wordCount": 2034,
+          "wordCount": 2072,
           "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/43e1/live/d3f93de0-eca2-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad#2",
-          "author": null,
-          "description": "西班牙大選右翼政黨人民黨奪132席，與極右翼Vox合計184席過半，終結首相桑切斯執政八年。投票率逾78%創高。",
-          "link": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-30T09:29:55.000Z",
-          "wordCount": 2239,
-          "title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/4cea/live/2a3fd5d0-ec88-11f1-99a1-253766e7ad8b.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad#2",
@@ -111,39 +151,19 @@
           "description": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
           "link": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-30T08:20:13.000Z",
-          "wordCount": 1901,
+          "wordCount": 1939,
           "title": "金正恩將訪華，中方首次定性為「國事訪問」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/004f/live/c542b200-ec74-11f1-a11d-65273227fd68.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad#2",
-          "author": null,
-          "description": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
-          "link": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-30T06:02:39.000Z",
-          "wordCount": 2649,
-          "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/35da/live/c364c320-e967-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad#2",
+          "id": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad#7",
           "author": null,
           "description": "在英國，許多人開始獨自上館子用餐，有人說這讓自己感覺更有力量，是一種「照護自己」的行為。",
           "link": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-30T04:57:26.000Z",
-          "wordCount": 2221,
+          "wordCount": 2259,
           "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/73b9/live/3a553890-ec6d-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad#2",
-          "author": null,
-          "description": "它為羅德里戈·杜特蒂禁毒運動的數千名受害者提供了自殺戮開始以來一直被剝奪的問責。",
-          "link": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-30T00:42:50.000Z",
-          "wordCount": 1966,
-          "title": "「他們只是不停地殺戮」：菲前總統杜特爾特庭審重揭其暴力禁毒戰爭記憶",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad#3",
@@ -151,7 +171,7 @@
           "description": "台灣「九合一」地方選舉落幕，國民黨守住雙北，民進黨則擴大地方執政版圖。選後有人歡慶、有人失望，學者認為藍綠各有斬獲，而蔣萬安、沈伯洋等新生代政治人物的表現，也為2028年總統大選增添變數。",
           "link": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-29T14:12:01.000Z",
-          "wordCount": 1219,
+          "wordCount": 1221,
           "title": "台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/89d7/live/a4b893e0-ebf9-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -161,7 +181,7 @@
           "description": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
           "link": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-29T10:46:38.000Z",
-          "wordCount": 2739,
+          "wordCount": 2777,
           "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/30a2/live/686207e0-ebe1-11f1-8b3e-2f7fe53d3e04.jpg"
         },
@@ -171,7 +191,7 @@
           "description": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
           "link": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-29T10:39:13.000Z",
-          "wordCount": 4144,
+          "wordCount": 4182,
           "title": "選後分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/6f20/live/47d57950-ebd5-11f1-a807-2f508938dc70.jpg"
         },
@@ -181,7 +201,7 @@
           "description": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
           "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-29T03:22:09.000Z",
-          "wordCount": 1914,
+          "wordCount": 1954,
           "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/346a/live/c7ccf1b0-e987-11f1-bc43-953d8962fe8d.jpg"
         },
@@ -191,7 +211,7 @@
           "description": "台灣「九合一」地方選舉順利落幕，全台選民投票選出11,051名地方公職人員，並同步針對全國性公民投票第22案「廢除非核家園」進行投票。",
           "link": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-28T18:21:05.000Z",
-          "wordCount": 1205,
+          "wordCount": 1207,
           "title": "台灣「九合一」選舉落幕：沈伯洋敗選 蔣萬安連任台北市長",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/f984/live/872c4910-eb55-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -211,7 +231,7 @@
           "description": "黃仁勳戲劇性地重返英偉達執行長職位，引發亞洲股市劇烈波動，也暴露出區內經濟體高度依賴AI產業及英偉達所帶來的風險。",
           "link": "https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-27T07:40:38.000Z",
-          "wordCount": 2415,
+          "wordCount": 2453,
           "title": "押注英偉達發展AI，亞洲在黃仁勳復職後前景如何？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg"
         },
@@ -221,7 +241,7 @@
           "description": "四年前，一艘太空船蓄意撞向這顆小行星，使其表面形貌發生巨大變化。",
           "link": "https://www.bbc.com/zhongwen/articles/crvg238j0g47o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-27T06:16:13.000Z",
-          "wordCount": 1988,
+          "wordCount": 2026,
           "title": "小行星撞地球有解嗎？科學家揭示首次行星防禦實驗成果",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/8562/live/1f8d5d00-e8ec-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -231,19 +251,9 @@
           "description": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
           "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-27T03:35:06.000Z",
-          "wordCount": 2117,
+          "wordCount": 2155,
           "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/c6jre1yvd308o/trad#3",
-          "author": null,
-          "description": "大火一週年，官方未辦悼念活動，港人哀思未減。民眾前往火場附近的公園悼念，他們獻花、流淚、默站。人潮從日間持續到晚上，現場化作一片花海。",
-          "link": "https://www.bbc.com/zhongwen/articles/c6jre1yvd308o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-26T17:39:03.000Z",
-          "wordCount": 1149,
-          "title": "官方未辦宏福苑大火週年悼念，港人如何紀念傷痛？",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7ac4/live/b4498b20-e9bf-11f1-99b6-a35a62fa4264.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad#5",
@@ -251,7 +261,7 @@
           "description": "宏福苑大火一周年前夕，港府官員稱「政府絕對容許」合法活動，但有遺屬表示悼念活動受壓，也有新聞工作者向BBC中文透露，相關周年報導在製作完成後突然「被抽起」。",
           "link": "https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-26T05:41:40.000Z",
-          "wordCount": 2386,
+          "wordCount": 2424,
           "title": "宏福苑大火一周年：居民受壓、媒體噤聲，為何悼念變得小心翼翼？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/b501/live/4704feb0-e80b-11f1-99a1-253766e7ad8b.jpg"
         },
@@ -261,7 +271,7 @@
           "description": "白紙運動四年後，BBC中文對話多位上海酒吧、咖啡店老闆和昔日常客、白紙運動親歷者，在他們眼裡，青年空間是如何在四年裡逐漸消失的。",
           "link": "https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-26T00:29:38.000Z",
-          "wordCount": 1916,
+          "wordCount": 1954,
           "title": "白紙運動四年之後，上海青年公共空間去哪兒了？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/3706/live/9cf86d60-e7cb-11f1-b4f7-b50a198373f6.jpg"
         },
@@ -271,7 +281,7 @@
           "description": "中國宣佈上海市委書記陳吉寧因「涉嫌嚴重違紀違法」，正接受當局的調查。這名此前仕途光明的官員原本有望進入政治局常委會，甚至可能成為總理接班人。",
           "link": "https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-25T11:14:10.000Z",
-          "wordCount": 1146,
+          "wordCount": 1136,
           "title": "上海市委書記陳吉寧被查 中共高層明日之星意外隕落",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/1c31/live/36dab0f0-e8c1-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -281,7 +291,7 @@
           "description": "對許多家庭來說，道歉只是「最低消費」，他們仍在等一個完整的答案。BBC中文接觸了多位遇難者家屬，記錄他們怎樣度過這一年。",
           "link": "https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-25T03:21:30.000Z",
-          "wordCount": 2089,
+          "wordCount": 2127,
           "title": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/56ac/live/daaf9c90-e86c-11f1-a80a-1f378de16ace.jpg"
         },
@@ -291,7 +301,7 @@
           "description": "香港宏福苑大火一周年，BBC中文紀錄多位難屬如何走過災後一年。這場香港數十年以最致命災難奪去168條性命，1984戶失去家園，包括喪失丈夫與爸爸的Christy一家與父母雙亡的蘇先生。一年來，災民一邊重建新生活，一邊等待調查報告、申請法律援助，一邊向年幼孩子解釋死亡。調查結論公布後，官員辭職，數十人被捕或起訴。但對許多仍在傷痛中家庭來說，一切遠遠未及完結。",
           "link": "https://www.bbc.com/zhongwen/articles/cqvg261dkxp7o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-24T23:49:34.000Z",
-          "wordCount": 1170,
+          "wordCount": 1172,
           "title": "香港宏福苑大火一週年：災後餘生，家在何方？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/0dd6/live/7bfeb2f0-e860-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -301,7 +311,7 @@
           "description": "陳吉寧落馬的時點尤其敏感：距離二十一大換屆不到一年，他本是外界觀察下屆常委佈局的關鍵人物，被查前僅僅六天仍在公開調研。",
           "link": "https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-24T14:54:54.000Z",
-          "wordCount": 2062,
+          "wordCount": 2100,
           "title": "陳吉寧：「清華系」失勢、「上海跳板」失靈與政治局委員落馬",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/d057/live/8d390820-e80d-11f1-ab42-55d8d8278025.jpg"
         },
@@ -311,7 +321,7 @@
           "description": "從實驗室試驗到終身的安全監測，疫苗在提供給民眾前後，都會經過多重檢驗。",
           "link": "https://www.bbc.com/zhongwen/articles/c6qj5772kl0go/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-24T00:27:20.000Z",
-          "wordCount": 2152,
+          "wordCount": 2190,
           "title": "我們如何知道疫苗安全？它們是如何經過測試？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/34df/live/e4f10aa0-e4e2-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -321,7 +331,7 @@
           "description": "父母可能會因為孩子撒謊而生氣，但專家解釋說，這是孩子人格成長的過程",
           "link": "https://www.bbc.com/zhongwen/articles/crvg2lyq7dxvo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-23T00:10:13.000Z",
-          "wordCount": 2111,
+          "wordCount": 2149,
           "title": "你的孩子會說謊嗎？這或許並非壞事",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c771/live/6eeb3600-e3cf-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -331,7 +341,7 @@
           "description": "週四美國、中國和俄羅斯領導人的會晤將為普京（普丁）提供一個重要的舞台——但這並不會讓他離贏得烏克蘭戰爭更近一步。",
           "link": "https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-22T03:46:29.000Z",
-          "wordCount": 2199,
+          "wordCount": 2237,
           "title": "APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/17b2/live/72c78770-e36f-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -341,7 +351,7 @@
           "description": "香港教育局提出小學二年級學生應該初步掌握以「漢語拼音輸入法」在電腦上輸入中文。打字方式的改變，會如何影響下一代學習語言？",
           "link": "https://www.bbc.com/zhongwen/articles/cxq6e216p7ylo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-20T06:12:18.000Z",
-          "wordCount": 2039,
+          "wordCount": 2077,
           "title": "從倉頡換成漢語拼音：電腦輸入法會影響下一代學習中文嗎？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7c0d/live/e9fc49e0-e4a8-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -351,7 +361,7 @@
           "description": "會後發表的中俄美元首和平宣言顯示，三國領導人承諾就「減少核風險、防止核擴散」展開對話，並就聯合國改革、能源穩定和國際刑事法院管轄權等議題達成四點共識。",
           "link": "https://www.bbc.com/zhongwen/articles/c38x04eppnpdo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-19T12:22:04.000Z",
-          "wordCount": 1973,
+          "wordCount": 2011,
           "title": "中美俄元首峰會：從烏克蘭、伊朗、和平宣言到承諾核對話",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/1b0f/live/68aa4e30-e40f-11f1-b37c-b3a71d7200af.jpg"
         },
@@ -361,19 +371,9 @@
           "description": "「他們能坐下來，就說明這個世界還沒有到第一次或第二次世界大戰那個狀況。」香港科技大學榮休教授丁學良對BBC說。",
           "link": "https://www.bbc.com/zhongwen/articles/cvglr9r243x6o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-19T00:11:57.000Z",
-          "wordCount": 1987,
+          "wordCount": 2025,
           "title": "中美俄「三巨頭」坐在了一起，世界正滑向大國共管嗎？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ace6/live/728fbf50-e353-11f1-acd4-25eaaa5def63.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/c893rgw9zrxqo/trad#7",
-          "author": null,
-          "description": "羅伯·派汀森（Robert Pattinson）早已在《暮光之城》系列、《蝙蝠俠》和《奧德賽》等電影，奠定了自己作為男主角、動作明星及演員的地位。如今，他接下詹姆士·龐德（James Bond；占士邦）一角，將使他的知名度更上一層樓。",
-          "link": "https://www.bbc.com/zhongwen/articles/c893rgw9zrxqo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-11-17T02:38:11.000Z",
-          "wordCount": 2377,
-          "title": "羅伯·派汀森：《暮光之城》男主角如何成為007",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/5f95/live/31a7c6d0-e1e7-11f1-9f14-b33806cfd783.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad#6",
@@ -381,7 +381,7 @@
           "description": "台灣地方選舉即將到來，近年北京對台統戰工作重心從政商菁英轉向基層社會，而里長作為選舉期間的地方「樁腳」，就成為了北京的重要接觸對象。",
           "link": "https://www.bbc.com/zhongwen/articles/cm3elx8gxdn3o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-16T09:03:22.000Z",
-          "wordCount": 2134,
+          "wordCount": 2172,
           "title": "里長赴中旅遊受關注：為何北京鎖定里長？里長怎麼看？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7e59/live/86a92b40-d75d-11f1-b441-2b33b063138f.jpg"
         },
@@ -391,7 +391,7 @@
           "description": "黃仁勳光速跌落神壇的事件，讓台灣社會對他的崇拜、政治對他的政績綁定，以及產業對他個人的依賴重新校準。",
           "link": "https://www.bbc.com/zhongwen/articles/cmn80j39wq06o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-13T09:51:11.000Z",
-          "wordCount": 2289,
+          "wordCount": 2327,
           "title": "「台灣乾爹」光環崩塌：黃仁勳事件如何震動產業、政治與社會？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/06bc/live/b968be70-df3b-11f1-b441-2b33b063138f.jpg"
         },
@@ -411,7 +411,7 @@
           "description": "中美之間的博弈可能會對能源成本產生重大影響，但誰會最終獲勝？",
           "link": "https://www.bbc.com/zhongwen/articles/cmvg2er51z1wo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-12T01:45:18.000Z",
-          "wordCount": 2172,
+          "wordCount": 2210,
           "title": "中美能源大戰如何影響你的帳單？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/9b1f/live/f53bf9d0-dc57-11f1-b441-2b33b063138f.jpg"
         },
@@ -421,7 +421,7 @@
           "description": "最近幾週，中國輿論場接連出現多宗被貼上「辱華」標籤的爭議事件：台灣藝人蔡康永、日本電視劇《VIVANT》以及法國球星姆巴佩。三宗事件看似性質相近，但官方反應與輿論熱度卻明顯不同，多位分析人士對BBC中文指出：這些差異背後是當局對於每個事件的定性並不相同。",
           "link": "https://www.bbc.com/zhongwen/articles/c6gm0rdzm0rdo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-06T00:21:23.000Z",
-          "wordCount": 1935,
+          "wordCount": 1973,
           "title": "從蔡康永、《VIVANT》到姆巴佩，北京為何區別處理「辱華」？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/744d/live/a1131d00-d8e9-11f1-8a29-751f921d505b.jpg"
         }
@@ -433,204 +433,204 @@
       "siteUrl": "https://www.cna.com.tw/list/acn.aspx",
       "articles": [
         {
-          "id": "CNA/2026-12-01/202612010332",
+          "id": "CNA/2026-12-03/202612030009",
           "author": null,
-          "description": "（中央社記者廖文綺台北1日電）加拿大YouTuber公子沈今天表示，日前他與「加拿大媒體團」訪台期間曾參觀國立台灣博物館，館方卻收到兩封炸彈恐嚇信。對此，陸委會表示，任何以恐嚇、威脅等方式干擾台灣的友人，都是對台灣主權的侵害，政府予以嚴厲譴責。",
-          "link": "https://www.cna.com.tw/news/acn/202612010332.aspx",
-          "publishedOn": "2026-12-01T12:59:00.000Z",
-          "wordCount": 751,
-          "title": "台博館接待加拿大媒體團收炸彈恐嚇信  陸委會：嚴厲譴責",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010305",
-          "author": null,
-          "description": "（中央社北京1日綜合外電報導）中國國家媒體報導，中國國家主席習近平今天與到訪的北韓領導人金正恩（Kim Jong Un）舉行會談。法新社分析，中國可能成為北韓與美國之間的斡旋者。",
-          "link": "https://www.cna.com.tw/news/acn/202612010305.aspx",
-          "publishedOn": "2026-12-01T11:28:01.000Z",
-          "wordCount": 791,
-          "title": "金正恩首度赴中國國是訪問　川習會前先與習近平會談",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010300",
-          "author": null,
-          "description": "（中央社記者張淑伶北京1日電）中國大陸台商組織全國台企聯今天換屆，廈門台協會長韓螢煥成為新任會長，稱要促進兩岸交流。原本受邀參加典禮的立委陳玉珍並未出席。",
-          "link": "https://www.cna.com.tw/news/acn/202612010300.aspx",
-          "publishedOn": "2026-12-01T11:16:50.000Z",
-          "wordCount": 765,
-          "title": "台企聯新任會長韓螢煥就職  稱要促進兩岸交流",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1152x768_wmky_0_C20261201000142.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010238",
-          "author": null,
-          "description": "（中央社台北1日電）中國商務部及海關總署昨天公布，對部分腿式機器人相關物項實施出口管制。在上海上市、研發及生產機器人的宇樹科技今天股價下跌，收盤下跌8.04%。",
-          "link": "https://www.cna.com.tw/news/acn/202612010238.aspx",
-          "publishedOn": "2026-12-01T09:05:36.000Z",
-          "wordCount": 751,
-          "title": "中國對部分腿式機器人實施出口管制　宇樹科技股價下挫",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010234",
-          "author": null,
-          "description": "（中央社記者廖文綺台北1日電）海基會今天召開董監事聯席會議，會中同意蘇嘉全續任海基會董事長，他致詞時表示，兩岸溝通的大門不應關閉，也不應設置政治障礙阻礙交流互動，呼籲中國大陸，秉持對等、尊嚴的原則恢復交流對話。",
-          "link": "https://www.cna.com.tw/news/acn/202612010234.aspx",
-          "publishedOn": "2026-12-01T08:59:25.000Z",
-          "wordCount": 757,
-          "title": "蘇嘉全續任海基會董事長　籲中國勿設政治障礙阻礙兩岸交流",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1024x768_wmky_0_C20261201000112.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010226",
-          "author": null,
-          "description": "（中央社記者李雅雯上海1日電）上海地鐵時隔21年調升票價，票價新制今天起實施。對於高頻率、長距離通勤者推出的軌道交通計次票在今天上午通勤高峰時間一度出現當機狀況，上海地鐵對此表示歉意。",
-          "link": "https://www.cna.com.tw/news/acn/202612010226.aspx",
-          "publishedOn": "2026-12-01T08:48:08.000Z",
-          "wordCount": 761,
-          "title": "時隔21年調升　上海地鐵票價新制上路",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1024x768_wmky_0_C20261201000107.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010223",
-          "author": null,
-          "description": "（中央社台北1日電）據新華社報導，中國申報的「中餐—中國人關於食物烹飪及享用的知識和實踐」，在福建廈門召開的聯合國教科文組織保護非物質文化遺產政府間委員會第21屆常會上通過評審，列入聯合國教科文組織人類非物質文化遺產代表作名錄。",
-          "link": "https://www.cna.com.tw/news/acn/202612010223.aspx",
-          "publishedOn": "2026-12-01T08:44:01.000Z",
-          "wordCount": 745,
-          "title": "「中餐」申請聯合國非物質文化遺產成功",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010216",
-          "author": null,
-          "description": "（中央社台北1日電）據環球時報報導，中國外交部發言人毛寧今天在例行記者會上表示，為進一步擴大高水準對外開放，持續便利中外人員往來，中方決定將對49國單方面免簽政策延長至2028年12月31日。",
-          "link": "https://www.cna.com.tw/news/acn/202612010216.aspx",
-          "publishedOn": "2026-12-01T08:33:46.000Z",
-          "wordCount": 745,
-          "title": "中國對49國單方面免簽延長2年",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010193",
-          "author": null,
-          "description": "（中央社台北1日電）「說好的入冬，怎麼這麼暖和？」據中國氣象部門，截至昨天下午3時，中國各地超過110個氣象觀測站刷新11月下旬最高氣溫歷史極值，一輪破紀錄的暖熱正來襲。",
-          "link": "https://www.cna.com.tw/news/acn/202612010193.aspx",
-          "publishedOn": "2026-12-01T07:48:57.000Z",
-          "wordCount": 750,
-          "title": "冬天去哪兒了？12月中國罕見大回暖",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_953661245416_0.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010159",
-          "author": null,
-          "description": "（中央社台北1日電）中國官媒新華社報導，北韓領導人金正恩已於今天下午抵達北京。金正恩是應中共總書記、中國國家主席習近平邀請對中國進行國是訪問。",
-          "link": "https://www.cna.com.tw/news/acn/202612010159.aspx",
-          "publishedOn": "2026-12-01T06:39:43.000Z",
-          "wordCount": 758,
-          "title": "中國官媒：金正恩抵達北京",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010131",
-          "author": null,
-          "description": "（中央社記者張謙香港1日電）由亞洲奧林匹克理事會主導籌備成立的亞洲體育律師協會，已確定將總部和秘書處設在香港。",
-          "link": "https://www.cna.com.tw/news/acn/202612010131.aspx",
-          "publishedOn": "2026-12-01T05:41:42.000Z",
-          "wordCount": 781,
-          "title": "亞洲體育律師協會總部設香港",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010127",
-          "author": null,
-          "description": "（中央社記者李雅雯上海1日電）中國今年迎來大學畢業生1270萬人，規模創新高。有青年求職者待業迄今5個月未覓得工作，直言就業市場「挺難的」，競爭者太多、競爭太激烈；也有求職者對於就業市場樂觀看待。",
-          "link": "https://www.cna.com.tw/news/acn/202612010127.aspx",
-          "publishedOn": "2026-12-01T05:35:33.000Z",
+          "description": "（中央社北京2日綜合外電報導）4名知情人士說，美國對中國取得先進晶片祭出新的出口限制後，中國科技業巨擘騰訊、阿里巴巴和字節跳動正將明年用於採購輝達（Nvidia）晶片與海外算力的部分預算轉給中國業者。",
+          "link": "https://www.cna.com.tw/news/acn/202612030009.aspx",
+          "publishedOn": "2026-12-02T18:50:21.000Z",
           "wordCount": 763,
-          "title": "中國青年找工作　求職者：競爭太激烈",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/1024x768_wmky_0_C20261201000058.jpg"
-        },
-        {
-          "id": "CNA/2026-12-01/202612010085",
-          "author": null,
-          "description": "（中央社記者張淑伶北京1日電）中國社會「舉報」（檢舉）文化成風，連官媒都呼籲注意惡意舉報問題。有民眾認為，「舉報有用」是這種現象的根本原因，而當前社會上不包容差異的情況確實越來越嚴重。",
-          "link": "https://www.cna.com.tw/news/acn/202612010085.aspx",
-          "publishedOn": "2026-12-01T03:54:00.000Z",
-          "wordCount": 749,
-          "title": "中國舉報文化成風　民眾：社會越來越不包容差異",
+          "title": "路透：美加強晶片管制後  騰訊阿里巴巴字節跳動加買中製品",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-12-01/202612010077",
+          "id": "CNA/2026-12-02/202612020342",
           "author": null,
-          "description": "（中央社記者李雅雯上海1日電）數家機構釋出中國經濟明年走勢預判數據。高盛評估，中國明年經濟成長率為4.5%，「外強內弱」格局不變，中國民生銀行預判落在4.5%左右；花旗看法保守，給出預測值4.1%。",
-          "link": "https://www.cna.com.tw/news/acn/202612010077.aspx",
-          "publishedOn": "2026-12-01T03:41:43.000Z",
-          "wordCount": 749,
-          "title": "中國2027年經濟成長率　高盛預判落在4.5%",
+          "description": "（中央社台北2日電）日本東京JR馬喰町站日前發生女大學生遭中國籍男留學生推落月台身亡事件，據X平台帳號「李老師不是你老師」貼文指出，中國多家官媒報導的影片遭微信下架。",
+          "link": "https://www.cna.com.tw/news/acn/202612020342.aspx",
+          "publishedOn": "2026-12-02T15:07:54.000Z",
+          "wordCount": 754,
+          "title": "中國留學生東京推人落軌亡案新聞影片　中國社群平台下架",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-12-01/202612010060",
+          "id": "CNA/2026-12-02/202612020337",
           "author": null,
-          "description": "（中央社台北1日電）「求是」雜誌11月30日刊出中共總書記習近平在去年11月28日於中共20屆中央政治局第23次集體學習時的講話，強調「使互聯網（網路）成為思想引領、道德培育、文化傳承的重要陣地」，習近平重申「過不了互聯網這一關，就過不了長期執政這一關」。",
-          "link": "https://www.cna.com.tw/news/acn/202612010060.aspx",
-          "publishedOn": "2026-12-01T03:20:07.000Z",
-          "wordCount": 760,
-          "title": "習近平：過不了互聯網這一關　就過不了長期執政這一關",
+          "description": "（中央社台北2日電）中國10天內公布5名省級高官因受受賄罪判死緩或無期徒刑，總計受賄金額逾人民幣12.8億元（新台幣63.4億元）。最新一宗是中共內蒙古自治區黨委前副書記、自治區政府前主席王莉霞被判無期徒刑。",
+          "link": "https://www.cna.com.tw/news/acn/202612020337.aspx",
+          "publishedOn": "2026-12-02T14:30:40.000Z",
+          "wordCount": 752,
+          "title": "中國10天5涉貪省級高官　重判死緩或無期徒刑",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-12-01/202612010047",
+          "id": "CNA/2026-12-02/202612020330",
           "author": null,
-          "description": "（中央社台北1日電）中國加大力度打擊跨境賭博，「跨境賭博防治條例」預計明年上路，包括暫時禁止受處罰者出境和防範涉賭資金轉移等。",
-          "link": "https://www.cna.com.tw/news/acn/202612010047.aspx",
-          "publishedOn": "2026-12-01T02:42:38.000Z",
-          "wordCount": 749,
-          "title": "中國打擊跨境賭博　防範涉賭資金轉移",
+          "description": "（中央社記者張淑伶北京2日電）中國政壇持續「打虎」，最新被查的是曾任中共海南省委書記、湖南省委書記沈曉明。他是醫學領域專家、現任中共中央委員。",
+          "link": "https://www.cna.com.tw/news/acn/202612020330.aspx",
+          "publishedOn": "2026-12-02T13:53:25.000Z",
+          "wordCount": 758,
+          "title": "中國反腐再打虎　現任中共中央委員沈曉明被查",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-12-01/202612010025",
+          "id": "CNA/2026-12-02/202612020323",
           "author": null,
-          "description": "（中央社記者張謙香港1日電）據報導，由商界名人潘石屹和任志強等人士成立並標榜民主治理的中國慈善機構「阿拉善SEE生態協會」已經改名，並且強化黨建工作。",
-          "link": "https://www.cna.com.tw/news/acn/202612010025.aspx",
-          "publishedOn": "2026-12-01T01:39:50.000Z",
-          "wordCount": 745,
-          "title": "港媒：中國民間NGO阿拉善協會改名並強化黨建",
+          "description": "（中央社台北2日電）中日關係持續緊張。共軍東部戰區今天發布消息，東部戰區近日派遣軍機在東海相關空域戰備巡航，並聲稱這是對「日方近期一系列侵權挑釁活動」的回應。",
+          "link": "https://www.cna.com.tw/news/acn/202612020323.aspx",
+          "publishedOn": "2026-12-02T13:17:05.000Z",
+          "wordCount": 752,
+          "title": "中國發布軍機東海戰備巡航　聲稱回應日本侵權挑釁",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-11-30/202611300302",
+          "id": "CNA/2026-12-02/202612020315",
           "author": null,
-          "description": "（中央社記者張淑伶北京30日電）新當選金門縣長陳玉珍今天與國民黨副主席張榮恭一行到北京會見中國大陸國台辦主任宋濤，引發關注。陳玉珍說，她向宋濤表達希望多開放大陸各省觀光客赴金門旅遊，以及金門產品能銷往大陸。",
-          "link": "https://www.cna.com.tw/news/acn/202611300302.aspx",
-          "publishedOn": "2026-11-30T14:04:12.000Z",
+          "description": "（中央社台北2日電）中國大陸國台辦說金廈大橋及廈門翔安機場將便利廈門、金門兩地民眾交通。陸委會今天表示，兩岸公共工程建設涉及國家安全與政府公權力行使，非中方可片面決定；為確保國家安全及利益，政府無推動跨境基礎建設的政策及規劃。",
+          "link": "https://www.cna.com.tw/news/acn/202612020315.aspx",
+          "publishedOn": "2026-12-02T12:34:47.000Z",
+          "wordCount": 752,
+          "title": "陸談金廈大橋、翔安機場  陸委會：無跨境建設規劃",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020288",
+          "author": null,
+          "description": "（中央社台北2日電）中國國務院總理李強今天在廈門與10位國際經濟組織負責人舉行「1+10」對話會。李強表示，中國經濟融入世界經濟、與世界共同發展的決心不會變。國際經濟組織負責人則提及維護多邊主義和供應鏈穩定。",
+          "link": "https://www.cna.com.tw/news/acn/202612020288.aspx",
+          "publishedOn": "2026-12-02T10:58:50.000Z",
+          "wordCount": 780,
+          "title": "對話10大國際經濟組織　李強：融入世界經濟決心不變",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020264",
+          "author": null,
+          "description": "（中央社北京2日綜合外電報導）北韓官媒報導，正在北京進行歷史性國是訪問的北韓領導人金正恩告訴中國國家主席習近平，發展兩國關係是北韓的「首要戰略任務」。",
+          "link": "https://www.cna.com.tw/news/acn/202612020264.aspx",
+          "publishedOn": "2026-12-02T09:36:57.000Z",
+          "wordCount": 786,
+          "title": "金正恩訪北京會習近平　稱發展兩國關係是北韓首要戰略任務",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261202/619x325_878164815220.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020263",
+          "author": null,
+          "description": "（中央社記者汪淑芬台北2日電）中國今天宣布新增部分台灣釋迦果園與包裝廠註冊，也就是這些果園的鳳梨釋迦獲准輸入中國。農業部說，中國的做法不符合國際規範，不但無助台灣農產外銷，反造成傷害。",
+          "link": "https://www.cna.com.tw/news/aloc/202612020263.aspx",
+          "publishedOn": "2026-12-02T09:35:55.000Z",
+          "wordCount": 752,
+          "title": "中國新增部分釋迦輸入  農業部：無助台灣農產外銷",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020258",
+          "author": null,
+          "description": "（中央社台北2日電）韓聯社引述北京消息人士報導，北韓領導人金正恩今天下午乘坐專用列車離開北京，可能前往天津，之後可能經天津返回北韓。另據新華社報導，金正恩伉儷離開北京前與中國國家主席習近平伉儷茶敘。",
+          "link": "https://www.cna.com.tw/news/acn/202612020258.aspx",
+          "publishedOn": "2026-12-02T09:19:44.000Z",
+          "wordCount": 768,
+          "title": "金正恩專列離開北京可能赴天津　行前與習近平茶敘",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020183",
+          "author": null,
+          "description": "（中央社記者李雅雯上海2日電）巴西延長對中國公民短期免簽政策，俄羅斯表態擬將延長。中國外交部先前宣布，對49國單方面免簽政策延長至2028年12月31日，這49國也包括巴西、俄羅斯。",
+          "link": "https://www.cna.com.tw/news/acn/202612020183.aspx",
+          "publishedOn": "2026-12-02T06:52:01.000Z",
           "wordCount": 750,
-          "title": "新科縣長陳玉珍：見宋濤盼開放陸客遊金門、產品銷陸",
+          "title": "巴西延長對中國公民免簽政策",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-11-30/202611300274",
+          "id": "CNA/2026-12-02/202612020158",
           "author": null,
-          "description": "（中央社記者廖文綺台北30日電）九合一選舉落幕，學者今天分析，中國對台政策基本原則並未改變，但可能依地方執政版圖採取差異化策略，透過觀光、農產品採購及城市交流等方式營造「交流紅利」，並藉此對中央政府施壓。",
-          "link": "https://www.cna.com.tw/news/acn/202611300274.aspx",
-          "publishedOn": "2026-11-30T12:03:06.000Z",
-          "wordCount": 789,
-          "title": "九合一選後　學者：北京恐對藍綠縣市差異看待以施壓中央",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261130/1024x768_wmky_0_C20261130000138.jpg"
+          "description": "（中央社記者李雅雯上海2日電）第13屆中國－中亞合作論壇今天在江蘇南京開幕，主題為「踐行中國－中亞精神、推動地方互利合作」。中國全國政協副主席沈躍躍表示，將推動更加緊密的中國－中亞命運共同體。",
+          "link": "https://www.cna.com.tw/news/acn/202612020158.aspx",
+          "publishedOn": "2026-12-02T05:58:07.000Z",
+          "wordCount": 754,
+          "title": "中國－中亞合作論壇　北京強化中亞國家合作",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
         {
-          "id": "CNA/2026-11-30/202611300258",
+          "id": "CNA/2026-12-02/202612020155",
           "author": null,
-          "description": "（中央社記者廖文綺台北30日電）九合一選舉日前落幕，陸委會副主委沈有忠今天表示，中共這次以各種手段介選，更企圖破壞民主，並影響2028年總統大選。他強調，此次選舉並未改變兩岸關係的基本格局，研判未來中共對台將持續「兩促兩反」（促統、促融合；反獨、反介入）等政策。",
-          "link": "https://www.cna.com.tw/news/acn/202611300258.aspx",
-          "publishedOn": "2026-11-30T10:56:30.000Z",
-          "wordCount": 789,
-          "title": "沈有忠：九合一結果未影響兩岸格局　中共將持續「兩促兩反」",
+          "description": "（中央社記者張謙香港2日電）國際刑警組織全體大會正在香港舉行，港府為預防恐襲在全港範圍實施臨時禁飛令，但一名中國大陸男子無視禁令，今早在港島中環放飛無人機，結果被警方逮捕。",
+          "link": "https://www.cna.com.tw/news/acn/202612020155.aspx",
+          "publishedOn": "2026-12-02T05:57:00.000Z",
+          "wordCount": 752,
+          "title": "中國籍男子無視國際刑警大會期間禁飛令  被港警逮捕",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020153",
+          "author": null,
+          "description": "（中央社記者張淑伶北京2日電）台灣九合一地方選舉結束，藍綠執政版圖出現消長，相關議題成為今天中國大陸國台辦記者會焦點。國台辦發言人朱鳳蓮重申陸方立場，並稱與國民黨及相關縣市的交往仍有重要意義。",
+          "link": "https://www.cna.com.tw/news/acn/202612020153.aspx",
+          "publishedOn": "2026-12-02T05:52:56.000Z",
+          "wordCount": 757,
+          "title": "國台辦記者會聚焦九合一選舉　陸方稱國共交流仍重要",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261202/1152x768_wmky_06879628250_c20260603000021.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020138",
+          "author": null,
+          "description": "（中央社記者張淑伶北京2日電）當前兩岸航班未完全恢復，每週執飛航班比起2020年前僅約1/3強。中國大陸國台辦發言人朱鳳蓮今天表示，對於明年春節加班機規劃，陸方積極做好準備工作。",
+          "link": "https://www.cna.com.tw/news/acn/202612020138.aspx",
+          "publishedOn": "2026-12-02T05:05:21.000Z",
+          "wordCount": 760,
+          "title": "兩岸航班航線減少  國台辦稱做好2027春節加班機準備",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261202/1152x768_wmky_0_C20261202000057.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020137",
+          "author": null,
+          "description": "（中央社台北2日電）中國期刊「咬文嚼字」自2008年起每年年終都會發表年度「十大流行語」，今年的10大流行語包括「詞元」、「手搓」、「一人公司」、「不燒心」等，半數都與人工智慧（AI）直接或間接相關。",
+          "link": "https://www.cna.com.tw/news/acn/202612020137.aspx",
+          "publishedOn": "2026-12-02T05:00:19.000Z",
+          "wordCount": 756,
+          "title": "2026中國10大流行語  半數與AI相關",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020126",
+          "author": null,
+          "description": "（中央社台北2日電）中共中央組織部排名第1的副部長黃建發今天在人民日報發文指出，中國少數黨政幹部包括高級幹部黨性不強，貫徹落實中共中央重大決策部署不力，且有的幹部鬥爭精神不足，嚴重影響中共的事業發展，且黨內存在的思想不純等問題尚未根本解決。",
+          "link": "https://www.cna.com.tw/news/acn/202612020126.aspx",
+          "publishedOn": "2026-12-02T04:41:55.000Z",
+          "wordCount": 754,
+          "title": "中共中組部：有幹部鬥爭精神不足  黨內思想不純問題未根治",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020114",
+          "author": null,
+          "description": "（中央社台北2日電）剛辭世的「股神」巴菲特2000年起舉辦慈善午餐拍賣活動，累計總籌款金額已突破8000萬美元，4名中國企業家及投資界人士曾經出席，與巴菲特近距離進行商業投資和人生經驗交流。",
+          "link": "https://www.cna.com.tw/news/acn/202612020114.aspx",
+          "publishedOn": "2026-12-02T04:19:29.000Z",
+          "wordCount": 775,
+          "title": "巴菲特慈善午餐累計籌款逾8000萬美元  中國4名富豪曾赴宴",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020112",
+          "author": null,
+          "description": "（中央社記者張淑伶台北2日電）台灣九合一選舉剛落幕，中國海關總署日前公布新增一批台灣釋迦包裝廠及果園。對於選後「由藍轉綠」縣市的農產品輸陸是否會受影響，國台辦方面今天重提「九二共識、反對台獨」是交流合作基礎的舊調。",
+          "link": "https://www.cna.com.tw/news/acn/202612020112.aspx",
+          "publishedOn": "2026-12-02T04:13:25.000Z",
+          "wordCount": 760,
+          "title": "九合一藍綠版圖變  國台辦重彈縣市經貿交流需政治基礎舊調",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261202/1152x768_wmky_0_C20261202000057.jpg"
+        },
+        {
+          "id": "CNA/2026-12-02/202612020095",
+          "author": null,
+          "description": "（中央社記者李雅雯上海2日電）美國「股神」巴菲特逝世，享壽96歲。巴菲特的投資生涯僅碰過兩家中國公司股票，分別為中國石油、比亞迪，均是透過港股買入；巴菲特從未直接買入中國A股。",
+          "link": "https://www.cna.com.tw/news/acn/202612020095.aspx",
+          "publishedOn": "2026-12-02T03:32:48.000Z",
+          "wordCount": 782,
+          "title": "巴菲特投資生涯僅碰過2家中企　從未直接買入中國A股",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261202/1080x720_wmkn_484936041209_0.jpg"
         }
       ]
     },
@@ -640,404 +640,404 @@
       "siteUrl": "https://news.ltn.com.tw/list/breakingnews/world",
       "articles": [
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660017",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661322",
           "author": null,
-          "description": "日本東京JR馬喰町站昨天發生女大學生遭中國籍男留學生推落月台身亡事件，嫌疑人張雨軒案發前要求母親赴日探望，遭拒後竟萌生犯案念頭，供稱「以為殺人被判死刑，就能見到母親」。監視器拍到他案發前在月...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660017",
-          "publishedOn": "2026-12-01T14:38:53.000Z",
-          "wordCount": 11395,
-          "title": "中國留學生涉推女大生落軌亡 日警研判有計畫犯案",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpqtjHHR.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659990",
-          "author": null,
-          "description": "輝達（Nvidia）執行長黃仁勳今天上午抵美國國會接受閉門約談，可能面臨國安、與美國總統川普關係、企業文化、接班、人工智慧（AI）產業風險等5大拷問。\r\n\r\n美國聯邦眾議院外交委員會（Hou...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659990",
-          "publishedOn": "2026-12-01T14:16:32.000Z",
-          "wordCount": 11397,
-          "title": "黃仁勳抵美國會接受約談 國安、AI風險及接班等議題受矚",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php0lE4q7.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660001",
-          "author": null,
-          "description": "輝達執行長黃仁勳今天現身美國國會，出席聯邦眾議院外交委員會及中國特別委員會的聯席約談。這是黃仁勳在先進晶片可能流入中國，及疑似涉及國安的婚外情事件後首度公開現身。\r\n\r\n身著藍色西裝及領帶的...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660001",
-          "publishedOn": "2026-12-01T14:04:31.000Z",
-          "wordCount": 11384,
-          "title": "黃仁勳現身美國國會 就晶片與婚外情風波接受閉門約談",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpe20IyB.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659970",
-          "author": null,
-          "description": "北韓領導人金正恩1日赴中國進行首次國是訪問，與中國國家主席習近平會談。分析指出，金正恩尋求加強與中國的經濟合作，為俄烏戰爭終有一天結束預做準備；習近平則可藉此為可能於本月20國...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659970",
-          "publishedOn": "2026-12-01T14:01:59.000Z",
-          "wordCount": 11392,
-          "title": "金正恩首度對中國國是訪問 習、金各有盤算 川普是關鍵",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659970_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659948",
-          "author": null,
-          "description": "英國首相柏南（Andy Burnham）表示，英國駐烏克蘭大使的官邸今（1日）被俄軍空襲碎片擊中，導致輕微受損，所幸沒有人員受傷。\r\n\r\n柏南在聲明中說：「今天早上，俄羅斯對基輔...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659948",
-          "publishedOn": "2026-12-01T13:55:13.000Z",
-          "wordCount": 11366,
-          "title": "遭俄軍空襲波及！英駐烏克蘭大使官邸輕微受損、無人受傷",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpuAUING.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659996",
-          "author": null,
-          "description": "烏克蘭加強對俄羅斯的無人機攻擊，已嚴重干擾俄國首都的航空交通。路透分析俄國民航數據發現，莫斯科三大機場今年前11個月航班起降架次，較去年同期減少3.6%，尤其是在今年夏天期間。...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659996",
-          "publishedOn": "2026-12-01T13:48:21.000Z",
-          "wordCount": 11380,
-          "title": "無人機攻勢衝擊莫斯科3大機場   烏示警俄空域不安全",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659996_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659942",
-          "author": null,
-          "description": "伊朗革命衛隊海軍一名高階官員今（1）日表示，為了反制美國的海上封鎖，伊朗已擬定行動計畫，近期就會付諸實行，美國的軍事及民用目標都可能成為報復對象。\r\n\r\n《路透》報導，革命衛隊海...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659942",
-          "publishedOn": "2026-12-01T13:25:26.000Z",
-          "wordCount": 11380,
-          "title": "反制美國海上封鎖 伊朗革命衛隊：鎖定軍事民用目標",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpS3NwN0.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659933",
-          "author": null,
-          "description": "日本文化廳今天表示，聯合國教育、科學及文化組織（UNESCO）正在中國廈門召開政府間委員會會議，已決議將日本政府申請的「書道」列入非物質文化遺產名錄。這是日本繼2024年「傳統釀酒技藝」後，...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659933",
-          "publishedOn": "2026-12-01T13:04:41.000Z",
+          "description": "美國媒體MS NOW報導，一位匿名知情人士透露，美國總統川普與輝達（Nvidia）執行長黃仁勳考慮於4日（週五）同台亮相。\n\n川普將前往美國亞利桑那州鳳凰城，出席台積電擴廠動土典禮。台積電正...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661322",
+          "publishedOn": "2026-12-02T19:36:03.000Z",
           "wordCount": 11368,
-          "title": "日本「書道」申遺成功 成為第24項非物質文化遺產",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php8IgFGn.jpg"
+          "title": "台積電動土典禮　美媒：川普與黃仁勳擬同台亮相",
+          "imageUrl": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659946",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661315",
           "author": null,
-          "description": "11月30日，就讀日本千葉縣四街道市的19歲大一學生簗瀨遙，在JR總武快速線馬喰町站（位於東京都中央區）遭電車撞擊身亡。據友人表示，她生前「對誰都很溫柔」，認識她的人都難以接受這...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659946",
-          "publishedOn": "2026-12-01T12:37:32.000Z",
-          "wordCount": 11382,
-          "title": "日本19歲「溫柔」女大生遭推落軌道亡！青梅竹馬悲慟難接受",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpuFyKCx.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659881",
-          "author": null,
-          "description": "希臘資安官員與消息人士今（1日）指出，希臘外交部與司法部近期遭到嚴重網路攻擊，幕後黑手可能是中國駭客團體。\r\n\r\n《路透》報導，這名不願具名的消息人士透露，這次攻擊情況似乎相當嚴...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659881",
-          "publishedOn": "2026-12-01T11:28:28.000Z",
-          "wordCount": 11376,
-          "title": "希臘政府部門內網遭駭 資安首長：恐是中國駭客",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpSh81sb.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659848",
-          "author": null,
-          "description": "英國首相柏南（Andy Burnham）11月30日警告，人工智慧（AI）的發展已來到臨界點，技術進步速度之快已可能超出人類掌控能力，世界亟需建立安全規範。\r\n\r\n柏南將管控A...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659848",
-          "publishedOn": "2026-12-01T10:36:27.000Z",
-          "wordCount": 11384,
-          "title": "AI發展已達臨界點！英相提「曼徹斯特協定」建護欄防失控",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659848_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659827",
-          "author": null,
-          "description": "今年10月才向來訪的蘋果公司（Apple）執行董事長庫克（Tim Cook）承諾持續優化營商環境的中共上海市委書記陳吉寧，不到2個月便從官方媒體消失，並因涉嫌「嚴重違紀違法」...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659827",
-          "publishedOn": "2026-12-01T10:16:26.000Z",
-          "wordCount": 11394,
-          "title": "金融時報揭陳吉寧落馬內幕：力挺美企350億美元併購惹怒發改委 陳希失勢難保人",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659827_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659823",
-          "author": null,
-          "description": "美國和以色列聯合對伊朗戰爭以來，伊朗頻頻攻擊航行荷姆茲海峽的船隻，現在德黑蘭正擴大攻擊目標，除了油輪和商船，也將矛頭指向協助大型船隻穿越這處海峽的拖船，升高航經荷姆茲海峽的風險...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659823",
-          "publishedOn": "2026-12-01T10:09:03.000Z",
+          "description": "烏克蘭官員表示，俄羅斯2日對烏克蘭發動無人機與飛彈襲擊，造成至少17人喪生，包括首都基輔及其郊區的8人，基輔歷史中心區與德國大使館均在遇襲範圍內。隨著冬季來臨，莫斯科加劇對烏...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661315",
+          "publishedOn": "2026-12-02T18:53:02.000Z",
           "wordCount": 11389,
-          "title": "不只打油輪！伊朗攻擊拖船  升高航經荷姆茲風險、成本",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659823_1_1.jpg"
+          "title": "俄無人機與飛彈猛轟烏克蘭釀17死 德國駐基輔使館也遭波及受損",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661315_1_1.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659661",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661319",
           "author": null,
-          "description": "聯合國開發計畫署（UNDP）週二（1日）發表最新「人類發展指數」（HDI）報告指出，排除武漢肺炎疫情（COVID-19）時期，全球人類發展進程已放緩至的歷史新低點。目前預測，全球...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659661",
-          "publishedOn": "2026-12-01T09:56:23.000Z",
-          "wordCount": 11374,
-          "title": "人類發展指數創新低 聯合國預估晚30年才能邁入「極高發展水準」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpWVH4nq.jpg"
+          "description": "韓聯社報導，知情人士今天表示，北韓領導人金正恩已結束對中國的首次國是訪問，似乎已搭乘專用列車啟程返國。\n\n多名知情人士指出，金正恩據信已於昨天深夜在天津一處車站搭乘返北韓專用列車。天津是中國...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661319",
+          "publishedOn": "2026-12-02T18:45:04.000Z",
+          "wordCount": 11362,
+          "title": "韓聯社：金正恩結束訪中行程　似搭專用列車返國",
+          "imageUrl": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659702",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661316",
           "author": null,
-          "description": "據新華社報導，中國申報的「中餐—中國人關於食物烹飪及享用的知識和實踐」，在福建廈門召開的聯合國教科文組織保護非物質文化遺產政府間委員會第21屆常會上通過評審，列入聯合國教科文組織人類非物質文...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659702",
-          "publishedOn": "2026-12-01T09:22:16.000Z",
-          "wordCount": 11361,
-          "title": "「中餐」申請聯合國非物質文化遺產成功",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpOMrWEO.jpg"
+          "description": "美國聯邦參議院銀行委員會今天表示，商務部長盧特尼克已同意於12月17日宣誓作證。他將面臨質問，內容涉及他本人及商務部在監督輝達晶片出口，以及晶片可能轉運至中國一事上所扮演的角色。\n\n美國財經...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661316",
+          "publishedOn": "2026-12-02T18:21:03.000Z",
+          "wordCount": 11371,
+          "title": "輝達晶片轉運中國疑雲　美商務部長同意12/17赴參院作證",
+          "imageUrl": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659694",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661281",
           "author": null,
-          "description": "以色列軍方表示，以色列定居者1日凌晨襲擊約旦河西岸的泰貝村（Taybeh）及阿布德村（Aboud），期間縱火焚燒教堂，並燒毀1名神父的車輛。對此美國駐以色列大使赫克比（Mike...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659694",
-          "publishedOn": "2026-12-01T08:59:00.000Z",
+          "description": "20歲中國籍留學生張雨軒，前天（11/30）在日本東京JR馬喰町站月台上，隨機將不認識的19歲女大生推落軌害其慘死。目前中國政府尚未對此案做出任何回應，有對此相當不滿的日本議員帶...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661281",
+          "publishedOn": "2026-12-02T15:58:08.000Z",
+          "wordCount": 11394,
+          "title": "推人落軌案大炎上！日本民眾包圍中國大使館抗議  中方氣噗噗趕人",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php101q7Z.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661096",
+          "author": null,
+          "description": "20歲中國籍留學生張雨軒，前天（11/30）在日本東京JR馬喰町站月台上，隨機將不認識的19歲女大生推落軌害其慘死。此案在日網大炎上，沒想到有小粉紅在日本網友最常用的社群X平台試...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661096",
+          "publishedOn": "2026-12-02T15:34:16.000Z",
+          "wordCount": 11407,
+          "title": "中國留學生東京推女大生落軌！小粉紅扯「台灣人幹的」遭日網友灌爆",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpybSrXn.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661288",
+          "author": null,
+          "description": "英國外交大臣米勒班（Ed Miliband）1日宣布，因中國駐倫敦兩處外交據點人員被拍到揮舞疑似非法的電擊槍，且中方拒絕放棄外交豁免權，英方已召見中國駐英大使鄭澤光提出正式抗...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661288",
+          "publishedOn": "2026-12-02T15:28:06.000Z",
+          "wordCount": 11393,
+          "title": "中國駐英使館人員拿電擊槍威脅抗議者 北京強硬拒配合調查",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661288_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661280",
+          "author": null,
+          "description": "中國與英國因中國駐倫敦外交機構人員涉嫌持電擊武器與示威者對峙一事再生爭議。英國政府認為相關行為不可接受，1日已召見中國駐英大使鄭澤光表達關切；中國2日則反駁英方批評，指英國未...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661280",
+          "publishedOn": "2026-12-02T14:58:39.000Z",
+          "wordCount": 11382,
+          "title": "中國使館人員涉持電擊棍威脅示威者 英國召見中國大使抗議",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661280_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661263",
+          "author": null,
+          "description": "儘管美國官員聲稱，伊朗的飛彈計畫已在美國和以色列的猛烈空襲下遭到重創，但西方官員透露，俄羅斯飛彈專家正協助伊朗打造洲際彈道飛彈（ICBM）的關鍵組件，代表莫斯科對德黑蘭飛彈與...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661263",
+          "publishedOn": "2026-12-02T14:47:51.000Z",
+          "wordCount": 11391,
+          "title": "俄羅斯助拳伊朗洲際飛彈  華爾街日報：射程恐涵蓋美國、全歐洲",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661263_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661277",
+          "author": null,
+          "description": "中國10天內公布5名省級高官因受受賄罪判死緩或無期徒刑，總計受賄金額逾人民幣12.8億元（新台幣63.4億元）。最新一宗是中共內蒙古自治區黨委前副書記、自治區政府前主席王莉霞被判無期徒刑。\r...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661277",
+          "publishedOn": "2026-12-02T14:46:02.000Z",
+          "wordCount": 11393,
+          "title": "中國10天5涉貪省級高官 重判死緩或無期徒刑",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phps5dAmG.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661247",
+          "author": null,
+          "description": "中國政壇持續「打虎」，最新被查的是曾任中共海南省委書記、湖南省委書記沈曉明。他是醫學領域專家、現任中共中央委員。\r\n\r\n央視新聞今天報導，第14屆全國人大社會建設委員會副主任委員沈曉明涉嫌嚴...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661247",
+          "publishedOn": "2026-12-02T14:43:27.000Z",
           "wordCount": 11396,
-          "title": "以定居者焚燒教堂 美大使籲逮捕「以色列恐怖分子」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpjAT2pw.jpg"
+          "title": "中國反貪腐再打虎 現任中共中央委員沈曉明被查",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpEhedr5.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659699",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661252",
           "author": null,
-          "description": "華爾街日報披露，美國國務卿魯比歐（Marco Rubio）今年春天主導一份高度機密備忘錄，成為引爆輝達（Nvidia）執行長黃仁勳醜聞的導火線。魯比歐長期不滿中國企業取得輝達...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659699",
-          "publishedOn": "2026-12-01T08:58:10.000Z",
+          "description": "中國經濟成長乏力，青年失業率居高不下，大學畢業生的就業問題持續受到關注。中國官方數據顯示，2027屆大學畢業生人數將達1299萬人，再創歷史新高紀錄，而從今年9月20日啟動的2...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661252",
+          "publishedOn": "2026-12-02T14:29:22.000Z",
+          "wordCount": 11384,
+          "title": "就業困難！中國明年大學畢業生1299萬  秋招職缺缺口高達747萬",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661252_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661241",
+          "author": null,
+          "description": "聯合國相關組織「國際移民組織」（IOM）2日表示，西非國家茅利塔尼亞外海發生1起「悲劇性」事件，1艘移民船因食物飲水耗盡恐有上百人喪生。目前並不清楚該移民船是否已沉沒。\r\n\r\n...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661241",
+          "publishedOn": "2026-12-02T14:12:42.000Z",
+          "wordCount": 11385,
+          "title": "西非移民船斷水糧 茅利塔尼亞外海恐逾百死",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661241_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661159",
+          "author": null,
+          "description": "中國籍女子楊蘭蘭（LanLan Yang）去年7月在澳洲雪梨酒後駕駛勞斯萊斯，將當地人撞成重傷，肇事後還高調炫富，她被懷疑是「紅三代」，甚至一度瘋傳是中國國家主席習近平海外私生女...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661159",
+          "publishedOn": "2026-12-02T13:40:11.000Z",
+          "wordCount": 11418,
+          "title": "曾傳是習近平私生女！楊蘭蘭酒駕勞斯萊斯撞人大逆轉 突改口認罪",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php4cGsfA.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660800",
+          "author": null,
+          "description": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日以「想見媽媽」為由，在東京JR馬喰町車站隨機將不認識的女大生推落軌道致死。事後不少中國網友循線挖掘張男成長經歷，發現他雖然...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660800",
+          "publishedOn": "2026-12-02T12:59:39.000Z",
+          "wordCount": 11561,
+          "title": "隨機推人落軌奪命！網起底中國留學生「從小被虎媽家暴變巨嬰」",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpGNlzaP.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661176",
+          "author": null,
+          "description": "美國戰爭部（國防部）政策次長柯伯吉（Elbridge Colby）1日說，美國無意扼殺中國或推動中國政權更迭，而是希望與北京維持「戰略穩定」關係。不過，華府仍將致力維持有利於...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661176",
+          "publishedOn": "2026-12-02T12:28:17.000Z",
+          "wordCount": 11391,
+          "title": "美戰爭部政策次長：美不尋求扼殺中國 盼與北京維持戰略穩定",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661176_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661045",
+          "author": null,
+          "description": "值此當地緊張情勢隨著巴布亞島（Papua，即新幾內亞島，New Guinea）西部（西巴布亞）宣布脫離荷蘭獨立滿65年之際，這個動盪頻仍的地區2日有數十棟建築遭不明人士縱火，造...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661045",
+          "publishedOn": "2026-12-02T10:59:30.000Z",
+          "wordCount": 11406,
+          "title": "印尼東部巴布亞省縱火案6死 不排除與當地獨立運動有關",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661045_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661067",
+          "author": null,
+          "description": "英國金融時報報導，在英國政府限縮部分國家學生簽證、迫使大學縮減外籍生招生的壓力下，英國高等學府為維持營收，正日益依賴中國留學生。根據英國高等教育統計局（HESA）最新公布的2...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661067",
+          "publishedOn": "2026-12-02T10:31:57.000Z",
+          "wordCount": 11419,
+          "title": "金融時報揭英國大學仰賴中生撐營收 20個碩士班中生占比破9成",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661067_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660957",
+          "author": null,
+          "description": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日晚間在東京JR馬喰町車站，隨機犯案，將不認識的19歲女大生推落軌道致死。張雨軒被捕後供稱，犯案動機是「想見在中國媽媽」；不...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660957",
+          "publishedOn": "2026-12-02T10:27:55.000Z",
+          "wordCount": 11456,
+          "title": "想見媽推人落軌奪命！中國留學生室友曝︰他媽案發3天前來過日本",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php77uuM8.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661070",
+          "author": null,
+          "description": "歐洲太空總署（ESA）2日公布銀河系及周邊宇宙首份全面性星圖，透過累積的3兆次觀測資料，辨識出26個休眠黑洞及550顆幾乎可以確認的系外行星，為研究銀河系結構與演化提供重要線...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661070",
+          "publishedOn": "2026-12-02T10:25:58.000Z",
+          "wordCount": 11379,
+          "title": "ESA公布蓋亞觀測動態星圖 發現26休眠黑洞、550顆系外行星",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5661070_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5661026",
+          "author": null,
+          "description": "訂閱【自由追新聞】\r\n全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5661026",
+          "publishedOn": "2026-12-02T09:34:36.000Z",
+          "wordCount": 11394,
+          "title": "自由說新聞》中國食安無下限！餐廳拿「擦狗屁股抹布」擦工作台… 竟還有更扯黑幕",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpy3JThw.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660883",
+          "author": null,
+          "description": "北約秘書長呂特（Mark Rutte）今（2）日表示，雖然北約刻意不說明白什麼情況會觸發第5條集體防禦條款，但俄羅斯其實非常清楚，北約對於俄羅斯混合戰的紅線在哪裡。\r\n\r\n《北大...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660883",
+          "publishedOn": "2026-12-02T09:34:34.000Z",
+          "wordCount": 11379,
+          "title": "警告俄國別踩線！北約秘書長：紅線在哪莫斯科心裡有數",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpyGhnGY.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660909",
+          "author": null,
+          "description": "英國2日宣布對俄羅斯實施新一輪制裁，目標鎖定為企圖發展太空武器的俄羅斯企業，以及協助推動克里姆林宮戰爭機器的科技與金融網路。英國在聲明中說，正採取行動遏制克里姆林宮在太空領域的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660909",
+          "publishedOn": "2026-12-02T08:51:53.000Z",
+          "wordCount": 11388,
+          "title": "英國對俄祭新一輪制裁 鎖定發展太空武器俄企及助俄金融網路",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpI6mo8v.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660832",
+          "author": null,
+          "description": "亞塞拜然總統阿利耶夫（Ilham Aliyev）1日贈送美國總統川普1條波斯風格地毯，且該地毯印有川普的肖像。川普對此禮物十分滿意，並稱其為「宏偉傑作」。\r\n\r\n根據美國有線電...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660832",
+          "publishedOn": "2026-12-02T08:42:23.000Z",
+          "wordCount": 11415,
+          "title": "亞塞拜然總統贈川普肖像波斯風地毯 川普大讚「宏偉傑作」",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php4EKZkM.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660915",
+          "author": null,
+          "description": "伊朗半官方通訊社「法斯通訊社」（Fars news agency）報導，1艘載運2800公噸俄羅斯進口玉米的貨船，2日清晨在伊朗北部裏海（Caspian Sea）沿岸港口安扎利...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660915",
+          "publishedOn": "2026-12-02T08:37:24.000Z",
+          "wordCount": 11400,
+          "title": "伊朗欲突破美封鎖！運俄玉米貨船沉沒 15人生死未卜",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/5660915_1_1.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660835",
+          "author": null,
+          "description": "美國輝達（Nvidia）晶片對中國出口管制爭議，商務部長盧特尼克（Howard Lutnick）先前傳出拒絕前往參議院銀行委員會作證，美媒踢爆他此舉是受到白宮的指示，目前盧特尼克...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660835",
+          "publishedOn": "2026-12-02T08:06:59.000Z",
           "wordCount": 11387,
-          "title": "魯比歐3度拒見黃仁勳  華爾街日報：藉對中鷹派立場鞏固川普信任",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659699_1_1.jpg"
+          "title": "盧特尼克一度拒絕赴國會作證 美媒踢爆受白宮指示",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpw3RSca.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659688",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660819",
           "author": null,
-          "description": "據環球時報報導，中國外交部發言人毛寧今天在例行記者會上表示，為進一步擴大高水準對外開放，持續便利中外人員往來，中方決定將對49國單方面免簽政策延長至2028年12月31日。\r\n\r\n中國目前除...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659688",
-          "publishedOn": "2026-12-01T08:56:32.000Z",
-          "wordCount": 11361,
-          "title": "中國對49國單方面免簽延長2年",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpwT9rZx.jpg"
+          "description": "美國聯邦航空總署（FAA）署長貝德福（Bryan Bedford）今天告訴國會議員，上個月全美航班停飛事件是電信線路故障加上新路由器安裝「不當」所致。\r\n\r\n法新社報導，貝德福告訴眾議院運輸...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660819",
+          "publishedOn": "2026-12-02T08:04:06.000Z",
+          "wordCount": 11397,
+          "title": "通訊故障釀禍！美航班11月大停飛  航空總署公布新細節",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpMY7wZ5.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659672",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660780",
           "author": null,
-          "description": "日本年末例行的「新語．流行語大賞」今天公布前10名與年度大賞，在米蘭冬奧為日本奪下史上首面花式滑冰金牌組合的三浦璃來與木原龍一，暱稱「璃來龍」（りくりゅう）獲選為年度大賞。「吉伊卡哇（現象）...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659672",
-          "publishedOn": "2026-12-01T08:42:39.000Z",
-          "wordCount": 11368,
-          "title": "日本年度流行語出爐  冬奧花滑金牌組合「璃來龍」獲大賞",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php82DUtY.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659602",
-          "author": null,
-          "description": "嚇死人！美國60歲男子布廷（Sean Boutin），11月24日在新罕布夏州黎巴嫩（Lebanon）因路怒事件撞車，警方後續竟在他車內搜出身分不明的人骨，詳細情況仍在調查中。\r...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659602",
-          "publishedOn": "2026-12-01T08:08:01.000Z",
-          "wordCount": 11377,
-          "title": "嚇壞！美國男子路怒撞車 警在車內搜出不明人骨",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpGEEnOT.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659598",
-          "author": null,
-          "description": "在台灣居住的日本人「日本人的歐吉桑」今日在臉書粉專貼出JR馬喰町站站口照片，提醒到日本旅遊的民眾，馬喰町站日前發生中國留學生推落日籍女大生跌下月台致死事件後，日本社會對外國人的排...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659598",
-          "publishedOn": "2026-12-01T08:07:37.000Z",
-          "wordCount": 11370,
-          "title": "中國留學生推女大生落軌致死日網炸鍋  在台日人發文叮嚀這件事",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpiW7ui7.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659579",
-          "author": null,
-          "description": "育有5名子女的法國女子柯尼格（Emilie Koenig），因涉嫌在敘利亞替伊斯蘭國（IS）從事宣傳活動，於11月30日被巴黎法院判處16年有期徒刑。\r\n\r\n根據《法新社》報導...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659579",
-          "publishedOn": "2026-12-01T08:05:55.000Z",
-          "wordCount": 11373,
-          "title": "盼孩子成為聖戰士戰死！法國5寶媽涉替伊斯蘭國宣傳 遭判16年徒刑",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php8YrAzs.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659558",
-          "author": null,
-          "description": "針對東京都中央區JR馬喰町站發生一名19歲女大生自月台遭推落軌道身亡的事件，涉殺人未遂罪嫌遭現行犯逮捕的20歲中國籍男嫌張雨軒，在警方的偵訊中透露其挑選目標的標準，聲稱「若是比自...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659558",
-          "publishedOn": "2026-12-01T07:45:17.000Z",
-          "wordCount": 11367,
-          "title": "「比自己矮小的女性就不會反抗」！中國留學生在東京隨機推人標準曝",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phprQsf7P.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659230",
-          "author": null,
-          "description": "人工智慧（AI）公司Anthropic於11月30日表示，該公司開發的演算法降低了其對2項主要後量子加密標準的長期信心，意味部分原本旨在抵禦未來量子電腦攻擊的加密技術，安全性可能不如預期。\r...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659230",
-          "publishedOn": "2026-12-01T07:42:56.000Z",
-          "wordCount": 11382,
-          "title": "Anthropic研究引發疑慮 後量子加密長期安全性受關注",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpOFAHG7.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659229",
-          "author": null,
-          "description": "人工智慧（AI）是否破解了保護網際網路大部分資訊的加密技術，在週末引發熱議，億萬富豪馬斯克也加入討論，專家表示，令人憂心的資安破口尚未出現，至少目前來說是如此。\r\n\r\n路透社報導，社群媒體週...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659229",
-          "publishedOn": "2026-12-01T07:40:21.000Z",
-          "wordCount": 11388,
-          "title": "AI破解RSA傳聞引發資安疑慮 專家：目前尚未出現破口",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpeHLPmY.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659509",
-          "author": null,
-          "description": "日本執政聯盟自民黨與日本維新會推動的眾議院議員席次削減案，今天能否在自民、維新及國民民主黨3黨的支持下，於眾院全體會議表決通過。法案將現行眾院465席削減至434席，...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659509",
-          "publishedOn": "2026-12-01T07:35:08.000Z",
-          "wordCount": 11372,
-          "title": "日眾院通過減少31席法案  本屆能否完成立法仍有變數",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phphrgtM1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659436",
-          "author": null,
-          "description": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日晚間在東京JR馬喰町車站候車時，將不認識的19歲女大生推下軌道致死。日本國土交通大臣井林辰憲，今（12月1日）表示政府將支...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659436",
-          "publishedOn": "2026-12-01T07:19:54.000Z",
-          "wordCount": 11370,
-          "title": "中國男在東京推人落軌致死 日本國土交通大臣：將支援設月台門",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpv8QJGl.png"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659474",
-          "author": null,
-          "description": "3位中國籍男子因涉嫌在智慧型手機中綁定他人的信用卡資訊與QR Code行動支付資訊，並盜刷購買商品，遭到日本警方逮捕。\r\n\r\n《日本電視台》報導，根據警視廳指出，中國籍嫌犯王吉宏...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659474",
-          "publishedOn": "2026-12-01T07:05:57.000Z",
-          "wordCount": 11375,
-          "title": "盜刷約600萬日圓狂買遊戲機！3中國籍嫌犯遭逮 不法獲利全否認",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php8TZ0Sr.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659473",
-          "author": null,
-          "description": "日本群馬縣前橋市市區近來發現野生熊蹤跡！疑似是熊媽媽帶著子熊，其中1隻目前行蹤不明，從熊最後被目擊的地下水道拍攝影像中確認拍到其中1隻熊的身影，市府研判可能是尚未尋獲的母熊，將展...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659473",
-          "publishedOn": "2026-12-01T07:05:54.000Z",
-          "wordCount": 11382,
-          "title": "群馬縣前橋市區熊出沒！地下水道現身畫面曝",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php28e02q.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659500",
-          "author": null,
-          "description": "應中國國家主席習近平邀請，北韓領導人金正恩昨（11月30日）晚間搭乘專用列車離開平壤，前往中國訪問，並於今（12月1日）下午2點抵達北京，金正恩已經轉乘汽車駛往北韓駐北京大使館，...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659500",
-          "publishedOn": "2026-12-01T07:04:25.000Z",
-          "wordCount": 11388,
-          "title": "金正恩列車到北京了！ 進站畫面曝光 外界關注習近平是否親迎",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpFVVZHy.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659454",
-          "author": null,
-          "description": "以色列前國防軍參謀總長艾森科特（Gadi Eisenkot）辦公室1日表示，艾森科特已與美國總統川普通話，討論因應伊朗威脅及解除哈瑪斯武裝等議題。隨著艾森科特逐漸接近組成聯合政...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659454",
-          "publishedOn": "2026-12-01T06:54:41.000Z",
-          "wordCount": 11374,
-          "title": "川普致電以色列前參謀總長 討論伊朗威脅及哈瑪斯武裝議題",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php8LfldF.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659405",
-          "author": null,
-          "description": "現年20歲的中國籍留學生張雨軒，11月30日晚間在日本東京JR馬喰町站月台上，隨機推不認識的女大生落軌致死，消息轟動國際社會。事後張雨軒接受警方偵訊時供稱，他是為了讓住在中國的母...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659405",
-          "publishedOn": "2026-12-01T06:45:19.000Z",
-          "wordCount": 11424,
-          "title": "人渣！ 中國留學生在東京隨機推人落軌奪命 放話「想被判死刑」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpQWhMOe.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659403",
-          "author": null,
-          "description": "中國飲料龍頭娃哈哈，位於浙江省杭州市的下沙廠區從11月13日停產至今，當地員工透露先前月薪還有6000、7000人民幣（約新台幣2.95萬至3.45萬元），但11月發的10月薪水...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659403",
-          "publishedOn": "2026-12-01T06:12:43.000Z",
-          "wordCount": 11368,
-          "title": "中國飲料龍頭娃哈哈 驚爆員工月薪剩不到台幣2千",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php081r18.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659391",
-          "author": null,
-          "description": "甘迺迪遇刺63年後，美國中央情報局（CIA）再被揭露隱瞞關鍵情報。美國眾議院最新報告指出，CIA早在案發前數年便持續掌握槍手奧斯華（Lee Harvey Oswald）的活動，...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659391",
-          "publishedOn": "2026-12-01T06:05:35.000Z",
+          "description": "中國黑龍江省哈爾濱市「冠聖泉洗浴中心」中央大街店，11月29日驚傳上百人一氧化碳中毒，當地醫院證實收治一批洗浴中心患者。不過，中媒多篇報導目前已被刪除，但微博還是有訊息在傳播，並...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660780",
+          "publishedOn": "2026-12-02T07:54:55.000Z",
           "wordCount": 11383,
-          "title": "甘迺迪遇刺63年後再揭CIA隱瞞內情！臥底竟當國會調查聯絡人",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpSKN8em.png"
+          "title": "中國哈爾濱驚傳上百人一氧化碳中毒 官方急壓制消息",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpaM6Atq.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659276",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660719",
           "author": null,
-          "description": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日晚間在東京JR馬喰町站月台上，將不認識的19歲女大生推落軌道致死，竟有小粉紅（中國極端愛國主義者）叫囂這是假的。\r\n\r\n在...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659276",
-          "publishedOn": "2026-12-01T05:34:10.000Z",
-          "wordCount": 11413,
-          "title": "惡劣！中國留學生在東京隨機推人落軌致死 小粉紅叫囂是假的",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpy6Dzbq.jpg"
+          "description": "串流龍頭網飛（Netflix）在2019年12月上架電影《鬼影特攻：以暴制暴》（6 Underground），裡面有一段劇情在嘲諷文藝復興時代知名雕像大衛像生殖器，引發義大利當局...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660719",
+          "publishedOn": "2026-12-02T07:49:33.000Z",
+          "wordCount": 11384,
+          "title": "嘲笑大衛像小GG！Netflix惹怒義大利政府挨告 遭判賠1500萬",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpqvisVB.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659324",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660620",
           "author": null,
-          "description": "滑手機時是否常看到粗製濫造、甚至明顯荒謬的人工智慧（AI）生成圖片或政治貼文？英國廣播公司（BBC）報導，牛津大學出版社（OUP）正式公布2026年度代表字為「Slopagan...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659324",
-          "publishedOn": "2026-12-01T05:10:06.000Z",
-          "wordCount": 11369,
-          "title": "AI荒謬假圖也能影響看法！牛津2026代表字出爐 使用量增1300％",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php4zZOeW.jpg"
+          "description": "近期台北寵物展有業者販售中國製「自動洗狗機」（寵物自動洗澡機），運作方式被各界痛批虐待動物，相關輿論持續發酵。消息傳至新加坡，不少飼主想起去年7月當地一家寵物美容業者，也曾引進類...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660620",
+          "publishedOn": "2026-12-02T07:30:24.000Z",
+          "wordCount": 11389,
+          "title": "不只台灣出現！新加坡去年也爆出「自動洗狗機」虐寵疑慮風波",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpjK7b47.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659310",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660686",
           "author": null,
-          "description": "北韓領導人金正恩這次訪問中國，搭乘的不是一般專機，而是一列以安全為優先的裝甲專列。這列被稱為「太陽號」（The Sun）的私人列車，最高時速約每小時60公里，車廂內不只有衛星電...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659310",
-          "publishedOn": "2026-12-01T04:36:04.000Z",
-          "wordCount": 11372,
-          "title": "金正恩搭裝甲列車訪中！最高時速僅60公里 車廂還載重武器",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpwgVU0O.jpg"
+          "description": "美國國務卿魯比歐1日啟程前往比利時首都布魯塞爾，準備參加於2日舉行的北約外長會議。魯比歐會見歐洲各國外交部長後，可能面臨尖銳質問。目前各界對美國處理俄烏衝突的方式，以及美軍可能...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660686",
+          "publishedOn": "2026-12-02T07:24:52.000Z",
+          "wordCount": 11387,
+          "title": "俄烏政策惹議、駐歐美軍動向未明 魯比歐北約行恐遭冷待",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpTNJEed.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659193",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660725",
           "author": null,
-          "description": "加拿大首席資訊官辦公室11月30日表示，政府近幾週在其數位網路中偵測到的未經授權活動，疑似是駭客利用人工智慧（AI）技術輔助的工具所發動的攻擊。\r\n\r\n根據《路透》報導，加拿大...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659193",
-          "publishedOn": "2026-12-01T04:01:17.000Z",
-          "wordCount": 11367,
-          "title": "加拿大政府疑遭AI駭客攻擊 全球資安危機升溫",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/php0QRQqH.jpg"
+          "description": "在日本就讀語言學校的中國20歲留學生張雨軒，11月30日晚間搭車來到東京JR馬喰町車站，將不認識的19歲女大生推落軌道致死，他供稱之所以不選男性動手，是因為怕自己也遭殃。\r\n\r\n...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660725",
+          "publishedOn": "2026-12-02T07:20:13.000Z",
+          "wordCount": 11385,
+          "title": "中國留學生東京推人落軌致死 不選男性動手怕自己也遭殃",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php2GeTvV.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659146",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660661",
           "author": null,
-          "description": "北韓官媒北韓中央通信社（KCNA，朝中社）證實，應中國國家主席習近平邀請，北韓領導人金正恩11月30日晚間搭乘專用列車離開平壤，前往中國訪問。\r\n\r\n路透報導，北韓官媒稱，北韓外...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659146",
-          "publishedOn": "2026-12-01T03:41:03.000Z",
-          "wordCount": 11368,
-          "title": "睽違44年國是訪問！金正恩赴中國晤習近平 南韓情報院曝「1目的」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpW0FP0n.jpg"
+          "description": "美國半導體公司美光的日本分公司，今（2日）上午10時10分許在廣島廠區驚傳事故，2名員工遭到有「化骨水」之稱的氫氟酸噴濺，目前已緊急送醫。\r\n\r\n據《產經新聞》報導，日本美光位於...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660661",
+          "publishedOn": "2026-12-02T06:32:42.000Z",
+          "wordCount": 11382,
+          "title": "日本美光廣島廠 驚傳2員工遭「化骨水」氫氟酸噴濺",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpgSzBsL.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5659174",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660625",
           "author": null,
-          "description": "中國1名20歲男性留學生11月30日晚間涉嫌在日本東京JR馬喰町站月台上，將不認識的女大學生推落軌道致死，嫌犯的長相、姓名今（12月1日）稍早被日媒曝光。\r\n\r\n據《TBS》報導...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5659174",
-          "publishedOn": "2026-12-01T03:35:23.000Z",
-          "wordCount": 11374,
-          "title": "在東京隨機推人落軌致死 中國留學生姓名、長相全曝光！",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/phpkYlAtc.jpg"
+          "description": "太噁心了！日本福岡縣小郡市某醫院的女性護理師，近來聞到水瓶不知為何傳來臭味，報案後赫然查出是被同院的57歲男護理師藤木正範舔拭瓶口。\r\n\r\n據《產經新聞》報導，福岡縣小郡警察署今...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660625",
+          "publishedOn": "2026-12-02T05:55:54.000Z",
+          "wordCount": 11384,
+          "title": "噁！日本護理師聞到水瓶有臭味 竟是被男同事舔瓶口",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/php008bZK.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660528",
+          "author": null,
+          "description": "北韓領導人金正恩昨（1日）抵達中國進行國是訪問，與中國國家主席習近平舉行會談，在與習近平進行峰會時，金正恩胞妹、勞動黨總務部長金與正首度被拍攝到出席，引發外界關注，其政治地位有所...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660528",
+          "publishedOn": "2026-12-02T05:06:23.000Z",
+          "wordCount": 11387,
+          "title": "金與正不再只是陪哥哥金正恩出訪！ 首度列席金習峰會畫面曝 地位再提升？",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpM7ZNOo.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660427",
+          "author": null,
+          "description": "中國20歲男留學生張雨軒在日本就讀語言學校，11月30日晚間搭車到東京總武快速線馬喰町站，涉嫌將不認識的19歲女大生推落月台，導致對方被列車撞擊致死；他供稱，原本計畫要在同路線的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660427",
+          "publishedOn": "2026-12-02T04:42:12.000Z",
+          "wordCount": 11387,
+          "title": "中國留學生推人落軌害命 原擬新日本橋站犯案卻為此事沒下車......",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpuLzK6A.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660392",
+          "author": null,
+          "description": "美國眾議院1日通過1項法案，針對淫魔富豪艾普斯坦（Jeffrey Epstein）檔案的公開程序增設了強制執行機制。此舉旨在回應外界指控，稱川普政府扣留部分相關文件，未將其公諸...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660392",
+          "publishedOn": "2026-12-02T04:13:30.000Z",
+          "wordCount": 11392,
+          "title": "美眾議院通過法案 強化愛普斯坦案檔案公開",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpJ8LlM0.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660365",
+          "author": null,
+          "description": "美國密西根州傑納西郡福雷斯特鎮（Forest Township）某民宅，今年3月驚傳屋內藏有4名女子的遺骸，警方12月1日宣布確認身分，她們先前都被通報失蹤多年，而且是遭到謀殺身...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660365",
+          "publishedOn": "2026-12-02T03:56:30.000Z",
+          "wordCount": 11394,
+          "title": "悚！美密西根州民宅發現4女遺骸 確認為失蹤人口且遭到謀殺",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpogcupe.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660373",
+          "author": null,
+          "description": "輝達（NVIDIA）執行長黃仁勳赴美國國會接受閉門約談，針對晶片出口管制及國安疑雲進行約談，約談持續11小時才結束，不過聯邦眾議院外交事務委員會主席馬斯特（Brian Mast）...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660373",
+          "publishedOn": "2026-12-02T03:24:13.000Z",
+          "wordCount": 11406,
+          "title": "黃仁勳11小時馬拉松約談反覆跳針這2句 美議員怒了：對國安視而不見",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpqr3DFo.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5660149",
+          "author": null,
+          "description": "台灣友邦巴拉圭檢察官今天下令逮捕前第一夫人蕾蒂西亞（Leticia Ocampos），以調查涉嫌非法致富與洗錢案。\r\n\r\n路透社報導，在這起逮捕事件發生之前，巴拉圭當地銀行Ueno Bank...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5660149",
+          "publishedOn": "2026-12-02T03:24:05.000Z",
+          "wordCount": 11414,
+          "title": "涉洗錢案  巴拉圭前第一夫人蕾蒂西亞被逮捕",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/02/phpoGW8A9.jpg"
         }
       ]
     },
@@ -1046,6 +1046,76 @@
       "feedUrl": "https://cn.nytimes.com/rss/zh-hant/",
       "siteUrl": "https://cn.nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/asia-pacific/20261202/kim-jong-un-beijing-status-xi-nuclear/zh-hant/",
+          "author": "CHOE SANG-HUN",
+          "description": "金正恩一直渴望擺脫國際社會棄兒形象，試圖將自己塑造為全球性大國領導人。隨著平壤對中國和俄羅斯的戰略價值日益增加，他似乎比以往任何時候都更接近實現這一目標。\n\n                    \nAhn Young-Joon/Associated Press\n                    \n週二，韓國播出的電視畫面中的中國領導人習近平與朝鮮領導人金正恩。金正恩在北京受到了國事訪問禮遇。",
+          "link": "https://cn.nytimes.com/asia-pacific/20261202/kim-jong-un-beijing-status-xi-nuclear/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-02T04:48:46.000Z",
+          "wordCount": 226,
+          "title": "金正恩渴望被視為大國領袖，習近平滿足了他的願望",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261202/congress-jensen-huang-hearings/zh-hant/",
+          "author": "CATIE EDMONDSON,DAVID McCABE,CECILIA KANG",
+          "description": "議員對黃仁勛的質詢持續了八個多小時。黃仁勛表示英偉達沒有違法，稱他不認為黃樂在與他往來期間為北京從事間諜活動，他也不曾向黃樂提供任何機密信息。\n\n                    \nHaiyun Jiang/The New York Times\n                    \n週二，英偉達首席執行官黃仁勛抵達國會，準備在議員面前閉門作證。",
+          "link": "https://cn.nytimes.com/usa/20261202/congress-jensen-huang-hearings/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-02T02:58:44.000Z",
+          "wordCount": 249,
+          "title": "黃仁勛接受國會議員質詢，稱英偉達沒有違反任何法律",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/dc-huang-new-1-lpgf/dc-huang-new-1-lpgf-articleLarge-v3.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/technology/20261123/nvidia-alice-huang-chips-china/zh-hant/",
+          "author": "JULIAN E. BARNES,孟建國,ANA SWANSON",
+          "description": "調查發現，黃樂的親屬和商業夥伴與中國國防工業有著廣泛聯繫。這凸顯了中國獲取英偉達晶片算力的努力與北京希望利用人工智慧增強軍事實力的目標之間的密切聯繫。\n\n                    \nPedro Pardo/Agence France-Presse — Getty Images\n                    \n處於英偉達醜聞中心的女子與中國國防工業及中國人民解放軍存在關聯。",
+          "link": "https://cn.nytimes.com/technology/20261123/nvidia-alice-huang-chips-china/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-02T02:48:22.000Z",
+          "wordCount": 255,
+          "title": "黃樂親屬及商業夥伴與中國軍工承包商有廣泛聯繫",
+          "imageUrl": "https://static01.nyt.com/images/2026/11/19/multimedia/19dc-spy-chip-tbpw/19dc-spy-chip-tbpw-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/technology/20261202/nvidia-huang-china-warning-signs/zh-hant/",
+          "author": "ANA SWANSON,孟建國,TRIPP MICKLE",
+          "description": "調查發現，英偉達一再將照常開展業務置於旨在限制中國的美國政策之上。公司無視黃樂等客戶與中國存在關聯的警告信號，多次否認晶片被走私至中國的可能性。\n\n                    \nEric Lee for The New York Times\n                    \n去年，英偉達首席執行官黃仁勛在華盛頓舉行的一場公司會議上。他曾表示：「沒有任何證據表明存在人工智慧晶片被轉移的情況。」",
+          "link": "https://cn.nytimes.com/technology/20261202/nvidia-huang-china-warning-signs/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-02T02:33:23.000Z",
+          "wordCount": 262,
+          "title": "對華晶片走私警報頻發，英偉達多次無視危險信號",
+          "imageUrl": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/asia-pacific/20261202/kim-jong-un-train-north-korea-china/zh-hant/",
+          "author": "CHOE SANG-HUN",
+          "description": "乘火車出行是金家由來已久的傳統。金正恩的專列「太陽號」的設計更注重安全而非速度，列車內部是加固的移動指揮中心。朝鮮領導人在乘火車時也不忘享受奢華生活。\n\n                    \nTingshu Wang/Reuters\n                    \n週二，據信載有朝鮮領導人金正恩的列車抵達北京。",
+          "link": "https://cn.nytimes.com/asia-pacific/20261202/kim-jong-un-train-north-korea-china/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-02T00:39:10.000Z",
+          "wordCount": 234,
+          "title": "從金日成到金正恩，朝鮮領導人出訪為何都愛坐火車",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/zh-hant/",
+          "author": "ANDREW ROSS SORKIN,MICHAEL J. DE LA MERCED",
+          "description": "巴菲特通過對股票的精明投資積累了超過1600億美元的個人財富。憑藉敏銳的金融頭腦和務實的投資理念，他同時贏得了來自華盛頓、華爾街和普通民眾的尊重。\n\n                    \nCarlo Allegri/Reuters\n                    \n沃倫·巴菲特，攝於2013年。",
+          "link": "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-01T18:08:51.000Z",
+          "wordCount": 275,
+          "title": "「股神」巴菲特逝世，享年96歲",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01obit_buffett_warren-FINAL-fztw/01obit_buffett_warren-FINAL-fztw-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261202/nvidia-china-ai-chips/zh-hant/",
+          "author": "MURPHY ZHAO,黃瑞黎,XINYUN WU,PEI-LIN WU",
+          "description": "《紐約時報》通過查閱企業登記及備案文件發現，在美國實施出口限制的情況下，近400台搭載英偉達先進晶片的伺服器最終流入中國公司，它們均與黃樂及其家人有關聯。\n\n                    \nEric Lee for The New York Times\n                    \n去年，英偉達首席執行官黃仁勛在華盛頓出席一場活動，手持Blackwell晶圓的複製品。",
+          "link": "https://cn.nytimes.com/business/20261202/nvidia-china-ai-chips/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-01T17:37:50.000Z",
+          "wordCount": 250,
+          "title": "英偉達先進晶片流入與黃樂有關聯的中國公司",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/01/multimedia/01Biz-Nvidia-China-01-mtjp/01Biz-Nvidia-China-01-mtjp-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/zh-hant/",
           "author": "TESSA HULLS",
@@ -1167,36 +1237,6 @@
           "imageUrl": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-articleLarge.jpg"
         },
         {
-          "id": "https://cn.nytimes.com/business/20261127/trump-tariffs-asia/zh-hant/",
-          "author": "艾莎",
-          "description": "川普政府以產能過剩為由推出新關稅措施，再次凸顯了其對削弱中國在供應鏈中主導地位的重視。在美國政府解釋加徵關稅理由的報告中，中國被提及數百次。\n\n                    \nDoug Mills/The New York Times\n                    \n本月早些時候，川普總統與習近平在中國深圳。",
-          "link": "https://cn.nytimes.com/business/20261127/trump-tariffs-asia/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-27T02:47:16.000Z",
-          "wordCount": 234,
-          "title": "川普新關稅再將矛頭指向北京，旨在削弱中國供應鏈優勢",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/26/multimedia/26Biz-Asia-Tariffs-01-fzkq/26Biz-Asia-Tariffs-01-fzkq-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261127/nvidia-southeast-asia-sales/zh-hant/",
-          "author": "ADAM SATARIANO,孟建國",
-          "description": "知情人士透露，馬來西亞、新加坡、泰國和印度尼西亞的數據中心運營商已有訂單被擱置。上週，美國商務部提出新規，擬限制中國通過東南亞數據中心租用英偉達晶片。",
-          "link": "https://cn.nytimes.com/business/20261127/nvidia-southeast-asia-sales/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-27T01:47:22.000Z",
-          "wordCount": 221,
-          "title": "英偉達暫停向東南亞銷售部分晶片，回應政府對華限制措施",
-          "imageUrl": ""
-        },
-        {
-          "id": "https://cn.nytimes.com/asia-pacific/20261127/japan-china-takaichi-snubbed/zh-hant/",
-          "author": "赫海威,PABLO ROBLES",
-          "description": "一些評論人士認為，與其他國家領導人相比，高市上週訪問深圳期間遭到冷遇。她下飛機時艙門與舷梯頂部落差較大，機場沒有歡呼的人群，迎接她的官員級別也較低。",
-          "link": "https://cn.nytimes.com/asia-pacific/20261127/japan-china-takaichi-snubbed/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-26T23:59:43.000Z",
-          "wordCount": 231,
-          "title": "高市早苗訪問中國時是否遭到冷遇？",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/26/multimedia/2026-11-24-apec-greeting-index/2026-11-24-apec-greeting-index-articleLarge.jpg"
-        },
-        {
           "id": "https://cn.nytimes.com/china/20261127/hong-kong-fire-wang-fuk-court-anniversary/zh-hant/",
           "author": "ANJALI TSUI",
           "description": "一年前的火災造成168人遇難，是近80年來香港最致命的火災。港府未舉行官方紀念活動，但民眾仍然以自己的方式追思逝者，居民和遇難者家屬仍在等待真正的問責。\n\n                    \nChan Long Hei/Associated Press\n                    \n週四，人們在香港去年發生火災的公寓樓附近獻花。港府表示不會舉辦悼念活動。",
@@ -1205,46 +1245,6 @@
           "wordCount": 233,
           "title": "宏福苑大火一週年：民眾紀念逝者，北京警告「以災亂港」",
           "imageUrl": "https://static01.nyt.com/images/2026/11/26/multimedia/26int-hongkong-fire-anniversary-01-fmwk/26int-hongkong-fire-anniversary-01-fmwk-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261127/china-women-spending-entertainment/zh-hant/",
-          "author": "MURPHY ZHAO,艾莎",
-          "description": "收入上升的女性與人工智慧伴侶展開虛擬戀愛、玩迎合浪漫幻想的電玩遊戲、觀看大女主電視劇和小說。一些娛樂項目以展示男性魅力為賣點，顛覆了傳統的「男性凝視」。\n\n                    \nGilles Sabrié for The New York Times",
-          "link": "https://cn.nytimes.com/business/20261127/china-women-spending-entertainment/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-26T19:48:10.000Z",
-          "wordCount": 243,
-          "title": "在中國，「女凝」正在推動一場新的娛樂消費熱潮",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/05/multimedia/Biz-Sheconomy-video-bpvg/Biz-Sheconomy-video-bpvg-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261127/huawei-trump-china-ai/zh-hant/",
-          "author": "KEITH BRADSHER,ADAM SATARIANO",
-          "description": "七年前，川普政府對華為的打壓威脅到該公司的生存。如今，華為已成為北京在人工智慧領域挑戰美國的核心。其晶片是中國目前最接近英偉達先進半導體的替代品。\n\n                    \nMatthew Lloyd/PA Wire, via Associated Press\n                    \n2015年，中國最高領導人習近平與華為創始人任正非在倫敦。",
-          "link": "https://cn.nytimes.com/business/20261127/huawei-trump-china-ai/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-26T19:07:14.000Z",
-          "wordCount": 278,
-          "title": "華為：從被美國制裁到成為中國人工智慧戰略的核心",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/25/multimedia/Biz-China-Huawei-03-wcft/Biz-China-Huawei-03-wcft-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/asia-pacific/20261127/china-taiwan-comedian-xi-jinping/zh-hant/",
-          "author": "郭莉莉,PEI-LIN WU",
-          "description": "黃逸豪曾在演出中調侃習近平，將他比作小熊維尼，抨擊了他的許多標誌性政策。9月他在台北被汽車撞倒，台灣當局稱車禍是蓄意為之，由中共指示，目的是令他噤聲。\n\n                    \nLam Yik Fei for The New York Times\n                    \n黃逸豪本月在台灣台北的「二三喜劇」登台演出。",
-          "link": "https://cn.nytimes.com/asia-pacific/20261127/china-taiwan-comedian-xi-jinping/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-26T17:53:44.000Z",
-          "wordCount": 260,
-          "title": "台灣喜劇演員黃逸豪：「習近平是我的繆斯」",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/08/multimedia/00int-taiwan-comedian-profile-01-qtzc/00int-taiwan-comedian-profile-01-qtzc-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261126/jonathan-mckinsey-shooting-in-laws/zh-hant/",
-          "author": "SOUMYA KARLAMANGLA",
-          "description": "被槍殺的麥金西與妻子陷入激烈的離婚訴訟和子女監護權爭奪戰，女方父母被指控共同實施謀殺。辯方律師援引對麥金西虐待兒童的指控，稱這對夫婦選擇殺人是出於安全擔憂。\n\n                    \nSarah Dussault/Bay Area News Group, via Associated Press\n                    \n今年9月，喬納森·麥金西在都柏林體育場的停車場遭槍擊身亡。",
-          "link": "https://cn.nytimes.com/usa/20261126/jonathan-mckinsey-shooting-in-laws/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-11-25T17:57:45.000Z",
-          "wordCount": 241,
-          "title": "77歲華人夫婦被控謀殺女婿：一場失控的家庭悲劇",
-          "imageUrl": "https://static01.nyt.com/images/2026/11/20/multimedia/20nat-dublin-shooting-01-tbgv/20nat-dublin-shooting-01-tbgv-articleLarge.jpg"
         }
       ]
     }

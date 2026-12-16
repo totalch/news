@@ -6,42 +6,102 @@
       "siteUrl": "https://www.bbc.com/zhongwen/trad",
       "articles": [
         {
+          "id": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad#0",
+          "author": null,
+          "description": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
+          "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T06:17:12.000Z",
+          "wordCount": 2328,
+          "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad#0",
+          "author": null,
+          "description": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
+          "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T06:00:13.000Z",
+          "wordCount": 1863,
+          "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7f09/live/be81c890-f898-11f1-bf9a-b5a2f62eb40e.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#0",
+          "author": null,
+          "description": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
+          "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T04:48:17.000Z",
+          "wordCount": 1761,
+          "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad#1",
+          "author": null,
+          "description": "特斯拉表示，這項批准是有關技術朝着向英國推出邁出了「積極一步」，但倡議人士對其安全性提出疑慮。",
+          "link": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T04:32:29.000Z",
+          "wordCount": 1765,
+          "title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad#0",
+          "author": null,
+          "description": "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。",
+          "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T03:50:25.000Z",
+          "wordCount": 1984,
+          "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad#0",
+          "author": null,
+          "description": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
+          "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS&at_campaign=rss",
+          "publishedOn": "2026-12-16T00:16:16.000Z",
+          "wordCount": 2173,
+          "title": "Nvidia醜聞會否讓競爭對手得利？",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg"
+        },
+        {
           "id": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad#2",
           "author": null,
           "description": "G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。",
           "link": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T15:02:48.000Z",
-          "wordCount": 1136,
+          "wordCount": 1114,
           "title": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c6a3/live/70b93760-f898-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad#1",
           "author": null,
           "description": "這位美國總統在邁阿密舉行的二十國集團（G20）峰會上，反駁了歐洲領導人對俄羅斯總統弗拉基米爾·普京的批評。",
           "link": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T09:25:34.000Z",
-          "wordCount": 2342,
+          "wordCount": 2145,
           "title": "普京在G20發表演說後  特朗普稱結束烏克蘭戰爭「一個巴掌拍不響」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad#1",
           "author": null,
           "description": "英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。",
           "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T09:02:03.000Z",
-          "wordCount": 1709,
+          "wordCount": 1678,
           "title": "從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad#1",
           "author": null,
           "description": "這名傳奇慈善家的妻子將獲得1億美元，而他的三名子女每人將繼承2,000萬美元——這僅佔他估計財產總額的不到 1%。",
           "link": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T07:49:24.000Z",
-          "wordCount": 2193,
+          "wordCount": 2179,
           "title": "億萬富翁巴菲特遺產：長期服務員工獲10萬至逾百萬元",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg"
         },
@@ -51,27 +111,17 @@
           "description": "17歲的奈扎亞·加迪斯特（Naizaya Gaddist）將以成年人身份在刑事法庭受審，另外兩名分別13歲和15歲的疑犯則會在家事法庭面對控罪。",
           "link": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T06:17:36.000Z",
-          "wordCount": 2086,
+          "wordCount": 2059,
           "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad#0",
-          "author": null,
-          "description": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
-          "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-15T04:27:03.000Z",
-          "wordCount": 2529,
-          "title": "G20峰會：普京稱烏克蘭戰爭「並非入侵」  貝安德敦促他「立即停止殺戮」",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad#0",
+          "id": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad#1",
           "author": null,
           "description": "就在美中領導人進行今年第四次、也是最後一次會晤之際，雙邊關係面臨著幾項阻礙。",
           "link": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T03:15:06.000Z",
-          "wordCount": 1861,
+          "wordCount": 1825,
           "title": "特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/922a/live/2d459570-f7f1-11f1-a177-cdd300155b36.jpg"
         },
@@ -81,7 +131,7 @@
           "description": "分攤費用雖能減輕經濟負擔，但請賓客共同分攤可能會讓人感到有些尷尬。",
           "link": "https://www.bbc.com/zhongwen/articles/c5gm3rnjkv7no/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T00:52:12.000Z",
-          "wordCount": 2094,
+          "wordCount": 2058,
           "title": "「開口談錢不丟臉」：如何分攤聖誕大餐費用，又不傷感情",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ae21/live/561dfac0-f830-11f1-a11e-7d1d67700488.jpg"
         },
@@ -91,7 +141,7 @@
           "description": "跟隨BBC健康記者克洛伊·海沃德（Chloe Hayward）十週的生活，看她能否設法應對老化過程。",
           "link": "https://www.bbc.com/zhongwen/articles/c50md3xp88m8o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T00:51:55.000Z",
-          "wordCount": 1974,
+          "wordCount": 1929,
           "title": "BBC記者嘗試在10週內將生理年齡降低10歲，身體發生了什麼變化？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/36f4/live/0c049e40-f2f3-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -101,7 +151,7 @@
           "description": "女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。",
           "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-15T00:00:51.000Z",
-          "wordCount": 2097,
+          "wordCount": 2083,
           "title": "少年校內殺學姐因「精神失常」判無罪，死者母親追尋公道",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c7e9/live/2329d3f0-f7ae-11f1-b26d-ad117c60d271.png"
         },
@@ -111,59 +161,39 @@
           "description": "台北上海城市論壇（雙城論壇）將於本週三舉行。上海代表團此次共有100人來台，包括上海市副市長盧山，但上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦的領導層參與論壇。",
           "link": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-14T09:13:09.000Z",
-          "wordCount": 1973,
+          "wordCount": 1937,
           "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行  有哪些看點？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/5907/live/e91c8ef0-f785-11f1-84cd-075703e9e6b8.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad#1",
+          "id": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad#4",
           "author": null,
           "description": "白金漢宮曾私下警告，安德魯信賴的理財人曾赴平壤討論金氏家族財富，引發王室尷尬疑慮。",
           "link": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-14T07:45:36.000Z",
-          "wordCount": 2171,
+          "wordCount": 2135,
           "title": "白金漢宮曾就安德魯銀行家與朝鮮聯繫發警告 香港商人牽涉其中",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad#1",
+          "id": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad#3",
           "author": null,
           "description": "習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。",
           "link": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-14T07:16:12.000Z",
-          "wordCount": 1833,
+          "wordCount": 1797,
           "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/4673/live/45254780-f788-11f1-8d5a-a56af8f29de8.jpg"
         },
         {
-          "id": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad#1",
-          "author": null,
-          "description": "中國西北部甘肅省發生5.8級地震，另有上百人受傷。",
-          "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-14T05:18:31.000Z",
-          "wordCount": 2104,
-          "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#1",
+          "id": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad#4",
           "author": null,
           "description": "特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。",
           "link": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-14T04:34:53.000Z",
-          "wordCount": 1929,
+          "wordCount": 1893,
           "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/a54b/live/4c3783d0-f5ad-11f1-a91f-914b36730f79.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad#1",
-          "author": null,
-          "description": "英國首相貝安德告訴記者，他不會離場抗議，而是繼續與會，並譴責俄羅斯入侵烏克蘭。",
-          "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-14T00:28:52.000Z",
-          "wordCount": 1882,
-          "title": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad#6",
@@ -171,7 +201,7 @@
           "description": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
           "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-13T10:07:17.000Z",
-          "wordCount": 2098,
+          "wordCount": 2062,
           "title": "為何擁抱獨處有助改善心理健康",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/25f3/live/ebcc2e90-f6d5-11f1-a11e-7d1d67700488.jpg"
         },
@@ -181,7 +211,7 @@
           "description": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
           "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-11T11:19:33.000Z",
-          "wordCount": 1974,
+          "wordCount": 1938,
           "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e7e5/live/2c361ab0-f553-11f1-8195-9b194497d3ab.jpg"
         },
@@ -191,7 +221,7 @@
           "description": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
           "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-11T10:07:58.000Z",
-          "wordCount": 2042,
+          "wordCount": 2006,
           "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg"
         },
@@ -201,7 +231,7 @@
           "description": "國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。",
           "link": "https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-11T00:12:07.000Z",
-          "wordCount": 2203,
+          "wordCount": 2167,
           "title": "你常吃的解酒食品可能讓宿醉更糟糕 不妨試試這四種替代品",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/d310/live/71c17ff0-f4c4-11f1-8195-9b194497d3ab.jpg"
         },
@@ -211,7 +241,7 @@
           "description": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
           "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-10T15:09:21.000Z",
-          "wordCount": 1936,
+          "wordCount": 1922,
           "title": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"
         },
@@ -221,19 +251,9 @@
           "description": "在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，加上經濟增長放緩，城鎮青年失業率升至近19%。BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生，並調查央國企招聘陷阱的幕後操盤人。",
           "link": "https://www.bbc.com/zhongwen/articles/c6pw4ezx82wwo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-10T15:02:01.000Z",
-          "wordCount": 1131,
+          "wordCount": 1110,
           "title": "「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/637a/live/f9cfaa30-f4aa-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad#4",
-          "author": null,
-          "description": "梁傑財遇害後，中國網民要求亞裔名人表態，谷愛凌、歐陽萬成等人陷入輿論風暴。事件亦引發外界對名人發聲責任、身分認同與群體代表性的討論。",
-          "link": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-10T09:57:25.000Z",
-          "wordCount": 1884,
-          "title": "梁傑財遇害 為何引發中國網絡討伐谷愛凌等亞裔名人？",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/102b/live/83c86530-f477-11f1-a84a-317f12e8f123.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad#2",
@@ -241,7 +261,7 @@
           "description": "澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。",
           "link": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-09T11:44:27.000Z",
-          "wordCount": 1162,
+          "wordCount": 1141,
           "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/117d/live/3d158fb0-f381-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -251,19 +271,9 @@
           "description": "梁傑財表弟受訪時表示，梁傑財一直努力工作、償還債務，「他的生活正開始變好，卻被奪走了生命」。",
           "link": "https://www.bbc.com/zhongwen/articles/ckgj3p0l48xxo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-09T09:53:21.000Z",
-          "wordCount": 1189,
+          "wordCount": 1168,
           "title": "中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/e5ce/live/4c64ade0-f3b6-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "id": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad#4",
-          "author": null,
-          "description": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
-          "link": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
-          "publishedOn": "2026-12-09T08:03:08.000Z",
-          "wordCount": 2033,
-          "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c6bd/live/92e270b0-f39b-11f1-84df-9974cd2a2cdf.jpg"
         },
         {
           "id": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad#3",
@@ -271,7 +281,7 @@
           "description": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
           "link": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-09T04:25:15.000Z",
-          "wordCount": 2783,
+          "wordCount": 2769,
           "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg"
         },
@@ -281,7 +291,7 @@
           "description": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
           "link": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-09T00:20:13.000Z",
-          "wordCount": 2997,
+          "wordCount": 2983,
           "title": "AI告訴BBC如何製造並引爆炸彈",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/d723/live/54580440-f300-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -291,7 +301,7 @@
           "description": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
           "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-08T06:22:00.000Z",
-          "wordCount": 4021,
+          "wordCount": 3985,
           "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg"
         },
@@ -301,7 +311,7 @@
           "description": "美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。",
           "link": "https://www.bbc.com/zhongwen/articles/cqp8648kg4p2o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-08T05:08:41.000Z",
-          "wordCount": 1225,
+          "wordCount": 1204,
           "title": "紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c90f/live/4009a8d0-f2c5-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -311,7 +321,7 @@
           "description": "美國、中國、俄羅斯和印度都曾從地面發射導彈，摧毀本國老化或已停用的衛星，完成破壞性動能反衛星試驗。另外九個國家也正在研發類似的「反太空」系統，包括伊朗、朝鮮及韓國。如今，美國聲稱美中兩國均已在太空部署武器，能夠直接從太空發射反衛星導彈。",
           "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-07T01:43:48.000Z",
-          "wordCount": 2051,
+          "wordCount": 2015,
           "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png"
         },
@@ -321,7 +331,7 @@
           "description": "從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。",
           "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-07T00:24:29.000Z",
-          "wordCount": 2297,
+          "wordCount": 2261,
           "title": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg"
         },
@@ -331,7 +341,7 @@
           "description": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
           "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-05T00:14:03.000Z",
-          "wordCount": 1795,
+          "wordCount": 1781,
           "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
         },
@@ -341,7 +351,7 @@
           "description": "路透社稍早引述匿名消息人士報導稱，中國測試的是一種動能武器系統（kinetic weapon system），可利用飛彈或其他投射物擊中衛星。",
           "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-03T12:28:41.000Z",
-          "wordCount": 2135,
+          "wordCount": 2121,
           "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
         },
@@ -351,7 +361,7 @@
           "description": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
           "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-03T09:17:24.000Z",
-          "wordCount": 1756,
+          "wordCount": 1742,
           "title": "中國微短劇熱潮下的監管風暴：「霸總」、穿越等套路遭整治",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg"
         },
@@ -361,7 +371,7 @@
           "description": "朝鮮（北韓）新開了許多高檔烤肉餐廳，顯示中產階級崛起與經濟改善。但資金主要來自支援俄烏戰爭及網路犯罪所得，但全國仍有逾四成人口營養不良。",
           "link": "https://www.bbc.com/zhongwen/articles/c8vg24d63zw4o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-12-01T00:07:55.000Z",
-          "wordCount": 2020,
+          "wordCount": 2006,
           "title": "朝鮮烤肉店熱潮：戰爭與網絡犯罪帶來大量資金推波助瀾",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
         },
@@ -371,7 +381,7 @@
           "description": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政策。",
           "link": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
           "publishedOn": "2026-11-27T03:35:06.000Z",
-          "wordCount": 1981,
+          "wordCount": 1945,
           "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
           "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png"
         }
@@ -383,12 +393,162 @@
       "siteUrl": "https://www.cna.com.tw/list/acn.aspx",
       "articles": [
         {
+          "id": "CNA/2026-12-16/202612160279",
+          "author": null,
+          "description": "（中央社記者李雅雯上海16日電）日本首相高市早苗於G20峰會場邊與中國國家主席習近平交談約90秒，這是去年11月「台灣有事」說使中日關係惡化以來，雙方交談時間最長一次；中國外交部未多說明交談內容。",
+          "link": "https://www.cna.com.tw/news/acn/202612160279.aspx",
+          "publishedOn": "2026-12-16T09:39:08.000Z",
+          "wordCount": 767,
+          "title": "中日元首G20峰會場邊短暫交談　中國外交部未多說明",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160243",
+          "author": null,
+          "description": "（中央社記者呂佳蓉台北16日電）台北上海雙城論壇於今日舉行。陸委會表示，中共雖然稱雙城論壇促進兩岸交流合作，但從未停止對台武力威嚇，雙城論壇是否改善兩岸關係，社會自有公評。",
+          "link": "https://www.cna.com.tw/news/acn/202612160243.aspx",
+          "publishedOn": "2026-12-16T09:06:53.000Z",
+          "wordCount": 765,
+          "title": "評價雙城論壇  陸委會：中共未停止對台武力威嚇",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160191",
+          "author": null,
+          "description": "（中央社記者張謙香港16日電）在「反送中」運動之後，香港當局加強對青少年的愛國教育，先後在北京和延安設立港澳青少年愛國主義教育基地，安排香港學生和青年到基地研習。",
+          "link": "https://www.cna.com.tw/news/acn/202612160191.aspx",
+          "publishedOn": "2026-12-16T07:16:00.000Z",
+          "wordCount": 768,
+          "title": "香港加強青少年愛國教育　規劃至北京延安2處基地研習",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160172",
+          "author": null,
+          "description": "（中央社記者李雅雯上海16日電）中國遭受雨雪天氣襲擊。上海崇明今天上午測得全市最低氣溫攝氏1.1度，地面觀測到降雪；湖北武漢4個氣象站測得累積雨雪量刷新1961年12月以來紀錄，全市今天、昨天停課。",
+          "link": "https://www.cna.com.tw/news/acn/202612160172.aspx",
+          "publishedOn": "2026-12-16T06:47:19.000Z",
+          "wordCount": 758,
+          "title": "中國遭受雨雪天氣襲擊　上海崇明降雪湖北武漢停課2天",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160130",
+          "author": null,
+          "description": "（中央社記者張淑伶北京16日電）中國甘肅省白銀市會寧縣14日清晨發生規模5.8地震，至少已造成62人死亡，147人受傷。中國大陸國台辦發言人陳斌華今天說，截至目前災區沒有台籍民眾傷亡及台企受損情況。",
+          "link": "https://www.cna.com.tw/news/acn/202612160130.aspx",
+          "publishedOn": "2026-12-16T05:04:47.000Z",
+          "wordCount": 756,
+          "title": "甘肅會寧地震  國台辦：目前沒有台灣人傷亡",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160128",
+          "author": null,
+          "description": "（中央社記者張淑伶北京16日電）海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國大陸國台辦發言人陳斌華今天則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。",
+          "link": "https://www.cna.com.tw/news/acn/202612160128.aspx",
+          "publishedOn": "2026-12-16T04:57:43.000Z",
+          "wordCount": 764,
+          "title": "海基會人員赴陸屢遭拒  國台辦搬出「九二共識」舊調",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1350x900_wmky_0_C20261216000063.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160113",
+          "author": null,
+          "description": "（中央社記者李雅雯上海16日電）台北、上海城市論壇（雙城論壇）輪由台北市政府主辦，今天上午在晶華酒店舉行開幕式。上海涉台學者認為，雙城論壇是一種兩岸交流，能透過對話加深認識與理解。",
+          "link": "https://www.cna.com.tw/news/acn/202612160113.aspx",
+          "publishedOn": "2026-12-16T04:20:11.000Z",
+          "wordCount": 784,
+          "title": "雙城論壇台北召開　上海學者：對話交流加強理解",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261216/1777x1331_931919908732.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160112",
+          "author": null,
+          "description": "（中央社記者張淑伶北京16日電）中國大陸國台辦發言人陳斌華今天說，廈門機場與金門機場多次溝通交流，建立了空中運行協調工作機制，就航空器日常緊急事件及其他可能影響運行安全事件，展開運行協調工作。",
+          "link": "https://www.cna.com.tw/news/acn/202612160112.aspx",
+          "publishedOn": "2026-12-16T04:15:08.000Z",
+          "wordCount": 764,
+          "title": "廈門翔安機場將營運  國台辦：與金門機場建立空中運行協調機制",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1350x900_wmky_0_C20261216000043.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160090",
+          "author": null,
+          "description": "（中央社記者張謙香港16日電）第33屆「世界旅遊獎」剛公布2026年「全球最佳機場」排名，香港國際機場榮膺首位，並連續第2年獲票選為「全球最佳顧客體驗機場」。",
+          "link": "https://www.cna.com.tw/news/acn/202612160090.aspx",
+          "publishedOn": "2026-12-16T03:30:21.000Z",
+          "wordCount": 754,
+          "title": "香港國際機場榮膺全球最佳機場",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160037",
+          "author": null,
+          "description": "（中央社台北16日電）路透社報導，美國總統川普15日在20國集團（G20）峰會後記者會表示，他曾與中國國家主席習近平提到輝達（Nvidia）執行長黃仁勳面臨的相關指控，並指這場爭議「已對美國經濟造成傷害」。",
+          "link": "https://www.cna.com.tw/news/acn/202612160037.aspx",
+          "publishedOn": "2026-12-16T01:29:28.000Z",
+          "wordCount": 776,
+          "title": "川普：曾與習近平提到黃仁勳風波　指此事已傷害美國經濟",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/960x640_wmkn_053544725945_0.jpg"
+        },
+        {
+          "id": "CNA/2026-12-16/202612160035",
+          "author": null,
+          "description": "（中央社記者張謙香港16日電）美國總統川普和中國國家主席習近平正在邁阿密舉行第4次會晤。有中國學者認為，這次會晤成果空間有限，並預期美中科技戰將持續升溫，美國會繼續壓制中國。",
+          "link": "https://www.cna.com.tw/news/acn/202612160035.aspx",
+          "publishedOn": "2026-12-16T01:27:24.000Z",
+          "wordCount": 756,
+          "title": "陸學者預期美國將持續壓制中國  科技戰升溫",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-15/202612150336",
+          "author": null,
+          "description": "（中央社記者張淑伶北京15日電）中國一名53歲女子死於嫖客之手，報導揭露她從娼養大3個高學歷女兒，身後還留下一間房子及近人民幣百萬元存款。該篇報導引發熱議，有人批評女兒無作為，有人檢討中國的養老金制度不足。",
+          "link": "https://www.cna.com.tw/news/acn/202612150336.aspx",
+          "publishedOn": "2026-12-15T14:23:36.000Z",
+          "wordCount": 758,
+          "title": "中國賣淫母親之死與高學歷女兒  南方週末報導引發熱議",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-15/202612150333",
+          "author": null,
+          "description": "（中央社台北15日電）中國國家能源局最新數據顯示，今天全中國最大電力負荷達到14.53億千瓦，今年入冬以來首度打破歷年冬季紀錄。12月以來，中國中東部迎來兩輪寒流，導致用電負荷飆升。",
+          "link": "https://www.cna.com.tw/news/acn/202612150333.aspx",
+          "publishedOn": "2026-12-15T14:14:30.000Z",
+          "wordCount": 756,
+          "title": "寒流推升中國最大用電負荷　創冬季歷史新高",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
+          "id": "CNA/2026-12-15/202612150321",
+          "author": null,
+          "description": "（中央社記者葉蓁芸台北15日電）台北市政府今晚舉行雙城論壇歡迎晚宴，台北市長蔣萬安以經典劇作「暗戀桃花源」比喻上海、台北彼此體諒理解；上海副市長盧山則以3個「親」字總結為「兩岸一家親」，盼雙城常來常往、越走越近。",
+          "link": "https://www.cna.com.tw/news/acn/202612150321.aspx",
+          "publishedOn": "2026-12-15T13:05:59.000Z",
+          "wordCount": 788,
+          "title": "雙城論壇歡迎晚宴　蔣萬安以暗戀桃花源喻彼此理解",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261215/1777x1331_471531975965.jpg"
+        },
+        {
+          "id": "CNA/2026-12-15/202612150252",
+          "author": null,
+          "description": "（中央社台北15日電）日媒報導，日中經濟協會開始招募明年訪中代表團成員，預計招募200人，於明年3月下旬訪中。目前尚未確定能否與中方高層會面，但日方認為有必要為改善經濟關係作準備。",
+          "link": "https://www.cna.com.tw/news/acn/202612150252.aspx",
+          "publishedOn": "2026-12-15T09:57:31.000Z",
+          "wordCount": 768,
+          "title": "日中經濟協會招募團員　擬2027年3月組200人團訪中",
+          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
+        },
+        {
           "id": "CNA/2026-12-15/202612150229",
           "author": null,
           "description": "（中央社記者張謙香港15日電）香港正逐步推進發展黃金市場，最新行動是黃金交易所計畫設立容量達到500噸的黃金倉庫。",
           "link": "https://www.cna.com.tw/news/acn/202612150229.aspx",
           "publishedOn": "2026-12-15T09:19:42.000Z",
-          "wordCount": 751,
+          "wordCount": 756,
           "title": "香港推進發展黃金市場　擬建500噸黃金倉庫",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
@@ -398,7 +558,7 @@
           "description": "（中央社記者呂佳蓉台北15日電）中國甘肅省白銀市會寧縣14日清晨發生規模5.8地震，至少已造成62人死亡，147人受傷。中國國務院副總理劉國中在當天前往甘肅、寧夏指導抗震救災工作，表示要做好人員搜救和傷患救治，並且要避免發生次生災害。",
           "link": "https://www.cna.com.tw/news/acn/202612150183.aspx",
           "publishedOn": "2026-12-15T07:44:02.000Z",
-          "wordCount": 751,
+          "wordCount": 756,
           "title": "甘肅會寧地震　劉國中赴災區指導救災",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
         },
@@ -408,7 +568,7 @@
           "description": "（中央社記者葉蓁芸台北15日電）台北市政府主辦的雙城論壇明天登場，上海市副市長盧山今天率團抵台，面對媒體詢問均未回應，僅微笑揮手。根據規劃，上海主團下午將參訪北市，晚間出席歡迎晚宴。",
           "link": "https://www.cna.com.tw/news/acn/202612150170.aspx",
           "publishedOn": "2026-12-15T07:08:34.000Z",
-          "wordCount": 791,
+          "wordCount": 798,
           "title": "雙城論壇12/16登場　上海副市長盧山率團抵台",
           "imageUrl": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261215/1199x899_870462778816.jpg"
         },
@@ -418,7 +578,7 @@
           "description": "（中央社台北15日電）中國人工智慧（AI）公司深度求索（DeepSeek）14日透過官網宣布，該公司透過輝達（Nvidia）和華為晶片聯合訓練，為深度求索的最先進模型進行進階更新。不過，深度求索並沒有披露公司使用了哪些輝達晶片，也未說明其獲取這些晶片的方式。",
           "link": "https://www.cna.com.tw/news/acn/202612150166.aspx",
           "publishedOn": "2026-12-15T06:57:25.000Z",
-          "wordCount": 766,
+          "wordCount": 771,
           "title": "DeepSeek稱透過輝達晶片更新最先進模型",
           "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261215/1024x683_wmkn_764919470028_0.jpg"
         },
@@ -428,159 +588,9 @@
           "description": "（中央社記者李雅雯上海15日電）中國國家統計局最新統計資料顯示，今年11月社會消費品零售總額年增0.5%。官方解讀，商品零售額成長速度放緩主要受到汽車等商品拉動效應減弱，耐久財有一定的消費週期。",
           "link": "https://www.cna.com.tw/news/acn/202612150164.aspx",
           "publishedOn": "2026-12-15T06:53:21.000Z",
-          "wordCount": 753,
+          "wordCount": 758,
           "title": "中國內需疲軟　11月社會消費品零售總額年增0.5%",
           "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150134",
-          "author": null,
-          "description": "（中央社記者張淑伶北京15日電）中國出版業銷售業績連年下滑，有編輯表示，經濟差讓大家更不願意買書，生活更重「務實」；而在原本的審查之外，現在還有人工智慧（AI）衝擊，出版業可說是面臨「政治、經濟、技術」3座大山。",
-          "link": "https://www.cna.com.tw/news/acn/202612150134.aspx",
-          "publishedOn": "2026-12-15T05:31:17.000Z",
-          "wordCount": 768,
-          "title": "中國出版面臨3座大山　編輯指經濟差民眾更不願買書",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150123",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北15日電）美國政府聯邦公報11日公告，美國將針對特定關鍵量子與半導體商品實施全球出口許可管制。中國商務部昨天對此聲稱，中方將深入評估美方新規影響，敦促美方「糾正錯誤做法」，並將採取必要措施堅決維護自身「正當權益」。",
-          "link": "https://www.cna.com.tw/news/acn/202612150123.aspx",
-          "publishedOn": "2026-12-15T05:05:51.000Z",
-          "wordCount": 751,
-          "title": "美國擴大出口管制納入量子運算等科技  中國揚言維權",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150106",
-          "author": null,
-          "description": "（中央社記者李雅雯上海15日電）中國國家統計局最新統計資料顯示，今年1至11月全國房地產開發投資金額年減22.1%，該數據創下2022年開發投資金額年增率由正轉負以來最大跌幅。",
-          "link": "https://www.cna.com.tw/news/acn/202612150106.aspx",
-          "publishedOn": "2026-12-15T04:24:14.000Z",
-          "wordCount": 753,
-          "title": "中國房地產寒風　1至11月投資金額創同期最大跌幅",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150082",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北15日電）台北、上海雙城論壇將於明日舉行。針對上海方來訪人員位階與入境審查標準，陸委會今天表示，雙城論壇是地方交流活動，來賓地位是否對等由地方首長自行認定，同時重申入出境許可是政府的主權行為，不需要跟任何人說明，這是世界通例。",
-          "link": "https://www.cna.com.tw/news/acn/202612150082.aspx",
-          "publishedOn": "2026-12-15T03:29:23.000Z",
-          "wordCount": 774,
-          "title": "雙城論壇16日登場　陸委會：入出境許可是主權行為不需對外說明",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20251203/800x600_wmkn_092620444925_0.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150066",
-          "author": null,
-          "description": "（中央社記者李雅雯上海15日電）中國國家統計局最新統計資料顯示，11月北京新房價格年增率為負，但其他一線城市均為上漲；二、三線城市新房價格僅少數城市呈現上漲，其他城市持續承壓。",
-          "link": "https://www.cna.com.tw/news/acn/202612150066.aspx",
-          "publishedOn": "2026-12-15T03:13:50.000Z",
-          "wordCount": 759,
-          "title": "中國11月新房價格走勢分化　一線城市漲、二三線跌",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261215/1200x900_wmky_0_C20261215000017.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150060",
-          "author": null,
-          "description": "（中央社台北15日電）二十國集團（G20）邁阿密峰會14日舉行期間，美國國務卿盧比歐與中國外長王毅之間的「近距離零互動」場面受到熱議。畫面顯示，座位相鄰的兩人在自家領袖抵達前先進場站在座椅後方，但卻刻意拉開距離，不但毫無交談，兩人更各自看向前方，眼神幾乎沒有交流。",
-          "link": "https://www.cna.com.tw/news/acn/202612150060.aspx",
-          "publishedOn": "2026-12-15T02:57:37.000Z",
-          "wordCount": 782,
-          "title": "G20峰會　盧比歐、王毅近距離零互動引熱議",
-          "imageUrl": "https://i.ytimg.com/vi/1DbkYBEOy_U/hqdefault.jpg?t=2612160242"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150049",
-          "author": null,
-          "description": "（中央社記者張謙香港15日電）據公布，迄今為止，駐香港的外來公司數目有1萬1810家，較去年增加740家或上升近7%，這些公司的母公司在中國大陸或海外。",
-          "link": "https://www.cna.com.tw/news/acn/202612150049.aspx",
-          "publishedOn": "2026-12-15T02:26:13.000Z",
-          "wordCount": 758,
-          "title": "外來駐港公司1.18萬家　較去年上升7%",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-15/202612150041",
-          "author": null,
-          "description": "（中央社記者張謙香港15日電）據報導，中國科學院再有兩名院士被除名，事件可能涉及學術腐敗。",
-          "link": "https://www.cna.com.tw/news/acn/202612150041.aspx",
-          "publishedOn": "2026-12-15T02:03:56.000Z",
-          "wordCount": 751,
-          "title": "中國科學院再有院士被除名　疑涉學術腐敗",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140285",
-          "author": null,
-          "description": "（中央社台北14日電）中國甘肅會寧今天清晨發生規模5.8地震，已造成甘肅60人、寧夏2人罹難。為何這起中強地震的破壞力如此大，甘肅地震局分析，與地震淺層、震源機制為逆衝型、發生時民眾多在熟睡共3個特徵有關。",
-          "link": "https://www.cna.com.tw/news/acn/202612140285.aspx",
-          "publishedOn": "2026-12-14T14:42:05.000Z",
-          "wordCount": 756,
-          "title": "甘肅地震局：會寧地震規模5.8　破壞力大有3原因",
-          "imageUrl": "https://i.ytimg.com/vi/qvLqM3Kk2Lw/hqdefault.jpg?t=2612160242"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140256",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北14日電）中共中央經濟工作會議日前閉幕。根據中共中央財辦官員解讀，預計今年中國經濟成長率約4.6%，明年要召開中共21大，要重視政策的連續性，完成經濟社會發展目標任務。",
-          "link": "https://www.cna.com.tw/news/acn/202612140256.aspx",
-          "publishedOn": "2026-12-14T11:55:57.000Z",
-          "wordCount": 753,
-          "title": "中共官方：2026年經濟成長估4.6%　2027年重政策連續",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140245",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北14日電）部署中國明年經濟工作的中共中央經濟工作會議日前閉幕。中共中央財辦官員解讀，2027年將保持適當的財政赤字、債務規模和財政支出強度，確保財政支出規模只增不減；要綜合運用降準降息等多種貨幣政策工具，保持流動性充裕。",
-          "link": "https://www.cna.com.tw/news/acn/202612140245.aspx",
-          "publishedOn": "2026-12-14T11:25:34.000Z",
-          "wordCount": 751,
-          "title": "中國2027年經濟政策　中財辦：財政支出只增不減",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140240",
-          "author": null,
-          "description": "（中央社台北14日電）近期中國A股持續震盪，今天4大股指收盤漲跌不一。由於科創板第一高價股寒武紀收盤價重回人民幣1000元（新台幣4940元）以下，使得A股千元股只剩下貴州茅台。",
-          "link": "https://www.cna.com.tw/news/acn/202612140240.aspx",
-          "publishedOn": "2026-12-14T11:01:23.000Z",
-          "wordCount": 753,
-          "title": "中國A股震盪　人民幣千元股票只剩貴州茅台",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140215",
-          "author": null,
-          "description": "（中央社記者張淑伶北京14日電）在紐約的中國移民廚師梁傑財命案引發海外亞裔廣泛聲援。有中國媒體關注他出身自僑鄉廣東恩平，當地2/3人口到海外謀生。本案發生後，他的老家24小時有人看守，當地村幹部說，要保證梁的家屬不受打擾。",
-          "link": "https://www.cna.com.tw/news/acn/202612140215.aspx",
-          "publishedOn": "2026-12-14T09:58:29.000Z",
-          "wordCount": 766,
-          "title": "梁傑財遇害背後　貧困僑鄉人口大多海外謀生",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140181",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北14日電）前江西省長葉建春和前中共江西省委常委、宣傳部長盧小青先後遭調查。江西省委常委會13日開會要求省級領導幹部帶頭嚴以律己，嚴格管好配偶、子女和身邊工作人員，自覺淨化社交圈、生活圈、朋友圈。",
-          "link": "https://www.cna.com.tw/news/acn/202612140181.aspx",
-          "publishedOn": "2026-12-14T08:41:14.000Z",
-          "wordCount": 751,
-          "title": "江西2高官接連落馬　當地政府要求幹部管好家屬",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg"
-        },
-        {
-          "id": "CNA/2026-12-14/202612140159",
-          "author": null,
-          "description": "（中央社記者呂佳蓉台北14日電）美國總統川普與中國國家主席習近平將於本週舉行今年第4次「川習會」。學者分析，川習四會結束後，美國會以分批的方式進行對台軍售，而美中領導人會晤的確影響對台軍售時程，後須仍需觀察美方批准項目及實際交付進度。",
-          "link": "https://www.cna.com.tw/news/acn/202612140159.aspx",
-          "publishedOn": "2026-12-14T07:38:27.000Z",
-          "wordCount": 772,
-          "title": "川習四會  分析指美國對台軍售可望分批進行",
-          "imageUrl": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261214/2000x1050_02313067996.jpg"
         }
       ]
     },
@@ -590,404 +600,404 @@
       "siteUrl": "https://news.ltn.com.tw/list/breakingnews/world",
       "articles": [
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673926",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674828",
           "author": null,
-          "description": "美國總統川普今天表示，土耳其已移除一套俄羅斯防空系統，很快將能取得長期以來爭取購買的F-35戰機。華府先前因為安卡拉擁有這套系統，而阻止出售這款美製戰機。\n\n不過，法新社報導，儘管川普做出保...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673926",
-          "publishedOn": "2026-12-15T17:03:03.000Z",
-          "wordCount": 11359,
-          "title": "土耳其移除俄防空系統　川普：很快將獲得F-35戰機",
-          "imageUrl": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
+          "description": "英國廣播公司（BBC）紀錄片《「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局》日前在YouTube上映引發轟動，目前已累積超過440萬次點閱。然而相關資訊在中國遭全面封殺，甚至...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674828",
+          "publishedOn": "2026-12-16T11:08:48.000Z",
+          "wordCount": 11405,
+          "title": "撕開中國社會大騙局！BBC紀錄片遭全面封殺 中網翻牆湧YT",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpGnr2v5.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673919",
-          "author": null,
-          "description": "華盛頓郵報引述知情官員報導，隨著美國國會即將進入年底休會，且未安排人事聽證會，總統川普提名4星上將拉內夫（Christopher LaNeve）出任陸軍參謀長的人事案確定觸礁...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673919",
-          "publishedOn": "2026-12-15T16:23:48.000Z",
-          "wordCount": 11388,
-          "title": "共和黨罕見不挺！川普提名陸軍參謀長將落空 參議員批赫格塞斯清洗高階將領",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5673919_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673911",
-          "author": null,
-          "description": "3名知情人士透露，由於預算壓力迫使東京重新檢討軍事支出優先順序，日本計畫將4艘老舊神盾（Aegis）飛彈驅逐艦的汰換時程延後數年。\r\n\r\n路透15日獨家報導，日本首相高市早苗...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673911",
-          "publishedOn": "2026-12-15T15:45:49.000Z",
-          "wordCount": 11372,
-          "title": "不敵預算壓力  路透：日本擬延後汰換4艘神盾驅逐艦",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5673911_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673905",
-          "author": null,
-          "description": "美韓戰時作戰指揮權移交出現新變數！南韓國防部15日證實，隨著首爾與華府持續討論將戰時作戰指揮權（OPCON）由美方移交給南韓，正評估包括成立新聯合作戰司令部在內的軍事重組方案。...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673905",
-          "publishedOn": "2026-12-15T15:28:32.000Z",
-          "wordCount": 11372,
-          "title": "戰時指揮權移交爆摩擦！南韓傳設新司令部 恐取代美韓聯合司令部",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpiDOZyu.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673860",
-          "author": null,
-          "description": "OpenAI一名高階主管告訴美媒Axios，OpenAI執行長阿特曼和總裁布羅克曼今天將前往華府，向美國國會及川普政府提議成立AI聯邦專責機構，並設立配套的國際機構。\r\n\r\nAxios獨家報...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673860",
-          "publishedOn": "2026-12-15T13:59:00.000Z",
-          "wordCount": 11360,
-          "title": "OpenAI傳擬向華府提案 成立人工智慧聯邦專責機構",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpi1O7AX.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673856",
-          "author": null,
-          "description": "20大工業國（G20）峰會14日在美國總統川普位於邁阿密的高爾夫俱樂部登場。透過視訊遠端參與的俄羅斯總統普廷，藉著與大國領袖同台的難得機會，替俄羅斯對烏克蘭發動的侵略辯護。西方...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673856",
-          "publishedOn": "2026-12-15T13:57:22.000Z",
-          "wordCount": 11371,
-          "title": "普廷G20發言完即退場 梅爾茨斥：不願聽取他人意見",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5673856_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673858",
-          "author": null,
-          "description": "美國邁阿密20大工業國（G20）峰會首日議程14日落幕。在人工智慧（AI）監管、貿易壁壘和烏俄衝突等重大議題上，各國之間仍存在難以弭平的分歧。\r\n\r\n美國總統川普在開幕致詞時表...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673858",
-          "publishedOn": "2026-12-15T13:56:58.000Z",
-          "wordCount": 11365,
-          "title": "G20各國敦促AI監管 芬蘭總統警告AI災難爆發可能性",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5673858_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673557",
-          "author": null,
-          "description": "今年4、5月，台北市密室逃脫接連發生嚴重死傷事故，台中市政府事後對類似場館進行稽查，發現多家業者違規，安全隱患引起民眾擔憂。一名專門為密室逃脫場所施工的中國網紅，近期拍片感謝一名...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673557",
-          "publishedOn": "2026-12-15T13:44:44.000Z",
-          "wordCount": 11389,
-          "title": "速拿商務簽證來台施工？ 中國網紅炫耀：台灣老闆在移民署有關係",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpl6fMHI.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673864",
-          "author": null,
-          "description": "在美國加緊打擊繞經東南亞向中國走私先進人工智慧（AI）晶片的活動後，走私者開始轉向歐洲國家採購美國先進晶片，再經香港轉運中國。《美國之音》報導，專家擔心，這可能使歐洲成為全球防...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673864",
-          "publishedOn": "2026-12-15T13:44:16.000Z",
-          "wordCount": 11376,
-          "title": "中國走私輝達晶片改道歐洲 歐盟：與美國合作、加強出口管制",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/5673864_1_1.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673755",
-          "author": null,
-          "description": "位於日本東京都日野市的「多摩動物公園」，時隔近1年再度發生狼隻逃脫事件，園方今（15日）上午發布緊急公告後，快速疏散所有遊客、暫停開放入園，並展開1個多小時的捕捉行動，最終順利捕...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673755",
-          "publishedOn": "2026-12-15T13:23:49.000Z",
-          "wordCount": 11440,
-          "title": "東京「多摩動物公園」2度上演狼脫逃  園方證實是母女檔",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpafXpdT.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673845",
-          "author": null,
-          "description": "北大西洋公約組織（NATO）採購機構今天宣布，北約成員國德國、荷蘭、西班牙及瑞典已向德國一家工廠下了新訂單，採購價值26.7億美元（約新台幣884億元）的愛國者（Patriot）防空攔截飛彈...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673845",
-          "publishedOn": "2026-12-15T13:17:19.000Z",
-          "wordCount": 11375,
-          "title": "強化歐洲防空能力 北約國家採購884億元愛國者飛彈",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpeda4wD.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673847",
-          "author": null,
-          "description": "西班牙主要電子支付平台Redsys昨天深夜表示，平台於11月30日遭到網路攻擊，約50萬張銀行卡受影響。\r\n\r\n路透社報導，由於駭客日益鎖定敏感客戶資料，加上人工智慧（AI）助長全球企業與銀...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673847",
-          "publishedOn": "2026-12-15T13:14:42.000Z",
-          "wordCount": 11360,
-          "title": "西班牙支付平台Redsys遭網攻 50萬張銀行卡受影響",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpZaMoHX.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673676",
-          "author": null,
-          "description": "加拿大多倫多日前舉行追悼紐約華裔廚師梁傑財的集會活動，一名男子向當地媒體指控中國官媒「新華社」記者詐騙其母親畢生積蓄時，竟遭集會工作人員強行奪走標語牌並試圖撕毀；當地警方隨後介入...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673676",
-          "publishedOn": "2026-12-15T13:06:35.000Z",
-          "wordCount": 11399,
-          "title": "追悼梁傑財集會上控新華社記者詐騙遭搶標語 加國警逼工作人員道歉",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpuC4qMg.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673821",
-          "author": null,
-          "description": "曾任捷克電視台駐中國記者的埃茲勒，回顧多年新聞生涯時分享，最令人難以承受的採訪環境，並非在阿富汗、伊拉克等戰火地區，而是中國。他曾遭中國當局拘留23次，每天都必須提防被監控與跟蹤，他形容「每...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673821",
-          "publishedOn": "2026-12-15T12:36:05.000Z",
-          "wordCount": 11392,
-          "title": "曾遭中國拘留23次 捷克前駐中記者：比在伊拉克採訪更難",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpQTArtr.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673813",
-          "author": null,
-          "description": "在輝達（Nvidia）深陷醜聞、晶片走私疑慮升高之際，領導聯邦眾議院中國問題特別委員會的共和黨籍眾議員敦促川普政府採取更多措施，限制中國取得美國人工智慧（AI）晶片。\r\n\r\n路透社報導，聯邦...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673813",
-          "publishedOn": "2026-12-15T12:28:08.000Z",
-          "wordCount": 11366,
-          "title": "共和黨議員敦促川普政府 擴大限制中國取得美國AI晶片",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpsEsWkq.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673766",
-          "author": null,
-          "description": "日本學校法人文化學園旗下的文化出版局於今（15日）宣布，日本首本時尚專業雜誌《裝苑》將於2027年7月發售的9月號結束定期紙本刊行，未來將改以更新後的數位版「裝苑ONLINE」持...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673766",
-          "publishedOn": "2026-12-15T11:30:02.000Z",
-          "wordCount": 11365,
-          "title": "轉戰數位版「裝苑賞」！日本首本時尚雜誌《裝苑》明年7月停刊",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/php7vBmw7.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673650",
-          "author": null,
-          "description": "美國總統川普主持的G20領袖峰會，於14日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村登場，場邊花絮引發熱議，許多記者因為現場未提供免費飲用水，必須要花3美金（約99元新...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673650",
-          "publishedOn": "2026-12-15T11:00:43.000Z",
-          "wordCount": 11698,
-          "title": "川普狠會賺！G20峰會不供水 記者被迫買百元「川普水」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpeE278V.jpg"
-        },
-        {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673737",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674862",
           "author": null,
           "description": "訂閱【自由追新聞】\r\n全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673737",
-          "publishedOn": "2026-12-15T10:57:37.000Z",
-          "wordCount": 11374,
-          "title": "新聞360》鐵娘子霸氣KO習近平！學者曝日本「雁行效應」對中共說NO",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/php3sCvfd.jpg"
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674862",
+          "publishedOn": "2026-12-16T10:11:02.000Z",
+          "wordCount": 11406,
+          "title": "自由說新聞》中國底層「火爆衝突」求生！30元病死豬醜聞燒不停震驚全網",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpRwsQYY.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673679",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674736",
           "author": null,
-          "description": "針對北京對台統戰滲透與灰色地帶脅迫，美國國會「美中經濟暨安全檢討委員會」（USCC）在最新2026年度報告第9章中提出具體反制藍圖，建議美國國會修法設立「台灣民主韌性倡議」，由...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673679",
-          "publishedOn": "2026-12-15T10:12:40.000Z",
-          "wordCount": 11382,
-          "title": "反制中共統戰與介選！美國會USCC報告籲設民主韌性倡議 建立盟友聯合手冊",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpH3QV9M.jpg"
+          "description": "台日經貿關係邁入新的里程碑，台灣日本關係協會與日本台灣交流協會今天在東京正式簽署「台日經濟架構協議」（Economic Framework Arrangement，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674736",
+          "publishedOn": "2026-12-16T09:04:17.000Z",
+          "wordCount": 11406,
+          "title": "台日簽署經濟架構協議  助攻台灣加入CPTPP",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674736_1_1.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673547",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674688",
           "author": null,
-          "description": "澳洲一國黨（One Nation Party）黨魁漢森（Pauline Hanson）15日遭到動物權益團體批評損害動物健康，原因是她在一場聖誕節活動中餵馴鹿喝健力士（Guin...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673547",
-          "publishedOn": "2026-12-15T09:20:59.000Z",
-          "wordCount": 11370,
-          "title": "聖誕活動中餵馴鹿啤酒！澳洲一國黨黨魁遭批危害動物健康",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpNrmtVZ.png"
+          "description": "20國集團（G20）峰會於14與15日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村舉行。英國首相柏南16日在峰會過後、準備返國前表示，將人工智慧（AI）列為明年G20首...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674688",
+          "publishedOn": "2026-12-16T08:58:24.000Z",
+          "wordCount": 11400,
+          "title": "數週內恐爆重大網攻！英相點名金融體系最危險 促G20聯手管AI",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpHXG4ap.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673554",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674654",
           "author": null,
-          "description": "美國紐約甘迺迪國際機場（JFK）在當地時間今（15日）發生飛機相撞意外，造成3人受傷。\r\n\r\n綜合外媒報導，美國紐約甘迺迪國際機場在今晨0點45分（台灣時間今下午1點45分）接到...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673554",
-          "publishedOn": "2026-12-15T09:01:59.000Z",
-          "wordCount": 11472,
-          "title": "紐約甘迺迪機場2機碰撞  3人受傷",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpO00gvv.jpg"
+          "description": "印度西孟加拉邦（West Bengal）一處煤礦13日發生爆炸事故，造成約50名礦工受困與1人死亡，陸續尋獲17具遺體，死亡人數攀升到18人。官員坦言，礦坑環境惡劣，救出生還者的...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674654",
+          "publishedOn": "2026-12-16T08:42:31.000Z",
+          "wordCount": 11411,
+          "title": "印度煤礦爆炸增至18死 官員：受困礦工生還希望渺茫",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpgYTLZw.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673580",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674595",
           "author": null,
-          "description": "東北亞緊張情勢再度升高！《路透》15日引述北韓官媒《朝中社》（KCNA）報導指出，北韓計畫修改其核武擴建目標，並直接點名日本已使自己成為北韓的「重要目標」。這番表態緊接在北韓領...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673580",
-          "publishedOn": "2026-12-15T08:55:45.000Z",
-          "wordCount": 11362,
-          "title": "金正恩視察核武基地！北韓點名日本 揚言修改核武擴建目標",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpM8sRXF.jpg"
+          "description": "在「反送中」運動之後，香港當局加強對青少年的愛國教育，先後在北京和延安設立港澳青少年愛國主義教育基地，安排香港學生和青年到基地研習。\r\n\r\n去年8月，港府在北京的中國人民抗日戰爭紀念館設立第...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674595",
+          "publishedOn": "2026-12-16T08:15:51.000Z",
+          "wordCount": 11397,
+          "title": "反送中後 香港在北京延安各設愛國主義教育基地",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpgojPC3.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673451",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674603",
           "author": null,
-          "description": "美國經濟雜誌《富比士》7日公布「全球100位最具影響力女性」榜單，第1名為日本首相高市早苗，第2名則是歐盟執委會主席馮德萊恩（Ursula von der Leyen），第3為義...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673451",
-          "publishedOn": "2026-12-15T08:49:00.000Z",
-          "wordCount": 11375,
-          "title": "《富比士》百大影響力女性前三強 G20峰會同框合影",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpIUT0uw.jpg"
+          "description": "歐盟近期計劃推出1項與SpaceX旗下星鏈（Starlink）衛星網路服務相抗衡的系統。歐洲通訊衛星公司（Eutelsat）執行長法拉謝（Jean-Francois Falla...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674603",
+          "publishedOn": "2026-12-16T07:58:27.000Z",
+          "wordCount": 11395,
+          "title": "挑戰SpaceX衛星霸權！歐盟砸5541億打造衛星通訊系統",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php2gGzIF.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673462",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674529",
           "author": null,
-          "description": "G20領袖峰會於14日在美國佛州邁阿密登場，場內一段意外插曲在網路上掀起瘋傳。中國國家主席習近平在全體會議進行演說時，一名服務人員突然端著飲品走近，一旁的美國總統川普隨即對工作人...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673462",
-          "publishedOn": "2026-12-15T08:25:44.000Z",
-          "wordCount": 11375,
-          "title": "G20峰會漏網鏡頭！習近平演說突遭亂入 服務生下秒被帶走",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/php4F0IWI.jpg"
+          "description": "美國紐約皇后區法拉盛（Flushing）近日驚傳槍響，一名52歲亞裔男子拔槍射擊射擊兩名男子，導致1死1傷。不過，紐約警方證實該名開槍男子擁有「合法持槍執照」，在被拘留一夜後已無...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674529",
+          "publishedOn": "2026-12-16T07:55:10.000Z",
+          "wordCount": 11608,
+          "title": "紐約法拉盛槍擊釀1死1傷！52歲亞裔男槍手獲釋原因引關注",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpcCBpLN.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673400",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674569",
           "author": null,
-          "description": "針對神戶家庭裁判所尼崎支部裁定「於海外結婚的同性伴侶婚姻關係在日本國內亦屬有效」，並命令兵庫縣尼崎市受理其海外婚姻證明書一事，尼崎市政府已正式提出抗告。\r\n\r\n《NHK ONE》...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673400",
-          "publishedOn": "2026-12-15T08:06:08.000Z",
-          "wordCount": 11369,
-          "title": "海外同性婚姻日本有效首例有變數？ 尼崎市府抗告交由高院裁定",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpkoZZvk.jpg"
+          "description": "日本東京都政府正研議將位於千代田區的江戶城跡等文化資產列為世界遺產登錄的候選名單，相關人士透露，東京都已朝此方向進行討論。\r\n\r\n根據《富士新聞》報導，日本江戶文化爭取列入世界遺...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674569",
+          "publishedOn": "2026-12-16T07:43:38.000Z",
+          "wordCount": 11415,
+          "title": "江戶城跡等擬列世界遺產候選 東京都最快2027年提案",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpuQvKBx.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673430",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674593",
           "author": null,
-          "description": "別上當！日本大阪府警察今（15日）表示，轄區內1名70多歲老婦、1名60來歲女醫師，都遇到戀愛詐騙損失超過1億日圓，民眾最好要注意網路交友的陷阱。\r\n\r\n據《產經新聞》報導，大阪...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673430",
-          "publishedOn": "2026-12-15T08:03:01.000Z",
-          "wordCount": 11362,
-          "title": "慘！日大阪7旬婦、6旬女醫師 都被戀愛詐騙逾1億日圓",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpic3Hxw.jpg"
+          "description": "菲律賓參議院預定17日對副總統薩拉．杜特蒂彈劾案進行表決，結果不僅攸關杜特蒂家族的政治前途，也可能牽動菲律賓2028年總統大選局勢，以及未來地緣政治走向。\r\n\r\n薩拉．杜特蒂（Sara Du...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674593",
+          "publishedOn": "2026-12-16T07:36:15.000Z",
+          "wordCount": 11421,
+          "title": "菲律賓副總統彈劾案明表決  牽動菲2028大選與地緣政治",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpqVVCDx.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673424",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674488",
           "author": null,
-          "description": "印度東部西孟加拉邦一座煤礦13日晚間發生爆炸，目前已知至少1人罹難，另有約50人仍受困在礦井中，事故發生已過36小時，至今救援隊仍未與受困礦工取得接觸，家屬著急等候。\r\n\r\n據《...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673424",
-          "publishedOn": "2026-12-15T07:40:37.000Z",
-          "wordCount": 11364,
-          "title": "印度煤礦爆炸！50人受困地底生死未卜 搜救逾36小時仍失聯",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpK2yOAg.jpg"
+          "description": "《華爾街日報》15日稱，紐約州檢察長詹樂霞（Letitia James）正調查輝達董事會及高階主管，究竟對執行長黃仁勳與疑似中國間諜的黃樂發生婚外情，以及他與美國官員懷疑涉嫌將...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674488",
+          "publishedOn": "2026-12-16T07:30:56.000Z",
+          "wordCount": 11405,
+          "title": "傳輝達遭紐約州檢方調查 聚焦黃仁勳婚外情及客戶涉走私晶片疑雲",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpVclzoo.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673356",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674540",
           "author": null,
-          "description": "日本山梨縣山梨市強盜犯宮内雄大，於2013年移送至市內日下部警察署時逃跑，至今13年都未落網，警方今（15日）首次公開含有他講話聲音的新影片，呼籲外界踴躍提供線索。\r\n\r\n據《產...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673356",
-          "publishedOn": "2026-12-15T07:14:04.000Z",
-          "wordCount": 11380,
-          "title": "日本強盜犯13年前移送時逃跑 警公布影音籲外界提供線索",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpo3Zc7o.png"
+          "description": "多家日本籍航空公司近日宣布，自2027年1月1日起全面緊縮行動電源攜帶規定，將單顆容量上限由現行的160Wh調降至100Wh以下，且飛行途中全程禁用。年底計劃前往日本跨年的旅客需...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674540",
+          "publishedOn": "2026-12-16T07:30:36.000Z",
+          "wordCount": 11416,
+          "title": "行動電源恐「有去無回」！日籍航空新規上路 容量換算方式一次看",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpwf6kKg.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673352",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674507",
           "author": null,
-          "description": "二十國集團（G20）峰會場邊花絮引發網路熱議！英國《每日郵報》白宮記者觀察到，美國總統川普在會場上飲用可樂，中國國家主席習近平則使用幕僚遞上的保溫杯。知名社群帳號「李老師不是你老...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673352",
-          "publishedOn": "2026-12-15T07:13:50.000Z",
-          "wordCount": 11457,
-          "title": "G20峰會習近平用日本「虎牌」保溫杯 中國網民酸雙標： 反日只是工作",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpI5NNOH.jpg"
+          "description": "白宮公布一份長達3000字的20國集團（G20）領袖峰會宣言，內容完全未提及烏克蘭，也未提到俄羅斯持續入侵烏克蘭的行動。\r\n\r\n英國「衛報」（The Guardian）報導，就在宣言公布數小...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674507",
+          "publishedOn": "2026-12-16T07:25:04.000Z",
+          "wordCount": 11427,
+          "title": "G20峰會宣言隻字未提俄烏戰爭  俄外長與美官員熱絡互動惹議",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpo8OcOU.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673353",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674545",
           "author": null,
-          "description": "計畫前往南韓旅遊的民眾注意！依據南韓官方表示，自2025年2月上線至今的南韓電子入境卡（EAC）系統目前正進行系統維護，官網公告自2026年12月14日晚間22時30分起至202...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673353",
-          "publishedOn": "2026-12-15T07:02:57.000Z",
-          "wordCount": 11381,
-          "title": "赴韓旅客注意！南韓電子入境卡維護至明年1月6日  改填紙本",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpaUIWdN.jpg"
+          "description": "日本首相高市早苗自從去年11月在國會針對「台灣有事」表態後，就遭到中國強烈抵制，兩國外交活動陷入停滯狀態，本屆在美國邁阿密G20峰會開幕，高市早苗上前和習近平握手，隔日的峰會說中...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674545",
+          "publishedOn": "2026-12-16T07:23:28.000Z",
+          "wordCount": 11400,
+          "title": "「台灣有事」言論後首度與習近平交談！ 日相高市早苗曝對話內容",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpsRFn8X.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673347",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674450",
           "author": null,
-          "description": "77歲的葡萄牙籍聯合國秘書長古特瑞斯（Antonio Guterres），將在12月31日正式卸任。在古特瑞斯正式卸任前，美國14日發出措辭嚴厲的批評，指控他領導無方並損害聯合...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673347",
-          "publishedOn": "2026-12-15T06:57:41.000Z",
-          "wordCount": 11370,
-          "title": "不留情面！聯合國秘書長將卸任 美國狠批領導不力",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpBkAEpo.jpg"
+          "description": "泰國今天舉行王太后詩麗吉皇家火葬，數千名身穿黑衣的民眾聚集曼谷皇家田廣場沿線送別，許多人帶著王太后的照片前來作最後告別，有民眾表示，王太后長年關懷偏遠地區，留下的善行與母親般形象，將永留泰國...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674450",
+          "publishedOn": "2026-12-16T07:16:46.000Z",
+          "wordCount": 11435,
+          "title": "泰國王太后詩麗吉皇家火葬 數千民眾著黑衣送別",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phprGk6NK.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673171",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674510",
           "author": null,
-          "description": "首次上稿 12-15 12:26更新時間 12-15 13:58\r\n在美國佛州邁阿密20國集團（G20）峰會上，美國國務卿魯比歐和中國外交部長王毅相鄰而坐，孰料2人在近距離的情況...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673171",
-          "publishedOn": "2026-12-15T05:58:00.000Z",
-          "wordCount": 11443,
-          "title": "影片曝光！ G20峰會王毅頻頻偷瞄 魯比歐對他看都不看一眼",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpMmXKaR.jpg"
+          "description": "南韓首爾江南區清潭洞某處高級公寓社區，要求外送員將機車停在外面，步行500公尺走到裡面送貨，1名50來歲的外送員對此感到不滿，15日上午11時48分許在社區外點燃自己身上的褲子抗...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674510",
+          "publishedOn": "2026-12-16T07:09:47.000Z",
+          "wordCount": 11399,
+          "title": "首爾豪華社區要求步行500公尺送貨 外送員點燃褲子抗議",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpWWFCFC.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673252",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674427",
           "author": null,
-          "description": "長照悲劇！南韓京畿道義王市1名80來歲老太太，照顧罹患阿茲海默症的丈夫7年左右，2022年涉嫌在家中將其勒斃，南韓大法院（最高法院）如今維持5年有期徒刑定讞。\r\n\r\n據《韓聯社》...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673252",
-          "publishedOn": "2026-12-15T05:34:35.000Z",
-          "wordCount": 11365,
-          "title": "長照悲歌！長年照顧失智夫 韓8旬婦將其勒斃判刑5年",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpYGJDgn.jpg"
+          "description": "美國總統川普於佛州當地時間15日晚間，宴請中國國家主席習近平並展開會晤，美方對於「川習四會」尚未發出官方說明，但中國官媒《新華社》已單方面先行刊載會議中的對台內容。\r\n\r\n據《新...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674427",
+          "publishedOn": "2026-12-16T05:59:16.000Z",
+          "wordCount": 11400,
+          "title": "川習四會美方尚未說明 中國官媒單方面公布對台內容",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpkn2Wbw.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673249",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674376",
           "author": null,
-          "description": "42歲中國移民廚師梁傑財（Jie Cai Jacky Liang）在美國紐約地鐵站遭3名黑人青少年毆打致死，引發海內外高度關注。近日有網友翻出梁傑財生前使用的抖音帳號，赫然發現他...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673249",
-          "publishedOn": "2026-12-15T05:31:27.000Z",
-          "wordCount": 11392,
-          "title": "梁傑財生前抖音曝光！ 按讚清單全是「這類影片」逼哭無數網友",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpYDtgBA.jpg"
+          "description": "離譜！日本北海道札幌市1名無業且居無定所的47歲男子，13日至14日前往市內中央區某處網咖過夜，還狂吃28份餐飲，結果沒付錢就逃出店面，原來他身上只有32日圓（約新台幣6.5元）...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674376",
+          "publishedOn": "2026-12-16T05:21:48.000Z",
+          "wordCount": 11401,
+          "title": "扯！日男身上只有6元 住網咖狂吃28份餐飲後跑了",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpDCWIKh.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673133",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674373",
           "author": null,
-          "description": "美國紐約華裔廚師梁傑財日前遭3名未成年人活活毆打致死，引爆美國當地亞裔族群怒火，涉嫌襲擊梁傑財的17歲少年加迪斯特（Naizaya Gaddist）在布魯克林法院出庭，拒不認罪，...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673133",
-          "publishedOn": "2026-12-15T05:17:34.000Z",
-          "wordCount": 11375,
-          "title": "紐約華裔廚師梁傑財遭毆死！ 17歲嫌拒不認罪 辯方竟稱只是「鬧著玩」",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpSlVGsF.jpg"
+          "description": "美國警方表示，加州內陸帝國地區（Inland Empire）破獲一起價值高達2億美元的輝達（NVIDIA）晶片失竊案，2人遭到逮捕。\r\n\r\n綜合外媒報導，方塔納市（Fontana...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674373",
+          "publishedOn": "2026-12-16T05:05:26.000Z",
+          "wordCount": 11726,
+          "title": "走私？警追回加州失竊卡車竟藏大秘寶 內有價值66億輝達晶片",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpyR7bpw.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673209",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674280",
           "author": null,
-          "description": "位於日本東京都日野市的「多摩動物公園」，今（15）日上午傳出一隻「歐亞灰狼」（タイリクオオカミ）從籠舍脫逃，園方緊急疏散遊客、通報警方，並全力進行搜捕。事發1個半小時左右，園方工...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673209",
-          "publishedOn": "2026-12-15T04:53:34.000Z",
-          "wordCount": 11447,
-          "title": "不到1年又出包！ 東京動物園再傳「狼脫逃 」 園方急疏散遊客",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpOLbljj.png"
+          "description": "全球已知最老的野生鳥類，是一隻被科學家推估高齡75歲、的黑背信天翁「智慧」（Wisdom），牠在過去70年來翱翔天際、躲過人為海洋垃圾等生存威脅，與多任伴侶產下至少60顆蛋，種種...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674280",
+          "publishedOn": "2026-12-16T05:05:21.000Z",
+          "wordCount": 11758,
+          "title": "真的是老媽！全球最老野鳥75歲「智慧」 攜新伴侶現蹤築巢",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpZq9koj.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673075",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674318",
           "author": null,
-          "description": "20國集團（G20）峰會14日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村登場，與會各國領袖隨後抵達位於棕櫚灘的海湖莊園參加晚宴。美國總統川普在晚宴上簡短向各國領袖發表...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673075",
-          "publishedOn": "2026-12-15T03:57:49.000Z",
-          "wordCount": 11365,
-          "title": "川普G20晚宴語出驚人 坦言「一點也不尊重」在座部分領袖",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpLx7CV7.png"
+          "description": "中國山東省威海至廣東省汕頭的206國道，15日晚間6時12分許在江西省撫州市南城縣塔鎮都軍村路段發生重大車禍，1輛廂型車撞擊聯結車後釀6人死亡。\r\n\r\n中國官媒《新華社》轉發南城...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674318",
+          "publishedOn": "2026-12-16T04:49:21.000Z",
+          "wordCount": 11399,
+          "title": "中國江西重大交通事故 廂型車撞聯結車釀6死",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpqBLptq.png"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673064",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674245",
           "author": null,
-          "description": "20國集團（G20）峰會於美國佛州邁阿密登場。對此，學者沈榮欽在臉書發文分析各國領袖表現，指出日本首相高市早苗當著中國國家主席習近平的面，發表幾乎全篇批評中國的公開談話，展現本次...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673064",
-          "publishedOn": "2026-12-15T03:54:49.000Z",
-          "wordCount": 11390,
-          "title": "讚高市早苗是強悍鐵娘子 沈榮欽：G20發言幾乎全衝著習近平",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpISGBjr.jpg"
+          "description": "悲劇！美國佛州高地郡1名4個月大的女嬰，在托育中心接受照顧時，竟被經營方所飼養的寵物浣熊攻擊致死，警方依照過失致死、虐童等罪嫌逮捕43歲業者羅伊（Cynthia Marie Ro...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674245",
+          "publishedOn": "2026-12-16T04:11:54.000Z",
+          "wordCount": 11409,
+          "title": "慘！美佛州4個月大女嬰 托育中心遭浣熊襲擊致死",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpUP8dVz.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673071",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674283",
           "author": null,
-          "description": "可怕！墨西哥網紅雷昂（Carlos Aguilar León），平常會透過臉書、TikTok、Instagram帳號銷售服飾，在各平台的粉絲總計超過20萬，孰料他14日傳出在臉書...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673071",
-          "publishedOn": "2026-12-15T03:34:34.000Z",
-          "wordCount": 11372,
-          "title": "悚！墨西哥20萬粉網紅 臉書直播時遭槍擊身亡",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpcDr8Fe.png"
+          "description": "日本首相高市早苗於當地時間15日在邁阿密出席20國集團（G20）峰會閉幕後，與美國總統川普舉行約35分鐘的領袖會談。高市向川普說明日本近期將公布新版「國家安全保障戰...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674283",
+          "publishedOn": "2026-12-16T04:11:40.000Z",
+          "wordCount": 11399,
+          "title": "美中會談前高市早苗與川普會談 聚焦對中政策與日美同盟合作",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpKWgMKt.jpg"
         },
         {
-          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673041",
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674227",
           "author": null,
-          "description": "美國印第安納州布盧明頓購物中心College Mall，13日下午4時45分傳出槍響，造成1名19歲男子喪命，除了商場連忙疏散顧客之外，附近的印第安納大學也緊急封鎖。\r\n\r\n據《...…",
-          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673041",
-          "publishedOn": "2026-12-15T03:30:19.000Z",
-          "wordCount": 11367,
-          "title": "美國商場爆槍響釀1死 印第安納大學緊急封鎖",
-          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/15/phpeLWXtB.jpg"
+          "description": "20國集團（G20）峰會於14與15日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村舉行，美國總統川普在峰會落幕後與中國國家主席習近平在場邊舉行晚宴。這場晚宴約持續了約2...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674227",
+          "publishedOn": "2026-12-16T04:10:43.000Z",
+          "wordCount": 11420,
+          "title": "川習晚宴2.5小時落幕 AI護欄、貿易休戰議題成關注焦點",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpucHLIV.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674213",
+          "author": null,
+          "description": "義大利健身網紅兼知名企業家巴比耶里（Maria Sole Barbieri）與科技大亨丈夫魯西卡（Andrea Ruscica）近日在米蘭的豪宅內遭遇驚險的入室搶劫，總財物損失估...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674213",
+          "publishedOn": "2026-12-16T03:43:27.000Z",
+          "wordCount": 11417,
+          "title": "網紅在家運動遭蒙面歹徒撲倒！ 豪宅痛失3560萬驚險畫面曝光",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpW3cYfR.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674181",
+          "author": null,
+          "description": "日本東京都町田市80歲老翁渡部真人在自身健康狀況不佳的情況下，仍盡心盡力照顧母親8年，到了去年11月他感到不堪重負，將100歲的老母窒息致死，東京地院立川分院法官對此感到同情，1...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674181",
+          "publishedOn": "2026-12-16T03:19:05.000Z",
+          "wordCount": 11400,
+          "title": "長照憾事！日本8旬翁不堪重負殺害百歲母親 法官同情判緩刑",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpwxBzJN.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674207",
+          "author": null,
+          "description": "中國國家主席習近平堪稱是這場20國集團（G20）峰會最受矚目的貴賓。儘管美中在貿易及全球衝突議題上存在摩擦，美國總統川普仍明顯將接待重心放在習近平身上。\r\n          \r\n美聯社報導...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674207",
+          "publishedOn": "2026-12-16T03:19:04.000Z",
+          "wordCount": 11404,
+          "title": "川普G20盛情款待習近平 兩人互動熱絡卻缺實質進展",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpgfUHmJ.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673997",
+          "author": null,
+          "description": "美國主辦的20國集團（G20）峰會今天下午落幕，美國總統川普在會後記者會上表示，G20成員發布「多羅宣言」，共同反對過度監管、擁抱AI。他還說，稍晚將和中國國家主席習近平討論AI護欄的議題，...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673997",
+          "publishedOn": "2026-12-16T03:18:07.000Z",
+          "wordCount": 11411,
+          "title": "G20峰會落幕 川普：若中國設立AI護欄美國也會設",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php8buIgK.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674221",
+          "author": null,
+          "description": "訂閱【自由追新聞】\r\n全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674221",
+          "publishedOn": "2026-12-16T03:11:28.000Z",
+          "wordCount": 11409,
+          "title": "自由說新聞》俄軍騎馬打仗、前線投降畫面曝！烏克蘭活捉加碼這幕狠打臉",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php1nF45m.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674193",
+          "author": null,
+          "description": "美國加州1輛失竊的租用貨車被發現在一條小巷內怠速，警方獲報後前往查看，赫見車內竟有15具遺體。\r\n\r\n綜合外媒報導，當地時間11日，加州警方獲報在洛杉磯以南托倫斯市（Torran...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674193",
+          "publishedOn": "2026-12-16T03:11:04.000Z",
+          "wordCount": 11398,
+          "title": "悚！美失竊貨車未熄火棄置小巷 警到場驚見車內有15具屍體",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php5wPXGk.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674191",
+          "author": null,
+          "description": "美國總統川普今天在佛羅里達州高爾夫度假村主持20國集團（G20）峰會第2天議程，先討論人工智慧（AI）議題，晚間再與中國國家主席習近平共進晚餐，這是兩人今年第4度會晤。\r\n\r\n以下是路透社整...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674191",
+          "publishedOn": "2026-12-16T03:08:34.000Z",
+          "wordCount": 11452,
+          "title": "G20峰會次日4大看點 俄羅斯打破孤立、美中互動熱絡",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpWqUuio.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674152",
+          "author": null,
+          "description": "日本《北海道新聞》記者今井裕紀10月遭俄羅斯聯邦安全局（FSB）逮捕，並被指控為外國間諜。俄羅斯法院上週下令將他還押候審，至少拘留至明年3月中旬。對此日本首相高市早苗表示，川普...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674152",
+          "publishedOn": "2026-12-16T03:02:28.000Z",
+          "wordCount": 11412,
+          "title": "日籍記者遭俄羅斯拘留 高市早苗透露川普承諾伸出援手",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpwHl1Gq.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674160",
+          "author": null,
+          "description": "南韓法務部表示，電子旅行許可（K-ETA）網站於13日下午3時50分左右遭到外部入侵，有1.2萬名外籍旅客的個資洩漏，當局已緊急採取防堵措施並逐一通知受害用戶。\r\n\r\n據《東亞日...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674160",
+          "publishedOn": "2026-12-16T02:47:04.000Z",
+          "wordCount": 11401,
+          "title": "南韓電子旅行許可K-ETA遭入侵 1.2萬外籍旅客個資洩漏",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php62vvTE.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674055",
+          "author": null,
+          "description": "俄羅斯總統普廷14日在G20峰會透過視訊發表演說，普廷否認俄羅斯入侵烏克蘭，強調俄軍在烏克蘭的軍事是為了尊重人民行使「自決權」，目的在維護烏克蘭境內俄語人口權利。普廷的言論引起在...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674055",
+          "publishedOn": "2026-12-16T02:17:22.000Z",
+          "wordCount": 11403,
+          "title": "俄羅斯有沒有非法入侵烏克蘭？ 美國兩特使都三緘其口",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpjOQ87R.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674085",
+          "author": null,
+          "description": "20國集團（G20）峰會於14與15日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村舉行。未受邀出席的烏克蘭總統澤倫斯基15日稱，若他辭職且不再尋求連任有助於結束俄烏衝突...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674085",
+          "publishedOn": "2026-12-16T02:14:22.000Z",
+          "wordCount": 11398,
+          "title": "川普籲澤倫斯基舉行總統大選 稱烏克蘭國土縮減28％",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/php4prFsG.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674113",
+          "author": null,
+          "description": "南韓韓亞航空（Asiana Airlines）經營38年以來，一共載送旅客逾4.4億人次，不過，韓亞航空先前被大韓航空收購，明天（17日）開始併入，今（16日）晚將迎接最後1架航...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674113",
+          "publishedOn": "2026-12-16T02:12:17.000Z",
+          "wordCount": 11401,
+          "title": "和韓亞航空說再見！今晚迎來最後1次飛行 明起併入大韓航空",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpmDLUXi.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674034",
+          "author": null,
+          "description": "美國總統川普15日與中國國家主席習近平會晤。美國貿易代表葛里爾（Jamieson Greer）告訴路透，雙方正考慮延長貿易休戰協議；川普將就改善稀土及關鍵礦物供應的必要性，向習近...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674034",
+          "publishedOn": "2026-12-16T01:40:23.000Z",
+          "wordCount": 11400,
+          "title": "美中貿易休戰擬延長！美官員：川普晤習近平提「1關鍵議題」",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpF5AbaS.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674044",
+          "author": null,
+          "description": "中國非法移民後代、美國20歲公民鄭艾倫（Alen Zheng，音譯），今年3月在佛州坦帕麥克迪爾空軍基地（MacDill Air Force Base）放置簡易爆炸裝置，潛逃中國...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674044",
+          "publishedOn": "2026-12-16T01:39:25.000Z",
+          "wordCount": 11494,
+          "title": "佛州空軍基地放炸彈 中裔嫌犯潛逃中國後被引渡至美受審",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpKsTuMh.png"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5674023",
+          "author": null,
+          "description": "20國集團（G20）峰會於14與15日在美國佛州邁阿密附近的多羅（Doral）高爾夫度假村舉行。美國總統川普15日在峰會過後舉行記者會，並與1名記者發生言詞激烈的交鋒。川普表示...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5674023",
+          "publishedOn": "2026-12-16T01:37:11.000Z",
+          "wordCount": 11400,
+          "title": "川普G20峰會後怒嗆CNN記者 否認涉貪指控",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpgv3F3s.jpg"
+        },
+        {
+          "id": "https://news.ltn.com.tw/news/world/breakingnews/5673979",
+          "author": null,
+          "description": "塞爾維亞首都貝爾格勒郊區一座炸藥工廠12日凌晨發生連環爆炸，造成14人死亡、逾1700人受傷，並導致數百棟民宅嚴重受損。該工廠一名工會代表15日透露，此次爆炸規模如此之大，可能和...…",
+          "link": "https://news.ltn.com.tw/news/world/breakingnews/5673979",
+          "publishedOn": "2026-12-16T00:48:43.000Z",
+          "wordCount": 11402,
+          "title": "背後因素曝光！塞爾維亞大爆炸14死逾1700傷 炸藥廠人員：存量遠超限",
+          "imageUrl": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/phpNL7qbQ.jpg"
         }
       ]
     },
@@ -996,6 +1006,66 @@
       "feedUrl": "https://cn.nytimes.com/rss/zh-hant/",
       "siteUrl": "https://cn.nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/zh-hant/",
+          "author": "TRIPP MICKLE,JULIAN E. BARNES",
+          "description": "知情人士透露，黃仁勛在國會閉門聽證會上承認，曾與一名台灣女子以及至少另一名外國女子發生性關係。承認更多私情可能加劇關於黃仁勛的行為對國家安全構成風險的擔憂。\n\n                    \nHaiyun Jiang/The New York Times\n                    \n英偉達首席執行官黃仁勛本月在參議院銀行委員會作證。",
+          "link": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-16T04:41:35.000Z",
+          "wordCount": 241,
+          "title": "黃仁勛承認與其他外國女性有婚外情，再次引發質疑",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/zh-hant/",
+          "author": "艾莎,MURPHY ZHAO",
+          "description": "中國出台出口管制措施，涵蓋機器狗，以及太陽能、生物製藥和電池領域的尖端技術。中美正在多個產業設置壁壘，將供應鏈武器化，使其他國家不得不應對日益複雜的局面。\n\n                    \nWang Zhao/Agence France-Presse — Getty Images\n                    \n深圳一家工廠的工人正在檢查機器人。利用機器人提高工廠生產線的效率是北京政策制定者關注的重點之一。",
+          "link": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-16T02:54:47.000Z",
+          "wordCount": 233,
+          "title": "美國卡晶片，中國控制稀土和機器人",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-China-Tech-Controls-01-tqfz/16Biz-China-Tech-Controls-01-tqfz-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/zh-hant/",
+          "author": "LAUREN HIRSCH",
+          "description": "根據巴菲特的遺囑，他將大部分財富捐給了慈善事業，但也為家人、員工、他的橋牌搭檔及一名CNBC主播留下了一筆可觀的財產。他的遺囑也體現了他標誌性的投資風格。\n\n                    \nAngela Weiss/Agence France-Presse — Getty Images\n                    \n投資者沃倫·巴菲特於12月1日去世，留下了巨額財富。",
+          "link": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-16T01:39:37.000Z",
+          "wordCount": 225,
+          "title": "巴菲特的遺產是如何分配的",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-buffett-will-wmct/14biz-buffett-will-wmct-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/zh-hant/",
+          "author": "JAKE SULLIVAN",
+          "description": "政府應要求科技公司在推進人工智慧研發之前先加強內部安全。這既切斷了中國追趕美國的主要途徑，又為探索治理AI的方法贏得了時間。\n\n                    \nAaron Fernandez",
+          "link": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-16T00:26:08.000Z",
+          "wordCount": 222,
+          "title": "美國忽視了人工智慧最重大的風險",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/14/opinion/14sullivan/14sullivan-articleLarge.png"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/zh-hant/",
+          "author": "DAVID E. SANGER,MATINA STEVIS-GRIDNEFF,ALAN RAPPEPORT,KATIE ROGERS,黃安偉",
+          "description": "川普宣稱美國是「無可爭議的世界領導者」。峰會期間，他始終把習近平安排在自己身旁；普丁雖未到場，卻能感受到他的存在。人工智慧領域沒有出台新的監管措施。\n\n                    \nKenny Holston/The New York Times\n                    \n週一，川普總統與二十國集團峰會與會者在他位於佛羅里達州多拉爾的度假村合影。",
+          "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-15T18:55:53.000Z",
+          "wordCount": 244,
+          "title": "G20峰會的五大要點：川普習近平「形影相伴」",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/zh-hant/",
+          "author": "DAVID E. SANGER,黃安偉",
+          "description": "川普在G20峰會上禮遇習近平，為他舉辦了私人晚宴；這兩位領導人今年密集舉行了四次會晤。但晶片出口管制和兩國在人工智慧領域的分歧正在加劇擔憂。\n\n                    \nKenny Holston/The New York Times\n                    \n週一，川普總統與中國領導人習近平在二十國集團峰會上。",
+          "link": "https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/zh-hant/?utm_source=RSS",
+          "publishedOn": "2026-12-15T17:46:52.000Z",
+          "wordCount": 232,
+          "title": "英偉達醜聞和AI競賽破壞川普推動對華緩和的努力",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/zh-hant/",
           "author": "MURPHY ZHAO,艾莎",
@@ -1117,16 +1187,6 @@
           "imageUrl": "https://static01.nyt.com/images/2026/12/13/multimedia/13SCI-G20-DETAINED-SCHOLARS-02-wfhc/13SCI-G20-DETAINED-SCHOLARS-02-wfhc-videoLarge.jpg"
         },
         {
-          "id": "https://cn.nytimes.com/world/20261214/xi-trump-china-g20-miami/zh-hant/",
-          "author": "DAVID PIERSON,BERRY WANG",
-          "description": "習近平將在邁阿密與川普進行今年第四次會晤。分析認為，兩人精心經營的密切關係對習近平有利，他希望利用這一點來維持美中關係穩定，為自己爭取時間。 \n\n                    \nDoug Mills/The New York Times\n                    \n11月，川普總統抵達深圳時，中國最高領導人習近平前往迎接。",
-          "link": "https://cn.nytimes.com/world/20261214/xi-trump-china-g20-miami/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-14T00:50:13.000Z",
-          "wordCount": 231,
-          "title": "習近平的賭註：與川普保持友好，以穩定中美關係",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-china-us-diplo-htzj/12int-china-us-diplo-htzj-articleLarge.jpg"
-        },
-        {
           "id": "https://cn.nytimes.com/china/20261214/china-earthquake-gansu/zh-hant/",
           "author": "黃瑞黎,LI YOU",
           "description": "據中國官方媒體報導，地震造成至少61人死亡、121人受傷，6000多間房屋倒塌，另有44人被困。震中位於甘肅和寧夏交界的高海拔農村地區，救援人員在冰雪中展開救援。\n\n                    \nGansu Fire and Rescue Corps/Xinhua, via Associated Press\n                    \n週一，地震發生後，白銀市的救援人員正準備展開行動。",
@@ -1145,56 +1205,6 @@
           "wordCount": 243,
           "title": "流行文化偶像？舊金山舉辦黃仁勛模仿大賽",
           "imageUrl": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-jensen-lookalike-05-tkgf/12biz-jensen-lookalike-05-tkgf-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/zh-hant/",
-          "author": "PATRICIA COHEN",
-          "description": "歐洲多年來一直夾在美中爭奪經濟與技術霸權的激烈競爭中間。隨著英偉達間諜醜聞加劇各方猜疑，歐洲不得不在自身經濟利益與國家安全利益的衝突中尋求平衡。\n\n                    \nStephanie Lecocq/Reuters\n                    \n隨著英偉達間諜醜聞加劇各方的猜疑，歐洲正在重新調整與北京和華盛頓的關係。",
-          "link": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-11T04:33:02.000Z",
-          "wordCount": 238,
-          "title": "英偉達醜聞攪動國際局勢，歐洲重新調整與中美關係",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/zh-hant/",
-          "author": "MILES G. COHEN,NATE SCHWEBER",
-          "description": "本案中兩名年齡較小的襲擊者將在家庭法院受審。一些政界人士和因梁傑財遇害而感到憤怒的人呼籲重新審視紐約州法律，他們認為現行法律在追究青少年責任方面力度不足。\n\n                    \nAngela Weiss/Agence France-Presse — Getty Images\n                    \n兩名年齡較小的青少年將因對梁傑財實施致命襲擊一案，在家庭法院面臨指控。",
-          "link": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-11T03:44:28.000Z",
-          "wordCount": 236,
-          "title": "梁傑財之死讓未成年人司法量刑問題成為焦點",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-subway-minors-tzjh/10met-subway-minors-tzjh-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/zh-hant/",
-          "author": "TIFFANY MAY",
-          "description": "陳友麟曾在美國政府資助下開展有關朝鮮核試驗的研究，2024年在中國被拘押，當局指控他從事間諜活動。其妻子表示，中國於10月對其案件進行了閉門審理。\n\n                    \nYufang Rong, via Reuters\n                    \n陳友麟與妻子榮玉仿，照片拍攝日期不詳。陳友麟曾在美國政府資助下開展有關朝鮮核試驗的研究，2024年在中國被拘押。",
-          "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-11T03:19:27.000Z",
-          "wordCount": 230,
-          "title": "家人稱美國地震學家陳友麟在中國被祕密審判",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-us-seismologist-mhtl/10int-china-us-seismologist-mhtl-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/zh-hant/",
-          "author": "MICHAEL ROTHFELD,NICOLE HONG,LUIS FERRÉ-SADURNÍ,WILLIAM K. RASHBAUM,HAMED ALEAZIZ",
-          "description": "這是針對該團體持續數年的刑事調查的一次重大升級。知情人士表示，國土安全部特工搜查了神韻位於紐約州的總部園區龍泉寺。當局還搜查了多名法輪功相關人士的住所。\n\n                    \nJulie Jacobson/Associated Press\n                    \n著名舞蹈團體神韻藝術團位於紐約州北部的總部遭到聯邦當局搜查。",
-          "link": "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-10T18:13:16.000Z",
-          "wordCount": 241,
-          "title": "美國聯邦執法部門搜查神韻藝術團紐約總部",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-shen-yun-01-qbtk/10met-shen-yun-01-qbtk-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/usa/20261211/biden-amtrak-train/zh-hant/",
-          "author": "SHAWN McCREESH",
-          "description": "在一列開往華盛頓的美鐵列車上，時報一名駐白宮記者與前總統拜登偶遇。他們聊到川普、哈利斯，以及民主黨的未來，但這次偶然而隨性的談話很快被特勤局特工打斷。\n\n                    \nShawn McCreesh/The New York Times\n                    \n週四，美鐵列車上的喬·拜登。",
-          "link": "https://cn.nytimes.com/usa/20261211/biden-amtrak-train/zh-hant/?utm_source=RSS",
-          "publishedOn": "2026-12-10T18:11:25.000Z",
-          "wordCount": 227,
-          "title": "在美鐵列車上偶遇拜登",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/10/us/10dc-biden-amtrak/10dc-biden-amtrak-videoLarge.jpg"
         }
       ]
     }

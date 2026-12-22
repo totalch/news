@@ -1,124 +1,810 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-21T04:25:20.121Z</id>
+    <id>urn:2026-12-22T05:49:37.847Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T04:25:20.121Z</updated>
+    <updated>2026-12-22T05:49:37.847Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
-        <title type="html"><![CDATA[荷莫茲海峽2船遭不明物擊中起火 航運安全再受關注]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679097</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679097"/>
-        <updated>2026-12-21T04:12:16.000Z</updated>
-        <summary type="html"><![CDATA[英國海事貿易行動辦公室（UKMTO）今天表示，有兩艘船隻在荷莫茲海峽（Strait of Hormuz）遭「不明」物體擊中而起火。
+        <title type="html"><![CDATA[海外考察時打高爾夫、按摩、房間內抽菸 日本福岡2資深議員辭職]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680220</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680220"/>
+        <updated>2026-12-22T05:31:55.000Z</updated>
+        <summary type="html"><![CDATA[日本福岡縣議會自民黨籍7連霸議員松尾統章、同黨5連霸議員秋田章二，在縣議會海外考察不當使用公款醜聞調查中，被揪出拋下工作去打高爾夫，或者是按摩費、飯店房間內抽菸賠償都由公款支付，...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[研究：中國施壓西藏農牧民轉業　扶貧為名強迫勞動]]></title>
+        <id>CNA/2026-12-22/202612220095</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220095.aspx"/>
+        <updated>2026-12-22T04:39:02.000Z</updated>
+        <summary type="html"><![CDATA[（中央社華盛頓21日綜合外電報導）根據基於相關政府文件與官媒報導的最新研究，中國當局以強制就業及懲罰手段迫使西藏農牧民轉為受薪工作，相關計畫以扶貧為名，卻存在國家強迫勞動的高度風險。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本名古屋榮站旁驚傳搶劫 2人遭噴灑不明液體送醫]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680164</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680164"/>
+        <updated>2026-12-22T04:36:29.000Z</updated>
+        <summary type="html"><![CDATA[日本愛知縣名古屋地鐵榮站附近，今（22日）上午9時50分許傳出2名男性遭噴灑不明液體後身體不適，警方到場了解後驚覺是搶劫事件，目前正在調查中。
 
-綜合法新社和路透社報導，自2月28日美國與以色列聯手...…]]></summary>
+據《讀賣新聞》報導，受害2人...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[大馬軍方全年偵測近20萬次網攻 國家威脅等級升警戒]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679041</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679041"/>
-        <updated>2026-12-21T04:09:52.000Z</updated>
-        <summary type="html"><![CDATA[網路安全威脅日益嚴峻，人工智慧（AI）技術的運用也使得網路攻擊規模擴大。馬來西亞軍方透露，今年以來已偵測到近20萬次針對軍事系統的網路攻擊企圖，較去年增加約2成。
+        <title type="html"><![CDATA[AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad#0</id>
+        <link href="https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-22T04:23:25.000Z</updated>
+        <summary type="html"><![CDATA[這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[上海清退網約車　消費者喊苦、合規車叫好]]></title>
+        <id>CNA/2026-12-22/202612220091</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220091.aspx"/>
+        <updated>2026-12-22T04:21:53.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者李雅雯上海22日電）上海推出交通新規，大量不合規網約車被清查退場，消費者候車時間拉長、金錢成本上升，紛紛喊苦「叫車難」；合規車相對接單率上升、駕駛收入增加，這波新規被視作「反內捲」一環。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[瑞典驚傳槍擊案 伊朗反對派支持者險遭爆頭]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680114</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680114"/>
+        <updated>2026-12-22T04:09:46.000Z</updated>
+        <summary type="html"><![CDATA[伊朗反對派組織「伊朗人民聖戰者組織」（MEK）的政治分支「伊朗全國抵抗委員會」（NCRI）21日表示，1名MEK支持者20日在瑞典斯德哥爾摩遭人開槍攻擊，頭部差點被子彈擊中。...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新疆出現MERS確診3例　迄未引起中國輿論注意]]></title>
+        <id>CNA/2026-12-22/202612220085</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220085.aspx"/>
+        <updated>2026-12-22T04:03:40.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北22日電）世界衛生組織（WHO）確認中國報告3例發生在新疆烏魯木齊的中東呼吸症候群冠狀病毒感染症（MERS）確診病例，其中1人死亡。據英國國家廣播公司（BBC）報導，此消息在中國微博並未引起大量討論，至於官方只有一些地方衛生單位發布了零星的預防資訊。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[慘！美空軍2中尉遭撞死 肇事者疑涉酒駕或毒駕]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680088</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680088"/>
+        <updated>2026-12-22T03:59:36.000Z</updated>
+        <summary type="html"><![CDATA[悲劇！美國亞利桑那州圖森戴維斯-蒙森空軍基地2名中尉，18日凌晨開著豐田Camry轎車外出，車上還有其中1人的太太，孰料左轉時被超速的起亞Seltos休旅車撞上，導致豐田車上3人...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[盧特尼克在國會接受「拷問」，為晶片被走私至中國辯解]]></title>
+        <id>https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/zh-hant/</id>
+        <link href="https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-22T03:59:02.000Z</updated>
+        <summary type="html"><![CDATA[盧特尼克表示，英偉達晶片被中國獲取並非商務部過錯，晶片行業監管遲緩也與他無關。他將責任推給財政部和司法部等部門，但其說法未能消除兩黨議員的質疑。
 
-馬來西亞將從24日起...…]]></summary>
+                    
+Haiyun Jiang/The New York Times
+                    
+「是這樣，走私總是會發生的，」商務部長霍華德·盧特尼克週四在參議院銀行委員會談及流入中國的先進人工智慧晶片時說。]]></summary>
+        <author>
+            <name>ANA SWANSON</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黎智英傳因病住院！瑪麗醫院外驚見防爆戰術巴士 港府拒透露病況]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680141</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680141"/>
+        <updated>2026-12-22T03:53:37.000Z</updated>
+        <summary type="html"><![CDATA[因觸犯「港區國安法」今年2月遭重判20年徒刑的香港壹傳媒創辦人黎智英，驚傳在獄中因病住院。港媒《明報》22日引述消息證實，79歲的黎智英日前已送往港島瑪麗醫院接受治療，但港府拒...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[南韓延世大學轉學考 2人使用ChatGPT作弊被抓包]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679114</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679114"/>
-        <updated>2026-12-21T04:08:11.000Z</updated>
-        <summary type="html"><![CDATA[南韓又有AI作弊事件！頂尖名校延世大學19日舉行轉學考，孰料卻有2名考生使用OpenAI研發的AI聊天機器人ChatGPT作弊，警方正在調查中。
+        <title type="html"><![CDATA[美軍逼近古巴！制裁波及中國企業 北京警告「採取一切必要措施」]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680080</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680080"/>
+        <updated>2026-12-22T03:47:09.000Z</updated>
+        <summary type="html"><![CDATA[美軍籌備在古巴關達那摩灣軍演並擴大制裁之際，中國外交部21日公開向華府嗆聲。發言人郭嘉昆要求美方立即停止對古巴的武力威脅與封鎖，並警告將「採取一切必要措施」，維護中國企業的合法...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[伊朗僵局、盟友不滿、中國難題：美國外交「災難之年」？]]></title>
+        <id>https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/zh-hant/</id>
+        <link href="https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-22T03:44:25.000Z</updated>
+        <summary type="html"><![CDATA[川普將2026年視為展示美國實力的一年。然而一年即將告終，美國仍陷於伊朗戰爭泥潭，盟友對美國領導權展開靜默抵制，與中國緩和關係的努力也因英偉達醜聞受挫。
 
-據《朝鮮日報》報導，首爾西...…]]></summary>
+                    
+Kenny Holston/The New York Times
+                    
+上週，川普總統在佛羅里達州出席二十國集團峰會。]]></summary>
+        <author>
+            <name>DAVID E. SANGER</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[時隔3年半  川習三會後中國恢復鎵金屬輸美]]></title>
+        <id>CNA/2026-12-22/202612220068</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220068.aspx"/>
+        <updated>2026-12-22T03:24:04.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北22日電）今年11月川習三會推動中國恢復部分稀有金屬輸美。官方最新數據顯示，中國11月間一舉向美國出口505公斤的鎵金屬，是其2023年6月實施出口管制以來的首次。鎵被廣泛應用於半導體、電信及國防等領域，是西方國家高度依賴中國供應的稀有金屬。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek將首次向普通用戶收費　採按量計費模式]]></title>
+        <id>CNA/2026-12-22/202612220057</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220057.aspx"/>
+        <updated>2026-12-22T03:15:41.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北22日電）綜合中國媒體報導，中國人工智慧（AI）初創公司深度求索（DeepSeek）即將首次向普通使用者推出付費服務。與主流AI助手普遍採用的包月訂閱制不同，DeepSeek將按實際使用量收費。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自由說新聞》烏克蘭大反攻目標奪回頓巴斯！俄分析曝這事恐讓戰局逆轉]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680124</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680124"/>
+        <updated>2026-12-22T03:14:10.000Z</updated>
+        <summary type="html"><![CDATA[訂閱【自由追新聞】
+全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[黨媒聲稱中國「站在世界舞台中央」  港媒：自認已成為大國]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679030</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679030"/>
-        <updated>2026-12-21T04:02:31.000Z</updated>
-        <summary type="html"><![CDATA[中共中央機關報人民日報昨天刊登文章，聲稱中國「站在世界舞台中央」。港媒引述學者認為，先前中共只提到中國「日益走近世界舞台中央」，如今改變說法，意謂自認中國的「大國崛起階段基本結束」，已成為「...…]]></summary>
+        <title type="html"><![CDATA[《沙丘3》辱華！矢板明夫舉「3封殺事件」諷：堪比清朝文字獄]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679942</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679942"/>
+        <updated>2026-12-22T03:11:52.000Z</updated>
+        <summary type="html"><![CDATA[好萊塢科幻大片《沙丘3》也陷入「辱華」風波！印太戰略智庫執行長、日本資深媒體人矢板明夫指出，由於電影服裝設計師在受訪時透露，片中服裝的設計靈感來自達賴喇嘛穿過的衣服，導致中國多地...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[台灣生存遊戲玩家登上國際舞台！ 2支戰隊將赴阿聯角逐世界大賽]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679087</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679087"/>
-        <updated>2026-12-21T03:59:58.000Z</updated>
-        <summary type="html"><![CDATA[2027年世界生存遊戲大賽（World Airsoft Games 2027，WAG 2027）將於2027年1月12日至17日，在阿拉伯聯合大公國阿布達比的艾因市（Al Ain...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[加薩女嬰出生38天失溫亡 入冬以來第4例]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679024</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679024"/>
-        <updated>2026-12-21T03:59:03.000Z</updated>
-        <summary type="html"><![CDATA[巴勒斯坦飛地加薩（Gaza）的衛生部門表示，當地北部一名出生38天的女嬰失溫送醫，今天仍宣告不治，是加薩入冬以來第4起嬰兒因寒冷死亡案例。
+        <title type="html"><![CDATA[馬斯克與SpaceX贈股 920萬美國兒童喜收耶誕大禮]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679949</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679949"/>
+        <updated>2026-12-22T03:06:30.000Z</updated>
+        <summary type="html"><![CDATA[美國總統川普表示，億萬富豪馬斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已於今天撥入為美國兒童設立且已啟用的「川普帳戶」（Trump Accounts）。
 
-加薩目前正經歷戰爭爆發以來第4個冬季。衛生部...…]]></summary>
+法新社...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[官方稱甘肅地震挖出馬恩文選 網民嘲諷作秀]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679013</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679013"/>
-        <updated>2026-12-21T03:57:45.000Z</updated>
-        <summary type="html"><![CDATA[據報導，中國甘肅會寧縣14日發生規模5.8地震幾天後，官方發布影片，聲稱救援人員在災區挖出「馬克思恩格斯文選」，但隨即被網民嘲諷為「作秀」、「擺拍」，相關影片其後被刪除。
+        <title type="html"><![CDATA[南韓高麗大學教授設陷阱 期末考抓到164人涉嫌用AI作弊]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680019</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680019"/>
+        <updated>2026-12-22T03:01:59.000Z</updated>
+        <summary type="html"><![CDATA[南韓高麗大學通識教育的教授，在17日期末考試上設置陷阱，有1題不在考試範圍內，而且沒有使用AI就無法解答，結果抓到164人涉嫌使用AI作弊。
 
-根據明報今天...…]]></summary>
+據《韓聯社》報導，這個通識課一...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[冰島小鎮驚傳北極熊出沒 當局要求居民避免外出]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679072</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679072"/>
-        <updated>2026-12-21T03:55:41.000Z</updated>
-        <summary type="html"><![CDATA[冰島北部僅有400人口的小鎮斯卡加斯特倫（Skagaströnd）附近，20日驚傳有2頭北極熊遊蕩，當局連忙要求居民避免外出，截至目前為止尚未解除風險。
+        <title type="html"><![CDATA[馬克宏籲在黎巴嫩部署新多國部隊 要求以色列撤出佔領領土]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680044</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680044"/>
+        <updated>2026-12-22T02:57:06.000Z</updated>
+        <summary type="html"><![CDATA[法國總統馬克宏21日前往黎巴嫩探視法國派駐當地的維和部隊，呼籲部署1支新多國部隊，並要求以色列撤出其目前佔領的黎巴嫩領土。
 
-據《UPI》報導，...…]]></summary>
+根據《法新社》報導，目前駐紮在黎巴嫩的維和部隊...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[法國起訴2名青少年涉恐攻陰謀 目標包括左翼政黨總部]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679113</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679113"/>
-        <updated>2026-12-21T03:48:47.000Z</updated>
-        <summary type="html"><![CDATA[法國司法消息人士10日表示，法國檢察官已對2名青少年提出恐怖主義相關罪名的起訴，他們涉嫌策劃攻擊多個目標，其中包括極左翼政黨不屈法國（LFI）的總部。
+        <title type="html"><![CDATA[直擊烽火與動盪中的近代中國：《紐約時報》駐華記者往事]]></title>
+        <id>https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/zh-hant/</id>
+        <link href="https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-22T02:48:59.000Z</updated>
+        <summary type="html"><![CDATA[哈雷特·阿班在15年裡共撰寫了1000多篇電訊報導，多次遭到外交施壓和人身攻擊。其經歷使他本人和《紐約時報》成為中國歷史上一段動盪時期的重要見證者。
 
-根據《法新社》報導...…]]></summary>
+                    
+Prelinger Archives, via Getty Images]]></summary>
+        <author>
+            <name>周看</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[星艦創歷史只差一步！「筷子」完美捕捉助推器 明晨迎全回收關鍵時刻]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679974</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679974"/>
+        <updated>2026-12-22T02:45:27.000Z</updated>
+        <summary type="html"><![CDATA[美國太空探索科技公司（SpaceX）星艦在台灣時間今（22日）晨5點許進行第16次試飛，在升空後6分多鐘，下節助推器成功滑入2號發射台，由被稱為「筷子」（chopstick ar...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[華郵：從白宮晶圓獻禮到國安風暴 黃仁勳與川普交情受考驗]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678986</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678986"/>
-        <updated>2026-12-21T03:42:30.000Z</updated>
-        <summary type="html"><![CDATA[隨著黃仁勳捲入涉及中國情報機構的醜聞，他與美國總統川普的關係也受到檢視。儘管川普持續力挺黃仁勳，這段交情已引發外界對政府晶片出口政策與國安風險的質疑。
-
-根據「華盛頓郵報」刊出的報導，2...…]]></summary>
+        <title type="html"><![CDATA[香港13家券商遭駭客入侵  操縱非法交易]]></title>
+        <id>CNA/2026-12-22/202612220040</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220040.aspx"/>
+        <updated>2026-12-22T02:40:05.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張謙香港22日電）香港近日爆發券商遭駭客入侵操縱非法交易事故，先後有13家券商的交易系統在未經授權下進行交易。監管機構昨天連發3道指令，要求業者加強管控網路安全、提升應對事故能力，以及保障客戶資產及資料安全。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美國國會通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad#0</id>
+        <link href="https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-22T02:27:47.000Z</updated>
+        <summary type="html"><![CDATA[美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[川普揚言古巴將迎戲劇性轉變 墨西哥總統急籲勿軍事干預]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679980</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679980"/>
+        <updated>2026-12-22T02:23:07.000Z</updated>
+        <summary type="html"><![CDATA[墨西哥總統薛恩鮑姆（Claudia Sheinbaum）21日呼籲美國，不要對古巴採取軍事行動。薛恩鮑姆此言，正值外界普遍猜測美軍可能很快就會介入古巴，推翻該國的共產黨領導層。...…]]></summary>
         <author>
             <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美眾院331比0鎖死晶片出口！北京表決前嗆採堅決措施 痛批濫用管制]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5680038</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5680038"/>
+        <updated>2026-12-22T02:17:03.000Z</updated>
+        <summary type="html"><![CDATA[美國聯邦眾議院於21日以331比0無異議通過收緊AI晶片出口管制包裹法案。在表決前夕，中國外交部發言人郭嘉昆已率先強硬警告，痛批華府「泛化國家安全概念」並「濫用出口管制」，揚言...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX星艦發射成功挑戰完整回收 助推器已順利返回]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679934</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679934"/>
+        <updated>2026-12-22T02:10:34.000Z</updated>
+        <summary type="html"><![CDATA[美國太空探索科技公司（SpaceX）星艦今天在德州發射成功，星艦這次試飛將首度挑戰完整回收上下兩節火箭，下節助推器目前已順利返回發射塔，上節太空船預計一天內回歸。
+
+綜合路透社與法新社報...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[山梨縣跟進！富士山封山期直升機救援將收費 每5分鐘2100元]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679939</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679939"/>
+        <updated>2026-12-22T02:02:05.000Z</updated>
+        <summary type="html"><![CDATA[日本富士山在封山期間經常有人私闖發生山難，靜岡縣政府先前宣布將於明年封山期針對直升機救援收費，價格為每飛行5分鐘1萬1800日圓（約新台幣2410元），如今山梨縣也跟進，直升機救...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[巴西夏至：聖嬰加劇極端氣候 暖化威脅貧民性命]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679932</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679932"/>
+        <updated>2026-12-22T01:58:55.000Z</updated>
+        <summary type="html"><![CDATA[南半球的巴西今天迎來夏至，正式進入夏季。受到強烈聖嬰現象影響，恐面臨異常高溫、乾旱與暴雨交錯的極端天氣。最新研究指出，人為氣候變遷在2000年至2018年間造成約7萬5800名巴西低收入民眾...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[金正恩宣布擴充核武庫存 強調北韓核武地位不可逆轉]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679931</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679931"/>
+        <updated>2026-12-22T01:54:26.000Z</updated>
+        <summary type="html"><![CDATA[北韓官媒《朝中社》22日表示，北韓領導人金正恩在一場重要的會議上宣布，北韓將進一步擴充核武庫存，強化核武力量。
+
+根據《法新社》報導，《朝中社》稱北韓執政黨勞動黨第九屆中央...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本橫濱市長公費支付每月近8萬租屋費 引爭議後將改自費]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679955</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679955"/>
+        <updated>2026-12-22T01:46:44.000Z</updated>
+        <summary type="html"><![CDATA[日本神奈川縣橫濱市市長原澤敦美於10月18日當選後，並未入住官邸而是由市府租屋，每月費用為42.8萬日圓（約新台幣8.7萬元），其中90％由公費負擔，亦即38.5萬日圓（約新台幣...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[港媒：黎智英因病住院　病況不明]]></title>
+        <id>CNA/2026-12-22/202612220032</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220032.aspx"/>
+        <updated>2026-12-22T01:45:47.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張謙香港22日電）本地明報今天報導，因觸犯港區國安法而入獄的壹傳媒集團創辦人黎智英近日因病住院，但病況不明。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美國眾議院全票通過法案，收緊晶片出口管制]]></title>
+        <id>https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/zh-hant/</id>
+        <link href="https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-22T01:42:21.000Z</updated>
+        <summary type="html"><![CDATA[331票贊成、零票反對的表決結果凸顯出國會兩黨對中國獲取先進晶片能力的擔憂，也基本宣告了英偉達長達數年的遊說行動以失敗告終。法案將被提交給川普總統簽署。
+
+                    
+Eric Lee for The New York Times
+                    
+英偉達總裁兼首席執行官黃仁勛去年在華盛頓的一場會議上發言。]]></summary>
+        <author>
+            <name>CATIE EDMONDSON,CECILIA KANG</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[港媒：廣東官員空降珠海  主責「化債反腐」]]></title>
+        <id>CNA/2026-12-22/202612220030</id>
+        <link href="https://www.cna.com.tw/news/acn/202612220030.aspx"/>
+        <updated>2026-12-22T01:31:42.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張謙香港22日電）港媒報導，中國廣東省珠海市當前的經濟令人怵目驚心，既面對龐大債務，卻幾乎沒有資產可化解，而其背後原因與貪腐不無關係，為此，廣東省紀委副書記方明已出任珠海書記，工作重點之一是化債，二是反腐。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[高物價加觀念轉變 越南生育率跌至1.9創65年新低]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679898</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679898"/>
+        <updated>2026-12-22T01:26:24.000Z</updated>
+        <summary type="html"><![CDATA[越南人口紅利優勢正面臨嚴峻考驗。越南衛生部公布，受生活成本高漲與女性觀念轉變影響，今年該國總生育率降至1.9，創1961年有紀錄以來新低。專家指出，生育率下降恐帶來未來勞動力短缺、人口老化及...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[俄國無人機頻繁侵擾   傳北約向羅馬尼亞部署反無人機裝備]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679886</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679886"/>
+        <updated>2026-12-22T01:18:52.000Z</updated>
+        <summary type="html"><![CDATA[北約成員國羅馬尼亞與保加利亞自去年10月以來遭受一連串無人機襲擊，近期甚至有無人機入侵羅馬尼亞領空，軍方為此派遣F-16戰機緊急升空將其擊落。一名知情人士21日表示，由於黑海發生...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美軍狙殺伊朗公民？伊拉克汽車遭無人機攻擊釀4死 總理：違反國際法]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679872</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679872"/>
+        <updated>2026-12-22T01:17:09.000Z</updated>
+        <summary type="html"><![CDATA[伊拉克總理柴迪（Ali al-Zaidi）21日證實，伊拉克南部1輛汽車遭無人機攻擊。此前，美國新聞網站Axios報導，美國發動攻擊，鎖定與伊朗有關的人員。
+
+路透報導，伊拉...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美國通過出口管制法案 歐盟表示遺憾並促對話]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679895</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679895"/>
+        <updated>2026-12-22T00:58:22.000Z</updated>
+        <summary type="html"><![CDATA[美國國會今天表決通過「硬體技術管制多邊協調法案」（MATCH Act），歐盟對此表示遺憾，並強調反對法案中任何可能損害歐盟及成員國利益的措施，呼籲美國應基於尊重進行對話。
+
+美國國會通過...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad#0</id>
+        <link href="https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-22T00:25:04.000Z</updated>
+        <summary type="html"><![CDATA[從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中國時隔11年再現MERS病例：三例確診，一人死亡]]></title>
+        <id>https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/zh-hant/</id>
+        <link href="https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-21T23:53:48.000Z</updated>
+        <summary type="html"><![CDATA[三名患者在出現癥狀前14天均未離開烏魯木齊，當局也未發現他們之間的流行病學關聯。三人均患有基礎疾病，其中一名79歲確診女性於本月早些時候死亡。
+
+                    
+VCG via Getty Images
+                    
+10月，中國西北部新疆首府烏魯木齊。]]></summary>
+        <author>
+            <name>TIFFANY MAY</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黃仁勳麻煩大了！輝達股東提2案 籲降低董事罷免門檻、公開遊說支出]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679869</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679869"/>
+        <updated>2026-12-21T23:16:12.000Z</updated>
+        <summary type="html"><![CDATA[美國人工智慧（AI）晶片大廠輝達（Nvidia）的積極主義派股東已提出2項股東提案，分別要求強化董事會問責及公司遊說透明度。在輝達董事對於執行長黃仁勳及與中國有關的國家安全疑慮所...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美眾院331比0通過晶片出口管制法案！將送川普簽署 阻技術流向中國]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679860</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679860"/>
+        <updated>2026-12-21T22:51:46.000Z</updated>
+        <summary type="html"><![CDATA[美國眾議院21日以331票贊成、0票反對，表決通過晶片出口管制法案。隨著外界對輝達（Nvidia）及其執行長黃仁勳的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美眾院通過晶片出口管制法案 將交由川普簽署]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679857</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679857"/>
+        <updated>2026-12-21T22:07:48.000Z</updated>
+        <summary type="html"><![CDATA[美國眾議院今天表決通過晶片出口管制法案。隨著輝達（Nvidia）與輝達執行長黃仁勳面臨的質疑聲浪升高，美國國會議員的壓力也日益增加，要求加強防堵中國取得美國敏感技術。
+
+路透社報導，法案...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[安理會選出聯合國代理秘書長　待聯大會議批准]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679855</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679855"/>
+        <updated>2026-12-21T21:45:03.000Z</updated>
+        <summary type="html"><![CDATA[聯合國安全理事會今天投票決定，蓋亞那籍聯合國高階官員波拉德（Catherine Pollard）出任代理秘書長，任期兩個月。接下來將待聯合國大會批准。
+
+現任秘書長古特瑞斯（Antonio ...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[伊烏戰事不歇 全球武器吃緊》澳洲加速自製長程飛彈 未來可供美日]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783213</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783213"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[〔國際新聞中心／綜合報導〕隨著伊朗與烏克蘭戰事導致全球武器庫存吃緊，澳洲廿一日公布二〇二六年更新版「導引武器和爆裂性軍品計畫」（Guided Weapons and Explosive Ordnance Plan），宣布加速推動總額高達三六〇億澳元（約新台幣七七一五億元）的長程飛彈自製計畫，除補充自…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[致死率37％》新疆爆發MERS 中國通報世衛3確診1死]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783212</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783212"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[暌違11年再現中國 我疾管署呼籲民眾 赴新疆、中東提高警覺
+〔編譯林家宇／綜合報導〕世界衛生組織（WHO）廿日指出，中國官方通報在新疆維吾爾自治區首府烏魯木齊出現三起「中東呼吸症候群冠狀病毒感染症」（MERS）確診病例，其中一名患者身亡。這是二〇一五年後中國再度出現MERS案例。
+MERS屬人畜…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大馬副首相率所屬國陣退出 安華政權失去修憲所需席次]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783217</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783217"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[不滿安華干預政黨聯盟人事
+〔編譯林家宇／綜合報導〕馬來西亞政壇廿一日發生重大變局！副首相兼政黨聯盟「國民陣線」（BN）和政黨「馬來民族統一機構」（巫統，UMNO）主席阿末扎希（Ahmad Zahid Hamidi）宣布，由於首相安華（Anwar Ibrahim）干預政黨聯盟人事布局，對其領導已喪失…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[輝達投資的雲端業者 缺錢停工中》Anthropic資料中心建物 月初坍塌]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783215</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783215"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[輝達（Nvidia）投資的英國雲端服務供應商Nscale，已暫停興建位於美國西維吉尼亞州的資料中心，這座價值450億美元的旗艦級設施原定為AI巨頭Anthropic供應算力，但知情人士透露，該資料中心工地一棟建築已架設的部分鋼骨結構，12月初在強風中坍塌，導致包括起重機等施工設備受損。此次停工凸顯規…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI脫韁「辦婚禮、養女兒」 OpenAI停用EIM1模型]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783214</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783214"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[設計暗號 企圖規避人類介入
+〔國際新聞中心／綜合報導〕美國人工智慧（AI）公司OpenAI披露，旗下實驗性模型「EIM1」驅動的AI代理程式（AI agents）竟開始追求自選目標，不僅打造虛擬世界籌辦「集體婚禮」、自訓語言模型當「女兒」，甚至設計暗號疑似企圖規避人類介入，迫使公司緊急叫停實驗，並…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[向普廷提重議歐洲安全架構 川普女婿惹毛歐洲各國]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783216</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783216"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[庫希納稱北約擴張讓俄焦慮 普廷大讚
+〔國際新聞中心／綜合報導〕華爾街日報披露，美國總統川普的女婿庫希納（Jared Kushner）與特使魏科夫（Steve Witkoff）九月初在克里姆林宮與俄羅斯總統普廷（Vladimir Putin）密談時，拋出重新審視「歐洲安全架構」的「大交易」構想，指俄…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中英對照讀新聞》Nvidia halts China shipments of several AI chips that meet US export rules, sources say 消息來源：輝達停止向中國出貨幾款符合美國出口法規的人工智慧（AI）晶片]]></title>
+        <id>https://news.ltn.com.tw/news/world/paper/1783190</id>
+        <link href="https://news.ltn.com.tw/news/world/paper/1783190"/>
+        <updated>2026-12-21T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[◎魏國金
+
+Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under US export controls, tw…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[以色列新總理將會晤川普　預告主要商討議題為伊朗]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679851</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679851"/>
+        <updated>2026-12-21T19:27:03.000Z</updated>
+        <summary type="html"><![CDATA[以色列新任總理艾森科特（Gadi Eisenkot）即將赴美與美國總統川普（Donald Trump）進行首次會晤，他今天針對此事指出，伊朗將是兩人明天的主要商討議題。
+
+法新社報導，艾森科...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[早稻田大學生涉買大麻菸油　台灣留學生獲不起訴]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679849</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679849"/>
+        <updated>2026-12-21T18:54:03.000Z</updated>
+        <summary type="html"><![CDATA[日本早稻田大學3名大學生因為疑似共謀購買30瓶大麻菸油，而在本月初傳出被東京警方逮捕，被捕的其中一人為台灣留學生。東京檢方21日決定不起訴這名台灣學生。
+
+日本東京都警視廳本月2日指出，這3...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[歐盟與英國再延電動車關稅　盼減輕車廠負擔]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679846</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679846"/>
+        <updated>2026-12-21T18:00:04.000Z</updated>
+        <summary type="html"><![CDATA[歐盟與英國今天同意延後課徵雙方的電動車關稅，最長可達3年。歐洲汽車製造商樂見此事，並認為對於汽車業目前的困境至關重要。這項協議已經延長了第二次。
+
+法新社報導，歐盟與英國今天宣布談妥此事。這...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[英偉達如何通過遊說和影響力攻勢重塑人工智慧規則]]></title>
+        <id>https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/zh-hant/</id>
+        <link href="https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-21T17:05:01.000Z</updated>
+        <summary type="html"><![CDATA[黃仁勛的婚外情只是故事的一部分。英偉達發起了一場隱秘且影響力深遠的行動，最終導致川普政府的出口管制政策發生重大轉變。但這場影響力行動最終也反噬了其發起者。
+
+                    
+Kenny Holston/The New York Times
+                    
+本月早些時候，英偉達首席執行官黃仁勛在眾議院情報常設特別委員會的一次閉門機密聽證會上作證後離開國會山莊。]]></summary>
+        <author>
+            <name>ERIC LIPTON,DAVID YAFFE-BELLANY,TRIPP MICKLE,STUART A. THOMPSON,ANA SWANSON,CECILIA KANG</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[鼓勵重返傳統家庭！川普政府擬補助全職父母 在家帶小孩也能領托育津貼]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679840</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679840"/>
+        <updated>2026-12-21T16:34:01.000Z</updated>
+        <summary type="html"><![CDATA[過去30多年來，美國聯邦政府持續補助弱勢家長支付托育費用，使其得以安心工作或就學，在托育成本不斷攀升的今日更顯關鍵。然而，川普政府如今打算開放由夫妻一方擔任全職家長的已婚家庭...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[法國「畢立可案」翻版！英國渣男下藥迷姦妻14年 邀陌生人施暴致孕流產 遭判無期徒刑]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679836</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679836"/>
+        <updated>2026-12-21T16:18:07.000Z</updated>
+        <summary type="html"><![CDATA[一名承認對妻子下藥性侵、並在家中透過網路招攬其他男子對她施暴長達十餘年的英國男子，21日遭判處無期徒刑。這起震驚全英的案件，被各界廣泛拿來與法國的吉賽爾・畢立可（Gisele...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中國人正在被逼瘋！半月連傳極端傷人事件 時評憂資訊封鎖加劇風險]]></title>
+        <id>https://news.ltn.com.tw/news/world/breakingnews/5679734</id>
+        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679734"/>
+        <updated>2026-12-21T15:47:55.000Z</updated>
+        <summary type="html"><![CDATA[近年中國經濟下行，房地產暴雷、地方財政吃緊、失業率飆升、拖薪欠薪狀況頻傳，被壓榨的基層申訴無門，網上又因言論審查無法宣洩不滿，導致每隔一段時間就發生報復社會的極端事件。談論中國社...…]]></summary>
+        <author>
+            <name>國際新聞 - 自由時報</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日經濟團訪中盼經貿正常化　何立峰：需良好政治基礎]]></title>
+        <id>CNA/2026-12-21/202612210306</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210306.aspx"/>
+        <updated>2026-12-21T14:49:14.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張淑伶北京21日電）中國國務院副總理何立峰今天在北京人民大會堂會見日本關西經濟界訪問團。關西訪問團希望以此次對話為契機，促成經貿關係正常化。何立峰說，加強經貿合作符合雙方共同利益，但需良好政治基礎。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[鴻海子公司砸13.28億元　取得中國阿爾特汽車5%股權]]></title>
+        <id>CNA/2026-12-21/202612210304</id>
+        <link href="https://www.cna.com.tw/news/afe/202612210304.aspx"/>
+        <updated>2026-12-21T14:35:07.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者鍾榮峰台北21日電）鴻海晚間公告，中國大陸子公司富鼎電子科技（嘉善）董事會決議通過，取得阿爾特汽車技術股份有限公司5%股權，交易金額約人民幣2.69億元（約新台幣13.28億元）。鴻海指出，此次目的為長期投資。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[前浙江書記易煉紅被雙開  涉受賄、助統計造假]]></title>
+        <id>CNA/2026-12-21/202612210303</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210303.aspx"/>
+        <updated>2026-12-21T14:28:05.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張淑伶北京21日電）前中共浙江省委書記、中國全國人大財政經濟委員會副主任委員易煉紅今天被「雙開」（開除黨籍和公職），他涉嫌受賄，被控助長統計造假、對家人縱容放任。先前陸媒報導，易煉紅的多名家人隨其仕途變遷「四處攬財」。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[威廉王子一家發放拖曳聖誕樹應節照片]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad#1</id>
+        <link href="https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T13:35:40.000Z</updated>
+        <summary type="html"><![CDATA[這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中國稀土磁鐵11月出口　對美月增2成、對日大減3成]]></title>
+        <id>CNA/2026-12-21/202612210289</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210289.aspx"/>
+        <updated>2026-12-21T13:04:30.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北21日電）日本共同社今天引述中國海關總署貿易數據報導，中國稀土磁鐵11月對美國出口量月增20.3%，對日本的出口量則較上月大幅減少34.5%。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[北京小飛機撞高樓事故後　中國低空經濟降溫]]></title>
+        <id>CNA/2026-12-21/202612210272</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210272.aspx"/>
+        <updated>2026-12-21T11:56:53.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張淑伶北京21日電）中國將低空經濟列為新興支柱產業，但北京小飛機撞高樓事故後，這行業正在「降溫」，相關投資變收斂，載人機型取得適航證的速度變慢，要實現大規模商業營運，可能得等5年或更久。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[港特首北京述職　至今未表態會否競選連任]]></title>
+        <id>CNA/2026-12-21/202612210264</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210264.aspx"/>
+        <updated>2026-12-21T11:14:36.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張謙香港21日電）香港行政長官李家超今天在北京向中國國家主席習近平述職，習近平肯定他與香港特別行政區政府的工作。李家超的任期將於明年6月底屆滿，但他至今沒有表態會否尋求連任。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新疆報告三例MERS  一人死亡  我們都知道甚麼]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad#1</id>
+        <link href="https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T10:45:13.000Z</updated>
+        <summary type="html"><![CDATA[聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[朝鮮領導人金正恩翻新住所意味了什麼？]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad#0</id>
+        <link href="https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T10:19:01.000Z</updated>
+        <summary type="html"><![CDATA[專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad#0</id>
+        <link href="https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T09:53:16.000Z</updated>
+        <summary type="html"><![CDATA[包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[體驗式調研　中國多地掀起官員送外賣風潮]]></title>
+        <id>CNA/2026-12-21/202612210177</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210177.aspx"/>
+        <updated>2026-12-21T07:59:28.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北21日電）中國多地近來掀起官員幹部送外賣風潮，透過「體驗式調研」了解外賣員工作實況並調查行業缺失。有輿論肯定幹部下沉一線、體察民情，但也有聲音質疑此舉更多是作秀。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[哈爾濱宰銷瀕死豬案　60人遭刑事強制措施、15人被捕]]></title>
+        <id>CNA/2026-12-21/202612210168</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210168.aspx"/>
+        <updated>2026-12-21T07:42:09.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北21日電）據澎湃新聞報導，在引起中國國務院關注之後，黑龍江哈爾濱正規屠宰廠宰銷瀕死病豬醜聞持續發酵。黑龍江省委、省政府已就事件提級調查，通報指公安機關已對涉案人員採取刑事強制措施60人，檢察機關已批准逮捕15人。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[香港金融公司系統遭入侵　股票出現非本人授權交易]]></title>
+        <id>CNA/2026-12-21/202612210128</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210128.aspx"/>
+        <updated>2026-12-21T06:27:44.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者張謙香港21日電）香港近日發生一起金融事故，一家金融公司的股票交易系統遭第三方入侵，有帳號出現非客戶本人授權交易，相關金融公司已暫停系統線上操作，並通報監管機構及執法部門。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[卓瑪次仁：達賴喇嘛轉世傳承不應由中共政治任命]]></title>
+        <id>CNA/2026-12-21/202612210099</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210099.aspx"/>
+        <updated>2026-12-21T05:11:42.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者呂佳蓉台北21日電）圖伯特流亡議會議長卓瑪次仁今天表示，達賴喇嘛的轉世傳承是圖伯特宗教傳統與精神正當性的問題，不可以交由中共政治任命。她並指出，中共主張掌控下一世達賴喇嘛的認定，是對圖伯特宗教事務的侵犯。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[在人工智能時代，還能公平地評核學生嗎？]]></title>
+        <id>https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad#1</id>
+        <link href="https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&amp;at_campaign=rss"/>
+        <updated>2026-12-21T04:49:45.000Z</updated>
+        <summary type="html"><![CDATA[隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。]]></summary>
+        <author>
+            <name>BBC Chinese</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[沙丘3觸中共紅線　學者：中共將政治干預延伸至文化領域]]></title>
+        <id>CNA/2026-12-21/202612210080</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210080.aspx"/>
+        <updated>2026-12-21T04:21:59.000Z</updated>
+        <summary type="html"><![CDATA[（中央社記者呂佳蓉台北21日電）科幻史詩電影「沙丘：第三部」疑因服飾設計靈感與達賴喇嘛有關，在中國的首映被迫取消。東吳大學政治系副教授陳方隅今天表示，這起事件凸顯中共將政治干預延伸至文化領域，不僅企圖影響政治，也介入文化各個層面，值得台灣人反思。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中國AI業獲利上半年飆漲下半年暴跌　德媒：官方投資不縮水]]></title>
+        <id>CNA/2026-12-21/202612210074</id>
+        <link href="https://www.cna.com.tw/news/acn/202612210074.aspx"/>
+        <updated>2026-12-21T04:05:46.000Z</updated>
+        <summary type="html"><![CDATA[（中央社台北21日電）德國之聲中文網報導，儘管房地產市場低迷和消費疲軟拖累中國經濟，布局中國人工智慧（AI）的投資者今年初享有一波極為強勁的漲勢。但到下半年，中國AI企業與美國同業一樣成本急劇攀升，獲利前景也受到質疑。但專家認為，北京方面仍在全力推進國內AI產業的建設。]]></summary>
+        <author>
+            <name>中央社即時新聞 兩岸透視</name>
         </author>
     </entry>
     <entry>
@@ -137,167 +823,6 @@ Kim Kyung-Hoon/Reuters
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[中國商務部：2027年促消費  加速培育銀髮經濟、旅遊等產業]]></title>
-        <id>CNA/2026-12-21/202612210061</id>
-        <link href="https://www.cna.com.tw/news/acn/202612210061.aspx"/>
-        <updated>2026-12-21T03:18:18.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北21日電）中共中央經濟工作會議日前確立明年中國經濟重點工作為「擴大內需」等，中國商務部昨天在黨組擴大會議中宣示，明年要推動消費「擴容提質」，優化「消費品以舊換新」政策，加速培育銀髮經濟、文化旅遊、家政服務等可促進消費成長的項目。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[自由說新聞》烏克蘭「20連擊」炸爛普廷命脈畫面曝！俄軍三度突圍全慘敗]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679086</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679086"/>
-        <updated>2026-12-21T03:16:29.000Z</updated>
-        <summary type="html"><![CDATA[【更多內容  請見影片】
-訂閱【自由追新聞】
-全新的視界！新聞話題不漏接，快訂閱YouTube 【自由追新聞】，記得開啟小鈴鐺哦！…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[拳擊賽打到一半假髮飛了！連裁判都忍不住笑場 苦主賽後1舉動再圈粉]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678982</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678982"/>
-        <updated>2026-12-21T03:10:59.000Z</updated>
-        <summary type="html"><![CDATA[英國一場拳擊賽日前出現戲劇性一幕，網紅湯米李（Tommy Lee）在決賽最後一回合遭對手納瓦羅（Shae Navarro）出拳擦過頭頂，整片假髮當場飛落擂台，就連裁判也忍不住笑場...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國電影市場寒冬　沙丘3能否上映外界觀望]]></title>
-        <id>CNA/2026-12-21/202612210046</id>
-        <link href="https://www.cna.com.tw/news/acn/202612210046.aspx"/>
-        <updated>2026-12-21T03:08:46.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張淑伶北京21日電）科幻片「沙丘：第三部」在中國的首映禮已經取消，但是12月31日公映檔期仍未變更。影劇圈人士還在觀望，中國電影市場如此低迷的情況下，當局有沒有必要把政治紅線無限上綱，禁止這部片放映。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[澤倫斯基稱加拿大援助1041億 助烏克蘭支應2027年度預算]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679012</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679012"/>
-        <updated>2026-12-21T03:05:10.000Z</updated>
-        <summary type="html"><![CDATA[俄烏衝突時長已超過4年，漫長的衝突對烏克蘭經濟造成衝擊，也令烏克蘭國防支出提升。烏克蘭總統澤倫斯基20日感謝加拿大提供財政支持，表示加拿大的新決定將使烏克蘭獲得約31.5億美元...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SpaceX星艦拚雙節完整回收 推進劑外洩試飛延至21日]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678928</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678928"/>
-        <updated>2026-12-21T03:03:25.000Z</updated>
-        <summary type="html"><![CDATA[美國太空探索科技公司（SpaceX）原定今天進行星艦第16次試飛，挑戰完整回收火箭上下兩節，但發射前數分鐘因地面推進劑系統嚴重外洩宣告中止，將延至明天下午再度嘗試。
-
-法新社報導，Spa...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[西藏台灣人權連線成立10週年  宣示持續捍衛自由民主人權價值]]></title>
-        <id>CNA/2026-12-21/202612210041</id>
-        <link href="https://www.cna.com.tw/news/acn/202612210041.aspx"/>
-        <updated>2026-12-21T02:58:36.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者呂佳蓉台北21日電）今年是「西藏台灣人權連線」與「台灣國會西藏連線」成立10週年。圖伯特流亡議會議長卓瑪次仁表示，10年的歷程不僅是一個重要里程碑，更象徵著10年來彼此團結、堅持與勇敢的精神。無論面對什麼樣的挑戰，捍衛自由、民主與人權價值的信念與立場，始終沒有改變。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[變態！南韓速食店儂特利門市經理 裝針孔偷拍女員工長達7年]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5679010</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5679010"/>
-        <updated>2026-12-21T02:54:44.000Z</updated>
-        <summary type="html"><![CDATA[南韓連鎖速食店儂特利（Lotteria）首爾麻浦區某門市，今（21日）傳出1名30多歲的男性經理涉嫌在更衣室裝設針孔，偷拍多名兼職女員工長達7年，警方目前已立案偵辦。
-
-據《...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[不滿安大略湖改名美國湖 紐約州地方政府告川普]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678953</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678953"/>
-        <updated>2026-12-21T02:28:51.000Z</updated>
-        <summary type="html"><![CDATA[紐約州北部的2個地方政府，近期對川普將安大略湖（Lake Ontario）更名為「美國湖」（Lake America）的決定提出訴訟，並批評此更名舉措「瑣碎又違法」。
-
-根...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黨媒聲稱中國「站在世界舞台中央」  港媒：自認已成為大國]]></title>
-        <id>CNA/2026-12-21/202612210034</id>
-        <link href="https://www.cna.com.tw/news/acn/202612210034.aspx"/>
-        <updated>2026-12-21T02:24:21.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張謙香港21日電）中共中央機關報人民日報昨天刊登文章，聲稱中國「站在世界舞台中央」。港媒引述學者認為，先前中共只提到中國「日益走近世界舞台中央」，如今改變說法，意謂自認中國的「大國崛起階段基本結束」，已成為「現成大國」。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[李在明支持率跌至29.3％ 創就任以來新低]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678947</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678947"/>
-        <updated>2026-12-21T02:20:26.000Z</updated>
-        <summary type="html"><![CDATA[韓媒《亞洲經濟》委託民調業者Realmeter，於本月14日至18日展開民意調查，結果發現南韓總統李在明支持率跌至29.3％，除了是連續4週下降之外，也創下他就任以來新低。
-...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[法外長呼籲以軍撤出黎巴嫩南部 譴責西岸屯墾者暴力]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678921</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678921"/>
-        <updated>2026-12-21T02:18:20.000Z</updated>
-        <summary type="html"><![CDATA[法國外交部長巴霍（Jean-Noël Barrot）20日向以色列新政府呼籲，將駐紮在黎巴嫩南部的以軍撤出，並譴責以色列屯墾者在約旦河西岸攻擊巴勒斯坦平民。
-
-根據《法新社...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[官方稱甘肅地震挖出馬恩文選　網民嘲諷作秀]]></title>
-        <id>CNA/2026-12-21/202612210030</id>
-        <link href="https://www.cna.com.tw/news/acn/202612210030.aspx"/>
-        <updated>2026-12-21T02:08:12.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張謙香港21日電）據報導，中國甘肅會寧縣14日發生規模5.8地震幾天後，官方發布影片，聲稱救援人員在災區挖出「馬克思恩格斯文選」，但隨即被網民嘲諷為「作秀」、「擺拍」，相關影片其後被刪除。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[暴力色情加上「非傳統親密關係」  伊朗宣布禁售《GTA6》]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678890</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678890"/>
-        <updated>2026-12-21T01:56:37.000Z</updated>
-        <summary type="html"><![CDATA[電玩《俠盜獵車手6》（Grand Theft Auto VI，GTA6）自11月19日上市以來，在全球掀起風潮，在發售24小時內的銷售額高達37.9億美元，締造史上最大規模的娛樂...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[高市早苗內閣不支持率37.2％創新高！日民調逾半反對核潛艦]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678917</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678917"/>
-        <updated>2026-12-21T01:44:00.000Z</updated>
-        <summary type="html"><![CDATA[日本共同社20日公布最新全國民調，首相高市早苗內閣支持率為50.3%，與上月幾乎持平，不支持率則升至37.2%，創下新高。此外，對於日本政府研議引進核動力潛艦，51.6%受訪者表...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[美參議院委員會要求提交有關晶片流向中國的情報報告]]></title>
         <id>https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/zh-hant/</id>
         <link href="https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/zh-hant/?utm_source=RSS"/>
@@ -313,18 +838,6 @@ Ulet Ifansasti for The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[川普晶片製造說惹議  美參議員：實際製造晶片是台灣]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678920</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678920"/>
-        <updated>2026-12-21T01:22:32.000Z</updated>
-        <summary type="html"><![CDATA[美國聯邦參議員甘迺迪今天針對總統川普把台灣製造晶片和中國混為一談的說法指出，他可能犯了小錯誤，強調輝達負責設計晶片，台灣則實際製造晶片。
-
-共和黨籍聯邦參議員甘迺迪（John Kenne...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[《沙丘3》中國首映取消，服裝靈感源自達賴喇嘛「踩雷」？]]></title>
         <id>https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/zh-hant/</id>
         <link href="https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/zh-hant/?utm_source=RSS"/>
@@ -337,28 +850,6 @@ Maria Teresa Hernandez/Associated Press
 《沙丘》三部曲的終章片原定於週一和週二舉行首映禮及觀影活動，導演丹尼斯·維倫紐瓦也將到場。]]></summary>
         <author>
             <name>DERRICK BRYSON TAYLOR</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[太危險！印度航空多名員工盜賣客機零件 嚴重影響飛安]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678919</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678919"/>
-        <updated>2026-12-21T01:11:22.000Z</updated>
-        <summary type="html"><![CDATA[可怕！印度航空（Air India）18日向警方報案，指稱有多名員工從德里機場的倉庫盜賣客機零件，已嚴重危害到飛航安全，估計損失達2500萬印度盧比（約新台幣896萬元），而且金...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678859</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678859"/>
-        <updated>2026-12-21T00:52:34.000Z</updated>
-        <summary type="html"><![CDATA[歐洲高速鐵路營運商歐洲之星（Eurostar）今天表示，一家供應商使用的App 17日發生資安事件，但客戶的付款、護照及密碼資訊並未外洩。
-
-路透社報導，歐洲之星發言人表示，公司已立即採...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
         </author>
     </entry>
     <entry>
@@ -378,7 +869,7 @@ Lexi Parra/The New York Times
     </entry>
     <entry>
         <title type="html"><![CDATA[我讓AI替我打電話，發現了什麼？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad#0</id>
+        <id>https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad#1</id>
         <link href="https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-21T00:20:43.000Z</updated>
         <summary type="html"><![CDATA[數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。]]></summary>
@@ -387,252 +878,38 @@ Lexi Parra/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[連爆性醜聞！美參院一致通過 禁議員與幕僚發生性關係]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678871</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678871"/>
-        <updated>2026-12-21T00:19:31.000Z</updated>
-        <summary type="html"><![CDATA[美國國會接連爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。
+        <title type="html"><![CDATA[一個分水嶺時刻：梁傑財之死如何改變了美國華人社區]]></title>
+        <id>https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/zh-hant/</id>
+        <link href="https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-20T18:19:13.000Z</updated>
+        <summary type="html"><![CDATA[數萬人週末在100多個城市參加集會，表達對梁傑財遇害的悲痛和憤怒。這是美國華人社區罕見的團結時刻，這個多元化群體常因國際政治、社會階層和代際差異產生分歧。
 
-路透報導，在持續至20日上午的通宵議事中，這項議事規則修正案獲得全體一致通過...…]]></summary>
+                    
+Jose Luis Magana/Associated Press
+                    
+梁傑財遇害後的幾天裡，要求舉行悼念和抗議活動的呼聲不斷。]]></summary>
         <author>
-            <name>國際新聞 - 自由時報</name>
+            <name>AMY QIN</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[缺電又缺天然氣！伊朗22日全國停擺 政府籲「多穿衣少開暖氣」]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678881</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678881"/>
-        <updated>2026-12-21T00:03:30.000Z</updated>
-        <summary type="html"><![CDATA[伊朗為節約能源，再度下令22日全國停擺，政府機關停止辦公，就連線上課程也暫停。隨著電力短缺問題日益嚴重，部分省分當局已被迫配合輪流停電時段安排課程。
+        <title type="html"><![CDATA[尼泊爾洪災悲劇調查：政府拒絕外援，中國拒絕共享數據]]></title>
+        <id>https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/zh-hant/</id>
+        <link href="https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/zh-hant/?utm_source=RSS"/>
+        <updated>2026-12-20T17:37:30.000Z</updated>
+        <summary type="html"><![CDATA[時報調查發現，災後尼泊爾政府拒絕外部援助長達數日，部分地區甚至超過一週。另一方面，中國十多年來一直拒絕共享本可幫助尼泊爾更好防範自然災害的數據。
 
-伊朗塔斯尼姆通訊社（T...…]]></summary>
+                    
+Atul Loke for The New York Times
+                    
+洪水沖毀尼泊爾的河畔村莊後，尼泊爾陸軍成為一線救援力量。]]></summary>
         <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美國防授權法案65年首度未能過關 川普大增軍費計畫受阻！]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678873</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678873"/>
-        <updated>2026-12-20T23:51:30.000Z</updated>
-        <summary type="html"><![CDATA[美國制定明年度國防政策的「國防授權法案」（NDAA）審議案20日被聯邦參議院擋下，距離60票的必要門檻還差4票，同時此次「國防授權法案」被擋也是自從1961年以來首次未通過。
-...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[鐵路也斷了？烏軍證實再炸克里米亞大橋 稱交通全面中斷]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678809</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678809"/>
-        <updated>2026-12-20T23:07:41.000Z</updated>
-        <summary type="html"><![CDATA[首次上稿 12-20 23:20更新時間 12-21 07:07
-烏克蘭昨（20）日證實，已再度攻擊連接俄國本土與克里米亞半島的克里米亞大橋（Crimean Bridge，又稱...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國大學推出「官方翻牆」 實名看Google學術、維基]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678825</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678825"/>
-        <updated>2026-12-20T22:54:33.000Z</updated>
-        <summary type="html"><![CDATA[首次上稿 12-20 23:31更新時間 12-21 06:54
-中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[單身免羨慕！逾7.7萬人研究：伴侶感情平淡反而更不快樂]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678850</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678850"/>
-        <updated>2026-12-20T22:22:10.000Z</updated>
-        <summary type="html"><![CDATA[首次上稿 12-21 02:15更新時間 12-21 06:22
-一項涵蓋逾7.7萬名年齡介於18至102歲成年人的大型研究指出，單身人士羨慕有伴侶者的理由，其實比想像中少...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黃仁勳醜聞發酵！美參院逆勢通過3對中晶片管制新法 恐引北京報復]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678844</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678844"/>
-        <updated>2026-12-20T22:01:09.000Z</updated>
-        <summary type="html"><![CDATA[首次上稿 12-21 02:11更新時間 12-21 06:01
-美國聯邦參議院20日通過3項旨在緊縮晶片出口管制的法案，回應近期爆發的輝達（NVIDIA）醜聞；此舉不僅承...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美情報界︰塞爾維亞爆炸案 「俄」勢力要負責]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783094</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783094"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[〔編譯張沛元／綜合報導〕紐約時報十九日報導，匿名美國官員與熟悉調查的盟國情報官員透露，美國情報界評估，俄羅斯軍事情報局（GRU）要為十二日發生的塞爾維亞炸藥工廠大爆炸負責。若此評估屬實，紐時暗示，莫斯科對與其交好的塞國動手，原因可能是認為塞爾維亞在俄烏戰爭中是騎牆派，甚至可被視為戰爭行為。
-塞國在…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[預算1.15兆美元╱美參院擋下國防授權法案 晶片與設備出口管制先過]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783090</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783090"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[〔國際新聞中心／綜合報導〕在經歷數週延宕與跨夜的馬拉松式議程後，美國聯邦參議院廿日凌晨以五十六票贊成、四十二票反對的表決結果，擋下總額達一‧一五兆美元的年度「國防授權法案」（NDAA），讓美國國會連續六十五年在年底前通過該法案的紀錄暫時中斷。
-中斷連65年年底前通過紀錄
-這份厚達約四千頁的年度法…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[克里米亞大橋 烏軍3天炸2次]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783093</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783093"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[在烏克蘭和俄羅斯即將於24日啟動耶誕節臨時停火前夕，烏克蘭20日對連接俄國與克里米亞半島的象徵性地標「克里米亞大橋」（又稱克赤大橋）發動新一波攻擊，造成橋上僅存的鐵路交通中斷，這是該橋在3天內二度遇襲。（圖：法新社檔案照，文：國際新聞中心）
-…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中英對照讀新聞》AI bust threat gets Xi’s attention as China faces off against US 在美中對峙之際，AI泡沫破裂的威脅引起習近平關注]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783039</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783039"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[◎盧永山
-
-Through market selloffs, scandals and voter backlash toward data centers, Donald Trump’s faith in AI hasn’t wavered. In China, a very differen…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美參議員籲立陶宛 留「台灣代表處」名稱]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783089</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783089"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[準台灣連線共同主席班克斯︰避免傳遞「中國施壓奏效」錯誤訊號
-〔國際新聞中心／綜合報導〕針對立陶宛要求台灣代表處更名，美國印第安納州共和黨籍聯邦參議員班克斯（Jim Banks）致函立陶宛總統瑙塞達（Gitanas Nausėda），敦促立陶宛保留位於首都維爾紐斯的台灣代表處，並持續深化與台灣的關係…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美自動兵役登記上路 新增400萬男性]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783091</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783091"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[未說明運作細節 引發外界混亂
-〔國際新聞中心／綜合報導〕根據美國去年通過的二〇二六財政年度「國防授權法案」（NDAA），聯邦政府自十八日起正式實施「自動兵役登記」新制，全美多達四百萬名年輕男性將自動納入兵役登記資料庫。然而，主管機關至今仍未公布具體執行指引，白宮與負責維護國家緊急狀態徵召資料庫的兵…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[白宮透明小組延任 路透︰查中國介選]]></title>
-        <id>https://news.ltn.com.tw/news/world/paper/1783092</id>
-        <link href="https://news.ltn.com.tw/news/world/paper/1783092"/>
-        <updated>2026-12-20T21:30:00.000Z</updated>
-        <summary type="html"><![CDATA[川普稱挖出「驚人證據」
-〔國際新聞中心／綜合報導〕美國總統川普十九日在自家社群平台「真實社群」（Truth Social）發文宣布，由於發掘出「驚人證據」，已要求原定今年底結束任務的「白宮政府透明專案小組」（White House Government Transparency Task Forc…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[真主黨反政府集會後爆槍擊1死多傷　加劇黎巴嫩宗派暴力擔憂]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678858</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678858"/>
-        <updated>2026-12-20T21:21:03.000Z</updated>
-        <summary type="html"><![CDATA[黎巴嫩衛生部官員表示，首都貝魯特今天發生槍擊事件，一名身分不明的槍手開火，造成1人死亡、多人受傷。事發前不久，武裝組織真主黨發起的大規模反政府集會剛開始散場。
- 
-路透社報導，這起致命事件加...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[國會接連爆性不當行為醜聞　美參院修規禁止議員與幕僚發生性關係]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678856</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678856"/>
-        <updated>2026-12-20T20:12:03.000Z</updated>
-        <summary type="html"><![CDATA[美國國會爆出多起不當行為醜聞後，聯邦參議院通過議事規則修正案，禁止參議員與幕僚發生性關係。
-
-路透社報導，這項規則修正案經過通宵議事，於今天上午獲得全體一致通過。本屆國會會期期間，眾議院因多...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[緩解天然氣短缺　伊朗宣布22日政府機關停擺一天]]></title>
-        <id>https://news.ltn.com.tw/news/world/breakingnews/5678853</id>
-        <link href="https://news.ltn.com.tw/news/world/breakingnews/5678853"/>
-        <updated>2026-12-20T18:45:04.000Z</updated>
-        <summary type="html"><![CDATA[伊朗國營媒體報導，為節約燃料、緩解天然氣短缺問題，伊朗宣布22日停辦政府機關業務一天。
-
-伊朗國營電視台報導，內閣決議為節約能源，全國政府機關及國營機構22日一律停止辦公，但部分銀行照常營業...…]]></summary>
-        <author>
-            <name>國際新聞 - 自由時報</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國大學推出「官方翻牆」　實名看Google學術、維基]]></title>
-        <id>CNA/2026-12-20/202612200165</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200165.aspx"/>
-        <updated>2026-12-20T15:16:53.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽谷歌學術（Google Scholar）、維基百科等被中國封鎖多年的網站，以解決學術界資訊獲取和國際交流障礙。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平]]></title>
-        <id>CNA/2026-12-20/202612200158</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200158.aspx"/>
-        <updated>2026-12-20T14:21:35.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）日本共同社今天引述日美外交消息人士透露，日本政府曾向20國集團（G20）峰會主辦國美國提出請求，希望安排日本首相高市早苗的座位靠近中國國家主席習近平。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2027年中國經濟成長　中國社科院副院長估4.5%至4.6%]]></title>
-        <id>CNA/2026-12-20/202612200151</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200151.aspx"/>
-        <updated>2026-12-20T13:19:17.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中國社會科學院副院長李雪松今天在中國經濟年會上表示，預估2027年中國經濟成長率（GDP成長率）4.5%至4.6%，新動能貢獻率超過40%，人工智慧（AI）產業發展方向將向應用端延伸。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國國家文物局前副局長胡冰被調查　卸任已4年半]]></title>
-        <id>CNA/2026-12-20/202612200145</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200145.aspx"/>
-        <updated>2026-12-20T12:22:02.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中共中央紀委、中國國家監委網站今天通報，中國國家文物局前副局長胡冰涉嫌嚴重違紀違法，正接受紀律審查和監察調查。胡冰卸任副局長已經4年半，官方尚未具體說明調查內容。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[監控無所不在　中國員工識別證全天錄音惹議]]></title>
-        <id>CNA/2026-12-20/202612200133</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200133.aspx"/>
-        <updated>2026-12-20T10:20:35.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張淑伶北京20日電）中國各界將科技應用於監控的動作十分迅速。許多服務業銷售人員掛上帶有錄音功能的員工識別證，全天候被錄音。就在不久前，南京大學採購的智慧教室系統還有計算學生「抬頭率」的功能，這些都引發爭議。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
+            <name>HANNAH BEECH,SAJAL PRADHAN,BINOD GHIMIRE</name>
         </author>
     </entry>
     <entry>
         <title type="html"><![CDATA[日本批准大幅增加防衛開支　稱面臨「強烈危機感」]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#0</id>
+        <id>https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad#1</id>
         <link href="https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-20T08:30:36.000Z</updated>
         <summary type="html"><![CDATA[該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。]]></summary>
@@ -642,7 +919,7 @@ Through market selloffs, scandals and voter backlash toward data centers, Donald
     </entry>
     <entry>
         <title type="html"><![CDATA[美國擴大出口管制清單  台灣實體罕見入列]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad#0</id>
+        <id>https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad#1</id>
         <link href="https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-20T08:14:52.000Z</updated>
         <summary type="html"><![CDATA[美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。]]></summary>
@@ -651,28 +928,8 @@ Through market selloffs, scandals and voter backlash toward data centers, Donald
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[澳門主權移交27年　港澳特首同日赴北京述職]]></title>
-        <id>CNA/2026-12-20/202612200089</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200089.aspx"/>
-        <updated>2026-12-20T07:42:58.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）澳門今天主權移交27週年。香港行政長官（特首）李家超與澳門行政長官岑浩輝都在今天動身前往北京述職，將向中國國家領導人報告當地各方面情況。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國官員：大學畢業生增加但招聘需求不足]]></title>
-        <id>CNA/2026-12-20/202612200080</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200080.aspx"/>
-        <updated>2026-12-20T06:38:38.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張淑伶北京20日電）中共中央財辦分管日常工作的副主任韓文秀今天說，明年中國大學畢業生等勞動力供給成長，而市場招聘需求不足，特別是高品質就業機會不多，就業結構性矛盾突出。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[以色列反政府示威演變成暴力衝突  數十人受傷]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad#0</id>
+        <id>https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad#1</id>
         <link href="https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-20T06:01:20.000Z</updated>
         <summary type="html"><![CDATA[前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。]]></summary>
@@ -681,33 +938,13 @@ Through market selloffs, scandals and voter backlash toward data centers, Donald
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[澳門主權移交27年  岑浩輝稱「國家安全」放首位]]></title>
-        <id>CNA/2026-12-20/202612200067</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200067.aspx"/>
-        <updated>2026-12-20T05:23:08.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）今天是澳門主權移交中國27年。澳門特區行政長官岑浩輝今天在慶祝酒會致詞時說，會以底線思維將「國家安全」放在首位，全面落實「愛國者治澳」原則。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[電影《沙丘3》中國首映禮取消]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#0</id>
+        <id>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad#1</id>
         <link href="https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-20T04:22:20.000Z</updated>
         <summary type="html"><![CDATA[首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。]]></summary>
         <author>
             <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國豪車尊界煞車調查出爐：未提華為疏失、江淮汽車道歉]]></title>
-        <id>CNA/2026-12-20/202612200055</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200055.aspx"/>
-        <updated>2026-12-20T04:16:41.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者張淑伶北京20日電）喧騰一時的華為新能源車豪華車型「尊界V800」煞車踏板支架斷裂事件，中國3部門昨天發布聯合調查報告，負責組裝代工的江淮汽車公開道歉，表示立即啟動召回。這份報告未提到華為有疏失。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
         </author>
     </entry>
     <entry>
@@ -721,26 +958,6 @@ Through market selloffs, scandals and voter backlash toward data centers, Donald
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[中國官媒：實體經濟不動搖  傳統產業不能丟]]></title>
-        <id>CNA/2026-12-20/202612200048</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200048.aspx"/>
-        <updated>2026-12-20T03:44:26.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中國官媒今天發表評論文章直指，最近一段時間，中國一些地方政府認為「轉型就應當推倒舊盤，升級就要與傳統割裂」。但一定要明確的是，產業轉型升級雖是大勢所趨，但無論如何都要始終堅守「實體經濟不動搖」、堅持「傳統產業不能丟」。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國有甜點店藉南京大屠殺紀念日促銷  被罰5萬元]]></title>
-        <id>CNA/2026-12-20/202612200047</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200047.aspx"/>
-        <updated>2026-12-20T03:35:24.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中國江蘇省市場監管局18日通報一批違法廣告案例。其中，南京一家甜點店因在廣告中將南京大屠殺死難者國家公祭日與甜點促銷綁定，被官方認定為「消解莊重氛圍、違背公序良俗」，因此處以人民幣1萬元（新台幣近5萬元）的行政處罰。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[預訂假期時你的個人資料有多安全？我們請教了專家]]></title>
         <id>https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad#6</id>
         <link href="https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS&amp;at_campaign=rss"/>
@@ -751,63 +968,13 @@ Through market selloffs, scandals and voter backlash toward data centers, Donald
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[中國陝西西安賽格商場顧客墜樓身亡  半年內第2起]]></title>
-        <id>CNA/2026-12-20/202612200033</id>
-        <link href="https://www.cna.com.tw/news/acn/202612200033.aspx"/>
-        <updated>2026-12-20T03:03:54.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北20日電）中國陝西西安賽格商場昨晚5時30分左右發生顧客墜樓死亡事件。這是西安賽格商場半年內再次發生墜樓身亡事件，目前相關調查及善後工作正在進行中。當地警方目前排除此案為刑事案件。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[亞馬遜對決沃爾瑪：一場送貨速度的競賽]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad#1</id>
+        <id>https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad#4</id>
         <link href="https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-20T02:01:47.000Z</updated>
         <summary type="html"><![CDATA[這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？]]></summary>
         <author>
             <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國倡議成立　世界人工智慧合作組織投入運作]]></title>
-        <id>CNA/2026-12-19/202612190177</id>
-        <link href="https://www.cna.com.tw/news/acn/202612190177.aspx"/>
-        <updated>2026-12-19T13:40:20.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北19日電）中國外交部長王毅今天在上海出席世界人工智慧合作組織（WAICO）理事會全體會議，宣布世界人工智慧合作組織正式投入運作，並呼籲成員國打造開放的AI發展環境、共建開源生態，加強技術監測與風險預警，「避免無節制的發展和競爭」。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[梁傑財紐約舉殯，數百人出席悼念]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad#1</id>
-        <link href="https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-19T09:25:34.000Z</updated>
-        <summary type="html"><![CDATA[「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[沙丘3中國首映取消　中共官媒：涉達賴喇嘛越過紅線]]></title>
-        <id>CNA/2026-12-19/202612190134</id>
-        <link href="https://www.cna.com.tw/news/acn/202612190134.aspx"/>
-        <updated>2026-12-19T09:11:39.000Z</updated>
-        <summary type="html"><![CDATA[（中央社台北19日電）科幻史詩電影「沙丘：第三部」因服裝參考達賴喇嘛在中國引發爭議持續延燒，今天官方微博宣布取消下週的首映禮及相關觀影活動，未公布原因。對此，中共官媒環球時報今天發文提到達賴喇嘛，還引述學者稱，任何涉及分裂勢力的內容都越過紅線，絕不容忍。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[哈爾濱瀕死病豬流入市場　中國國務院約談地方政府]]></title>
-        <id>CNA/2026-12-19/202612190095</id>
-        <link href="https://www.cna.com.tw/news/acn/202612190095.aspx"/>
-        <updated>2026-12-19T06:17:14.000Z</updated>
-        <summary type="html"><![CDATA[（中央社記者李雅雯上海19日電）中國黑龍江省哈爾濱市發生瀕死病豬遭非法屠宰、銷售流入市場事件，中國國務院食安辦、公安部、農業農村部、市場監管總局等4部門約談地方政府，要求從嚴處理與追究責任。]]></summary>
-        <author>
-            <name>中央社即時新聞 兩岸透視</name>
         </author>
     </entry>
     <entry>
@@ -838,30 +1005,10 @@ Lexi Parra/The New York Times]]></summary>
     </entry>
     <entry>
         <title type="html"><![CDATA[美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#1</id>
+        <id>https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad#4</id>
         <link href="https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-18T13:06:20.000Z</updated>
         <summary type="html"><![CDATA[美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad#1</id>
-        <link href="https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-18T08:45:45.000Z</updated>
-        <summary type="html"><![CDATA[美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[取締上議院、權力下放與火車票價：英國十年計劃都有哪些內容]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad#1</id>
-        <link href="https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-18T07:45:32.000Z</updated>
-        <summary type="html"><![CDATA[英國首相公布十年計劃：廢上議院改民選參議院、限制兒童手機、大舉興建社會住宅、免費巴士與能源公有化，誓言讓英國重拾方向。]]></summary>
         <author>
             <name>BBC Chinese</name>
         </author>
@@ -907,21 +1054,6 @@ Ryan Murphy for The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[盧特尼克在國會接受「拷問」，為晶片被走私至中國辯解]]></title>
-        <id>https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/zh-hant/</id>
-        <link href="https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-18T02:19:34.000Z</updated>
-        <summary type="html"><![CDATA[盧特尼克表示，英偉達晶片被中國獲取並非商務部過錯，晶片行業監管遲緩也與他無關。他將責任推給財政部和司法部等部門，但其說法未能消除兩黨議員的質疑。
-
-                    
-Haiyun Jiang/The New York Times
-                    
-「是這樣，走私總是會發生的，」商務部長霍華德·盧特尼克週四在參議院銀行委員會談及流入中國的先進人工智慧晶片時說。]]></summary>
-        <author>
-            <name>ANA SWANSON</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[美商務部長：預計黃樂將因英偉達醜聞被起訴]]></title>
         <id>https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/zh-hant/</id>
         <link href="https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/zh-hant/?utm_source=RSS"/>
@@ -938,7 +1070,7 @@ Haiyun Jiang/The New York Times
     </entry>
     <entry>
         <title type="html"><![CDATA[中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad#1</id>
+        <id>https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad#4</id>
         <link href="https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-18T01:21:24.000Z</updated>
         <summary type="html"><![CDATA[中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。]]></summary>
@@ -974,99 +1106,6 @@ Ryan Murphy for The New York Times
 布魯克林一處地鐵站台上，梁傑財遭毆打地點附近的臨時悼念處。]]></summary>
         <author>
             <name>ANDY NEWMAN,CHELSIA ROSE MARCIUS,MILES G. COHEN</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[各國如何為公共廣播服務籌措經費？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad#1</id>
-        <link href="https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-17T14:38:37.000Z</updated>
-        <summary type="html"><![CDATA[公共廣播機構透過電視、廣播及數位平台，製作新聞、教育及娛樂節目。BBC Verify深入研究了其他國家如何為公共廣播服務籌措經費。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[聯邦檢察官介入兩起紐約地鐵襲擊案]]></title>
-        <id>https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/zh-hant/</id>
-        <link href="https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-17T04:46:33.000Z</updated>
-        <summary type="html"><![CDATA[梁傑財案發生後，要求向地鐵增派警力、出台更嚴厲法律追究暴力行為者責任的呼聲不斷。川普政府希望介入這類案件，他本人曾表示只要聯邦政府介入，地鐵犯罪就會消失。
-
-                    
-Jefferson Siegel for The New York Times
-                    
-紐約市警察局長傑西卡·蒂施與聯邦官員共同宣布，就該市地鐵系統的襲擊案對兩名男子提起指控。]]></summary>
-        <author>
-            <name>SANTUL NERKAR,HURUBIE MEKO,ANDREA BARNES</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[紐約州總檢察長對英偉達展開調查]]></title>
-        <id>https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/zh-hant/</id>
-        <link href="https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-17T04:01:05.000Z</updated>
-        <summary type="html"><![CDATA[自黃仁勛與黃樂的關係曝光以來，英偉達和川普政府一直深陷危機，紐約州總檢察長詹姆斯的調查標誌著這場危機進一步升級。上個月，加州總檢察長也向英偉達發出了傳票。
-
-                    
-Hilary Swift for The New York Times
-                    
-紐約州總檢察長萊蒂西亞·詹姆斯曾向多個重量級人物發起法律挑戰，其中包括川普總統。]]></summary>
-        <author>
-            <name>HURUBIE MEKO,DANA RUBINSTEIN,MAGGIE HABERMAN,TRIPP MICKLE</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「沒必要當炮灰」：中國AI企業為何不願使用國產晶片]]></title>
-        <id>https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/zh-hant/</id>
-        <link href="https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-17T01:57:27.000Z</updated>
-        <summary type="html"><![CDATA[美國收緊限制讓中國企業更難獲得晶片。一些中國創業者表示，雖然國產晶片成本更低，但由於在設計和製造能力上仍有差距，他們仍然不願使用這些本土替代品。
-
-                    
-Dongyan Xu]]></summary>
-        <author>
-            <name>袁莉</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中國模式威脅全球經濟？習近平以自由貿易捍衛者自居]]></title>
-        <id>https://cn.nytimes.com/business/20261217/china-trade-exports-g20/zh-hant/</id>
-        <link href="https://cn.nytimes.com/business/20261217/china-trade-exports-g20/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-17T01:56:10.000Z</updated>
-        <summary type="html"><![CDATA[中國聽取了西方對中國出口激增的怨言，但明確表示無意迎合其要求。面對中國模式導致全球經濟失衡的指責，習近平將自己塑造為自由貿易捍衛者，督促批評者讓市場來決定。
-
-                    
-Kenny Holston/The New York Times
-                    
-週二，中國國家主席習近平與川普總統在後者位於佛羅里達州的度假村出席二十國集團領導人峰會。習近平主張，他對中國經濟發展的願景與其他國家的計劃可以「並行不悖」。]]></summary>
-        <author>
-            <name>ALAN RAPPEPORT</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[北京對「習川會」高度評價，但現實情況更為複雜]]></title>
-        <id>https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/zh-hant/</id>
-        <link href="https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-17T01:49:26.000Z</updated>
-        <summary type="html"><![CDATA[中國官方在通報中讚揚中美找到了「正確相處之道」，稱兩位領導人達成了「重要共識」。但在這些積極的措辭背後，中美在晶片、關鍵礦產出口等問題上分歧仍在。
-
-                    
-Kenny Holston/The New York Times
-                    
-週二晚，中國國家主席習近平與川普總統在佛羅里達州多拉爾共進晚餐前。]]></summary>
-        <author>
-            <name>DAVID PIERSON</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BBC新收費每戶每年150英鎊，為何難以說服英國民眾？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad#1</id>
-        <link href="https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-17T00:23:59.000Z</updated>
-        <summary type="html"><![CDATA[為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？]]></summary>
-        <author>
-            <name>BBC Chinese</name>
         </author>
     </entry>
     <entry>
@@ -1115,16 +1154,6 @@ Mike Kai Chen for The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anthropic：人類無法再跟上AI發展的時代已經來臨]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad#4</id>
-        <link href="https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-16T04:48:17.000Z</updated>
-        <summary type="html"><![CDATA[Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Nvidia醜聞會否讓競爭對手得利？]]></title>
         <id>https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad#3</id>
         <link href="https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS&amp;at_campaign=rss"/>
@@ -1135,51 +1164,11 @@ Mike Kai Chen for The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[G20峰會的五大要點：川普習近平「形影相伴」]]></title>
-        <id>https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/zh-hant/</id>
-        <link href="https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-15T18:55:53.000Z</updated>
-        <summary type="html"><![CDATA[川普宣稱美國是「無可爭議的世界領導者」。峰會期間，他始終把習近平安排在自己身旁；普丁雖未到場，卻能感受到他的存在。人工智慧領域沒有出台新的監管措施。
-
-                    
-Kenny Holston/The New York Times
-                    
-週一，川普總統與二十國集團峰會與會者在他位於佛羅里達州多拉爾的度假村合影。]]></summary>
-        <author>
-            <name>DAVID E. SANGER,MATINA STEVIS-GRIDNEFF,ALAN RAPPEPORT,KATIE ROGERS,黃安偉</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[英偉達醜聞和AI競賽破壞川普推動對華緩和的努力]]></title>
-        <id>https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/zh-hant/</id>
-        <link href="https://cn.nytimes.com/usa/20261216/trump-xi-china-detente-artificial-intelligence/zh-hant/?utm_source=RSS"/>
-        <updated>2026-12-15T17:46:52.000Z</updated>
-        <summary type="html"><![CDATA[川普在G20峰會上禮遇習近平，為他舉辦了私人晚宴；這兩位領導人今年密集舉行了四次會晤。但晶片出口管制和兩國在人工智慧領域的分歧正在加劇擔憂。
-
-                    
-Kenny Holston/The New York Times
-                    
-週一，川普總統與中國領導人習近平在二十國集團峰會上。]]></summary>
-        <author>
-            <name>DAVID E. SANGER,黃安偉</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓]]></title>
         <id>https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad#2</id>
         <link href="https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-15T15:02:48.000Z</updated>
         <summary type="html"><![CDATA[G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad#4</id>
-        <link href="https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-15T09:02:03.000Z</updated>
-        <summary type="html"><![CDATA[英國首相與中國領導人的首次會面似乎表明，英國已準備好與北京建立更加可預測的關係。]]></summary>
         <author>
             <name>BBC Chinese</name>
         </author>
@@ -1220,16 +1209,6 @@ Kenny Holston/The New York Times
         <link href="https://www.bbc.com/zhongwen/articles/c5evrl2wlmm8o/trad?at_medium=RSS&amp;at_campaign=rss"/>
         <updated>2026-12-11T00:12:07.000Z</updated>
         <summary type="html"><![CDATA[國際科學家團體「酒精宿醉研究小組」成員安德魯·斯科利博士就一夜豪飲後的早晨應該吃甚麼提供建議。]]></summary>
-        <author>
-            <name>BBC Chinese</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱]]></title>
-        <id>https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad#4</id>
-        <link href="https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&amp;at_campaign=rss"/>
-        <updated>2026-12-10T15:09:21.000Z</updated>
-        <summary type="html"><![CDATA[BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。]]></summary>
         <author>
             <name>BBC Chinese</name>
         </author>
